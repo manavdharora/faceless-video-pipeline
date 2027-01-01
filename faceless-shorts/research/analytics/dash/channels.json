@@ -1,0 +1,62 @@
+[
+{
+"account": "Itihas YT EN",
+"brand": "Itihas",
+"platform": "YouTube",
+"handle": "@itihasuntoldenglish",
+"followers": 15,
+"total_views": 8459,
+"posts": 11,
+"shorts_avg_viewed_pct": 74,
+"shorts_stayed_pct": 42.9,
+"follows_per_1k": 1.77
+},
+{
+"account": "Itihas YT HI",
+"brand": "Itihas",
+"platform": "YouTube",
+"handle": "@itihaasuntoldhindi",
+"followers": 11,
+"total_views": 7284,
+"posts": 11,
+"shorts_avg_viewed_pct": 63.8,
+"shorts_stayed_pct": 56.3,
+"follows_per_1k": 1.51
+},
+{
+"account": "Tapri YT",
+"brand": "Tapri",
+"platform": "YouTube",
+"handle": "@techtitapri",
+"followers": 3,
+"total_views": 3130,
+"posts": 9,
+"shorts_avg_viewed_pct": 45.4,
+"shorts_stayed_pct": 55.9,
+"follows_per_1k": 0.96
+},
+{
+"account": "Tapri IG",
+"brand": "Tapri",
+"platform": "Instagram",
+"handle": "@techkitapri.exe",
+"followers": 5,
+"total_views": 3267,
+"posts": 9,
+"shorts_avg_viewed_pct": null,
+"shorts_stayed_pct": null,
+"follows_per_1k": 1.53
+},
+{
+"account": "Itihas IG",
+"brand": "Itihas",
+"platform": "Instagram",
+"handle": "@itihasuntold",
+"followers": 1,
+"total_views": 16463,
+"posts": 8,
+"shorts_avg_viewed_pct": null,
+"shorts_stayed_pct": null,
+"follows_per_1k": 0.06
+}
+]

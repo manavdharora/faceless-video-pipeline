@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.43,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 2,
+   "problem": "Missing connective 'कि' before reported speech dialogues, and unnatural inverted word order in 'धिक्कार है तुझ पर'.",
+   "rewrite": "विभीषण ने रावण से कहा कि सीता जी को लौटा दीजिए। इस पर रावण बोला कि तुझ पर धिक्कार है, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "'वाल्मीकि में' is a literal English calque for 'वाल्मीकि रामायण में', and 'लात का तो ज़िक्र ही नहीं' is an incomplete verbless fragment.",
+   "rewrite": "वाल्मीकि रामायण में रावण बस कड़वी बातें सुनाता है, लात का तो ज़िक्र ही नहीं है। फिर विभीषण गदा उठाकर अपने चार साथियों के साथ आकाश में उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Bookish phrasing ('रचे गए') and non-honorific singular pronoun 'उसके' inappropriately paired with devotional 'चरण छूते हैं'.",
+   "rewrite": "तो लात वाली बात आई कहाँ से? सोलहवीं सदी के रामचरितमानस से, जहाँ रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उनके चरण छूते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "Literal translation of 'To be fair' as 'हाँ', and serious mistranslation of 'standard Valmiki' as 'जो रामायण घर-घर में पढ़ी जाती है'.",
+   "rewrite": "वैसे, अनुवादक ग्रिफ़िथ के मुताबिक़ एक पुराने बांग्ला संस्करण में लात का ज़िक्र ज़रूर है। पर मूल वाल्मीकि रामायण में विभीषण ख़ुद जाने का फ़ैसला करते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

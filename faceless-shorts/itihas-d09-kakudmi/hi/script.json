@@ -1,0 +1,24 @@
+{
+ "brand": "Itihas Untold", "series": "Day 9", "lang": "hi",
+ "title": "एक गाना सुना, और 11 करोड़ साल बीत गए! | राजा ककुद्मी और रेवती #shorts",
+ "header": "एक गाना, 11 करोड़ साल",
+ "voice": {"engine": "elevenlabs", "voice_id": "3AMU7jXQuQa3oRvRqUmb", "name": "Viraj - Rich, Confident and Expressive", "model": "eleven_v4", "stability": 0.5, "similarity": 0.75},
+ "sources": [
+  "Bhagavata Purana 9.3.28-36 (vedabase.io): Kakudmi takes Revati to Brahma; Gandharvas singing, he waits; Brahma laughs; 27 chatur-yugas have passed, sons and grandsons gone; home found empty; Revati given to Baladeva; Badarikashrama.",
+  "Vishnu Purana 4.1 (Wilson 1840, wisdomlib doc115997): the wait felt 'but as a moment'; friends, ministers, armies, treasures gone; Kushasthali 'is now known as Dvaraka'; men 'dwindled in stature'; Balarama shortens the very tall Revati with the end of his ploughshare.",
+  "27 chatur-yugas x 4.32 million years = 116.64 million years = 11.66 crore: our arithmetic, standard Puranic length of a chatur-yuga."
+ ],
+ "lines": [
+  {"key": "hook", "pace": "brisk", "text": "शादी के लिए लड़का ढूँढने में कितना वक़्त लगता है? इस राजा को ग्यारह करोड़ साल लग गए!"},
+  {"key": "revati", "pace": "brisk", "text": "राजा ककुद्मी की एक बेटी थी, रेवती। उसके लायक कोई लड़का मिल ही नहीं रहा था।"},
+  {"key": "journey", "pace": "faster", "text": "तो राजा बेटी को साथ लेकर सीधे ब्रह्मा के पास पहुँच गए।"},
+  {"key": "song", "pace": "normal", "text": "वहाँ संगीत चल रहा था। राजा ने सोचा कि गाना ख़त्म हो जाए, फिर बात करता हूँ।"},
+  {"key": "laugh", "pace": "brisk", "text": "गाना ख़त्म हुआ। राजा ने अपनी पसंद के लड़कों के नाम गिनाए। और ब्रह्मा हँस पड़े।"},
+  {"key": "reveal", "pace": "slow", "text": "बोले: «इनमें से अब कोई ज़िंदा नहीं है। इनके पोते भी नहीं। जितनी देर तुमने गाना सुना, उतनी देर में धरती पर सत्ताईस चतुर्युग बीत गए।»"},
+  {"key": "count", "pace": "slow", "text": "यानी ग्यारह करोड़ साल से भी ज़्यादा! राजा का परिवार, उनकी सेना, उनका खज़ाना, सब मिट चुका था।"},
+  {"key": "small", "pace": "brisk", "text": "वो धरती पर लौटे, तो इंसानों का कद ही घट चुका था। रेवती सबसे कहीं ज़्यादा लंबी थी!"},
+  {"key": "city", "pace": "normal", "text": "और राजा के शहर का तो नाम तक बदल गया था। अब लोग उसे द्वारका कहते थे!"},
+  {"key": "plough", "pace": "brisk", "text": "वहीं रेवती का ब्याह कृष्ण के बड़े भाई बलराम से हुआ। विष्णु पुराण कहता है कि बलराम ने अपने हल से उसका कद छोटा कर दिया!"},
+  {"key": "cta", "pace": "normal", "text": "अगर तुम एक गाना सुनकर लौटो और ग्यारह करोड़ साल बीत चुके हों, तो सबसे पहले किसे ढूँढोगे?"}
+ ]
+}

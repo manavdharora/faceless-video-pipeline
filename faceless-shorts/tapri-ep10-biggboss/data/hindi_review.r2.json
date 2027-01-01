@@ -1,0 +1,74 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.09,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Slightly unnatural word order ('कैसे करता है' instead of 'करता कैसे है') and missing oblique plural ('दिनों में').",
+   "rewrite": "साठ दिनों में सौ करोड़ घंटे और साढ़े तीन अरब वोट! आख़िर बिग बॉस ये सब करता कैसे है?"
+  },
+  {
+   "i": 1,
+   "score": 2,
+   "problem": "Telegraphic clauses with unnatural English word order (trailing years) and missing relative pronouns.",
+   "rewrite": "ये फ़ॉर्मैट नीदरलैंड्स के बिग ब्रदर का है, जो दो-हज़ार-छह में भारत आया और दो-हज़ार-दस में सलमान इससे जुड़े।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Missing 'कि' after 'कहती है' and awkward direct quotation calqued from English without emphatic particle 'ही'.",
+   "rewrite": "पहला राज़ सुनो: रिसर्च कहती है कि रियलिटी टीवी का असली मज़ा ही इसमें है कि 'मैं इनसे बेहतर हूँ'।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "Ungrammatical comparison clause ('जैसे किसी को चोट लगते देखकर') calqued from English participle construction.",
+   "rewrite": "दूसरा सुनो: किसी की बेइज़्ज़ती देखकर दिमाग़ वैसे ही रिएक्ट करता है, जैसे किसी को चोट लगने पर करता है।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Redundant calque 'दोगुनी ज़्यादा' (from 'twice more') and abrupt telegraphic opening.",
+   "rewrite": "तीसरा सुनो: हमारी टीम वर्सेस उनकी टीम वाली पोस्ट्स लगभग दोगुनी शेयर होती हैं।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Awkward jargon repetition and unnatural phrasing ('डिलेड चलता है' instead of 'डिले से चलता है').",
+   "rewrite": "अब टेक समझो: चौबीस घंटे वाला चैनल असल में डिफ़र्ड है, यानी थोड़ा डिले से चलता है, ताकि कट लगाए जा सकें।"
+  },
+  {
+   "i": 6,
+   "score": 2,
+   "problem": "Telegraphic fragments copied from English ('पहले बैच, फिर क्यू, फिर काउंटिंग') lacking natural Hindi verbs and connectors.",
+   "rewrite": "अरबों टैप्स ऐसे गिने जाते हैं: पहले बैच बनता है, फिर क्यू और फिर काउंटिंग; हॉटस्टार ने ऐसे ही पाँच अरब इमोजी गिने थे।"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "'और नियम एक था' is a literal English calque; lacks natural emphatic phrasing ('बस एक ही नियम था').",
+   "rewrite": "क्रिकेट में इन्होंने पाँच-करोड़-नब्बे-लाख लोग एक साथ संभाले, और बस एक ही नियम था: वीडियो चलना चाहिए!"
+  },
+  {
+   "i": 8,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 9,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 10,
+   "score": 2,
+   "problem": "Telegraphic fragments copied from English notes, missing connecting auxiliary verbs, and disjointed comma splices.",
+   "rewrite": "हरिकेन की बीट, एनकोर और काम का फ़्लो, सीधे मौत का 'बस झूठ'—ये है आज का कोडिंग साउंडट्रैक! क्योंकि चौबीस घंटे की फ़ुटेज से बनता है एक घंटे का एपिसोड; रियलिटी वही है जो एडिट में बची, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

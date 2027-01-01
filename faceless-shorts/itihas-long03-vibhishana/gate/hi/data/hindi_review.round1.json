@@ -1,0 +1,548 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 4.12,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Slightly abrupt English-style verb sequence 'गिरे, उठे'",
+   "rewrite": "भरी सभा में रावण ने अपने ही भाई को लात मारी। विभीषण गिरे, उठ खड़े हुए और सीधे दुश्मन के ख़ेमे में चले गए।"
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Unnatural progressive aspect calqued from English ('ढूँढ रहे होते हो')",
+   "rewrite": "पर जब तुम वाल्मीकि रामायण खोलते हो, तो वो लात तुम्हें वहाँ नहीं मिलती जहाँ तुम सोच रहे हो।"
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "Past tense sounds incomplete in spoken Hindi without 'था' or 'चुका था'",
+   "rewrite": "उसकी जगह मिलता है एक ऐसा राजा, जिसका राज्याभिषेक युद्ध शुरू होने से पहले ही हो चुका था।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Incomplete sentence fragment lacking a main predicate, translated from an English relative clause",
+   "rewrite": "एक ऐसा भाला, जो चला तो विभीषण के लिए था, पर लगा किसी और को।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Incomplete sentence fragment lacking a main verb",
+   "rewrite": "और मिलता है वो अंतिम संस्कार, जिसे करने से विभीषण ने मना कर दिया।"
+  },
+  {
+   "i": 6,
+   "score": 4,
+   "problem": "Slightly translated phrasing ('पाँच बातें... जो लगभग सब मानते हैं')",
+   "rewrite": "आज हम विभीषण के बारे में ऐसी पाँच बातें परखेंगे जिन्हें सब सच मानते हैं, और हर बात का श्लोक देखेंगे।"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Sentence fragment lacking a main verb, calqued from English",
+   "rewrite": "और आख़िर में बात करेंगे उस इल्ज़ाम की, जो फिर भी पूरी तरह नहीं धुलता।"
+  },
+  {
+   "i": 8,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 9,
+   "score": 3,
+   "problem": "Literal translation of 'voice is saying'; in spoken Hindi a voice rises or echoes, not speaks",
+   "rewrite": "उस भरी सभा में एक ही आवाज़ बार-बार गूँज रही है कि सीता को लौटा दो।"
+  },
+  {
+   "i": 10,
+   "score": 3,
+   "problem": "Translated English idiom 'paints the whole picture' ('पूरी तस्वीर दिखाते हैं')",
+   "rewrite": "वो सभा को आने वाले ख़तरे से आगाह करते हैं कि वानर पहाड़ जैसे हैं, और दाँत-नाख़ून ही उनके हथियार हैं।"
+  },
+  {
+   "i": 11,
+   "score": 4,
+   "problem": "Awkward double case marker 'को' in 'मैथिली को राम को लौटा दो'",
+   "rewrite": "«इससे पहले कि वो लंका पर टूट पड़ें, मैथिली को श्री राम को सौंप दो»।"
+  },
+  {
+   "i": 12,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 13,
+   "score": 2,
+   "problem": "Literal translation of English 'answer is words' ('जवाब शब्दों में है')",
+   "rewrite": "वाल्मीकि रामायण में रावण सिर्फ़ बोलकर जवाब देता है, और वो भी बेहद कड़वे शब्दों में।"
+  },
+  {
+   "i": 14,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 15,
+   "score": 3,
+   "problem": "Unnatural literal translation of 'rises into the sky' as 'आकाश में उठते हैं'",
+   "rewrite": "और फिर विभीषण हाथ में गदा लेकर अपने चार साथियों के साथ आकाश में उड़ जाते हैं, और लंका छोड़ देते हैं।"
+  },
+  {
+   "i": 16,
+   "score": 3,
+   "problem": "Clunky repetition of 'बात आई... बात आई' and literal translation of 'mainly from Tulsidas'",
+   "rewrite": "तो फिर लात की बात आई कहाँ से? दरअसल ये बात तुलसीदास जी से आई है।"
+  },
+  {
+   "i": 17,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 18,
+   "score": 2,
+   "problem": "Nonsensical literal calque of English 'One honest point/footnote' ('एक ईमानदार बात और')",
+   "rewrite": "यहाँ एक सच्ची बात और सुनो। राल्फ़ ग्रिफ़िथ ने उन्नीसवीं सदी में वाल्मीकि रामायण का अनुवाद किया था।"
+  },
+  {
+   "i": 19,
+   "score": 3,
+   "problem": "Literal translation of 'text has the kick' ('पाठ में भी लात है')",
+   "rewrite": "वो लिखते हैं कि इसके एक पुराने क्षेत्रीय पाठ में भी लात का ज़िक्र है।"
+  },
+  {
+   "i": 20,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 21,
+   "score": 3,
+   "problem": "Literal translation of 'most of India reads' ('ज़्यादातर भारत पढ़ता है')",
+   "rewrite": "यानी जो पाठ भारत में ज़्यादातर लोग पढ़ते हैं, उसमें भाई को लात मारकर नहीं निकाला गया।"
+  },
+  {
+   "i": 22,
+   "score": 4,
+   "problem": "Inconsistent and disrespectful pronoun ('उसने' instead of honorific 'उन्होंने')",
+   "rewrite": "उन्होंने ख़ुद जाने का फ़ैसला किया।"
+  },
+  {
+   "i": 23,
+   "score": 3,
+   "problem": "Clipped telegraphic fragments copied from English ('लात... में है')",
+   "rewrite": "पहली कसौटी का नतीजा: वाल्मीकि में लात नहीं है, ये सिर्फ़ तुलसीदास में है।"
+  },
+  {
+   "i": 24,
+   "score": 4,
+   "problem": "Slightly stiff translation of 'calls down' ('नीचे पुकारते हैं')",
+   "rewrite": "विभीषण राम के शिविर के ऊपर आकाश में ठहरते हैं, और नीचे आवाज़ लगाते हैं, «मैं रावण का छोटा भाई हूँ।"
+  },
+  {
+   "i": 25,
+   "score": 4,
+   "problem": "Unidiomatic in devotional/mythological context ('शरण माँगने आया हूँ' vs 'शरण में आया हूँ')",
+   "rewrite": "मैं शरण में आया हूँ»।"
+  },
+  {
+   "i": 26,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 27,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 28,
+   "score": 4,
+   "problem": "Stiff translation of 'advise caution' ('सावधानी की सलाह देते हैं')",
+   "rewrite": "सभा में बाक़ी लोग भी सावधान रहने की सलाह देते हैं। सिर्फ़ हनुमान उनके पक्ष में बोलते हैं।"
+  },
+  {
+   "i": 29,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 30,
+   "score": 2,
+   "problem": "Literal calque of English idiom 'fits well' ('ठीक बैठता है') for a person's arrival",
+   "rewrite": "ऐसे में इनका यहाँ आना बिल्कुल वाजिब है»।"
+  },
+  {
+   "i": 31,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 32,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 33,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 34,
+   "score": 4,
+   "problem": "Devotional address to Lord Ram requires 'आपका' rather than 'तुम्हारा'; 'अभयदान देता हूँ' is more idiomatic",
+   "rewrite": "और फिर आता है वो वचन। «जो एक बार भी मेरी शरण में आकर कहे कि मैं आपका हूँ, उसे मैं सब प्राणियों से अभयदान देता हूँ।"
+  },
+  {
+   "i": 35,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 36,
+   "score": 4,
+   "problem": "Unidiomatic 'जानते-समझते' instead of natural 'जानते-बूझते'",
+   "rewrite": "दूसरी कसौटी का नतीजा: सुग्रीव ने सचमुच उन्हें जासूस कहा था, और राम ने सब जानते-बूझते उन्हें अपनाया।"
+  },
+  {
+   "i": 37,
+   "score": 3,
+   "problem": "Translated idiom 'ध्यान नहीं दिलाता' and flat punctuation on question fragment 'ये सब कब हुआ'",
+   "rewrite": "अब वो हिस्सा, जिस पर टीवी का मशहूर धारावाहिक भी हमारा ध्यान नहीं खींचता—कि ये सब आख़िर हुआ कब था।"
+  },
+  {
+   "i": 38,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 39,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 40,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 41,
+   "score": 4,
+   "problem": "Stilted translation of 'crowns him as king' ('राजा के रूप में अभिषेक करते हैं')",
+   "rewrite": "और वहीं, समुद्र के किनारे, वानर सेनापतियों के बीच, राम विभीषण का लंका के राजा के रूप में राज्याभिषेक कर देते हैं।"
+  },
+  {
+   "i": 42,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 43,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 44,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 45,
+   "score": 3,
+   "problem": "Calqued metaphor 'मुकुट दिया गया था' and redundant clause structure copied from English",
+   "rewrite": "मुकुट युद्ध से पहले मिला था, और वो भी ख़ुद राम ने दिया।"
+  },
+  {
+   "i": 46,
+   "score": 2,
+   "problem": "Literal translation of English 'crown came first' ('मुकुट पहले आया')",
+   "rewrite": "तीसरी कसौटी का नतीजा: मुकुट पहले मिला, और वो भी ख़ुद राम से मिला।"
+  },
+  {
+   "i": 47,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 48,
+   "score": 4,
+   "problem": "Ambiguous 'सेना के साथ लड़ रहे हैं' (could mean against); 'सेना की तरफ़ से' is clearer",
+   "rewrite": "विभीषण राम की सेना की तरफ़ से लड़ रहे हैं, और अपनी गदा से रावण के घोड़ों को मार गिराते हैं।"
+  },
+  {
+   "i": 49,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 50,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 51,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 52,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 53,
+   "score": 4,
+   "problem": "Repetitive subject noun ('लक्ष्मण... और लक्ष्मण') instead of a natural pronoun",
+   "rewrite": "वो भाला लक्ष्मण को लगता है, और वो वहीं गिर पड़ते हैं।"
+  },
+  {
+   "i": 54,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 55,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 56,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 57,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 58,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 59,
+   "score": 4,
+   "problem": "Academic/translated phrasing 'हमें... नहीं मिली' instead of natural oral narration",
+   "rewrite": "ये कहावत न तो वाल्मीकि रामायण में मिलती है, और न तुलसीदास के रामचरितमानस में।"
+  },
+  {
+   "i": 60,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 61,
+   "score": 3,
+   "problem": "Literal calque of English 'remember by heart' ('ग्रंथों को ज़ुबानी याद रखते हैं')",
+   "rewrite": "बल्कि जिन दो ग्रंथों की बातें लोगों की ज़ुबान पर रहती हैं, वो दोनों विभीषण की तारीफ़ करते हैं।"
+  },
+  {
+   "i": 62,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 63,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 64,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 65,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 66,
+   "score": 3,
+   "problem": "Literal translation of 'date is set/known'; in Hindi 'तारीख़ तय है' implies future scheduling",
+   "rewrite": "तो उन्हें गद्दार किसने बनाया? एक कवि ने, और उसका साल भी साफ़ मालूम है।"
+  },
+  {
+   "i": 67,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 68,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 69,
+   "score": 2,
+   "problem": "Gender agreement error: feminine 'आवाज़' requires 'बन जाती है', not 'बन जाता है'",
+   "rewrite": "वहाँ मेघनाद अपने चाचा से जो कहता है, वही धोखे की सबसे तीखी आवाज़ बन जाती है।"
+  },
+  {
+   "i": 70,
+   "score": 2,
+   "problem": "Literal translation of English metaphor 'look upon him more softly' ('नरमी से देखती हैं')",
+   "rewrite": "कुछ और रामायणों में उन्हें बड़ी हमदर्दी से दिखाया गया है।"
+  },
+  {
+   "i": 71,
+   "score": 3,
+   "problem": "Grammatical clash in indirect speech ('विनती करता है कि... रक्षा करना' instead of 'रक्षा करें')",
+   "rewrite": "कंबन की तमिल रामायण में कुंभकर्ण, जो आख़िर तक रावण के साथ रहता है, राम से विनती करता है कि वो विभीषण की रक्षा करें।"
+  },
+  {
+   "i": 72,
+   "score": 4,
+   "problem": "Unidiomatic expression 'देश निकाला मिलता है' instead of 'देशनिकाला दे दिया जाता है'",
+   "rewrite": "और थाईलैंड की रामकियेन में वो राज ज्योतिषी हैं, जिन्हें राजा के सपने का सच्चा मतलब बताने पर देशनिकाला दे दिया जाता है।"
+  },
+  {
+   "i": 73,
+   "score": 3,
+   "problem": "Elliptical clause missing a main verb/predicate ('कविता की [देन है]'), copied from English",
+   "rewrite": "पाँचवीं कसौटी का नतीजा: कहावत लोक से आई है, और गद्दार वाली छवि उन्नीसवीं सदी की कविता की देन है।"
+  },
+  {
+   "i": 74,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 75,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 76,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 77,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 78,
+   "score": 2,
+   "problem": "Literal calque of English 'using inside family information' ('परिवार के अंदर की जानकारी का इस्तेमाल करना')",
+   "rewrite": "ये सिर्फ़ सभा से उठकर चले जाना नहीं है, बल्कि अपने ही परिवार के अंदरूनी राज़ खोलना है।"
+  },
+  {
+   "i": 79,
+   "score": 4,
+   "problem": "Awkward calque of 'that first night' ('पहली रात सुग्रीव की बात')",
+   "rewrite": "क्या तुम्हें उस पहली रात सुग्रीव की कही बात याद है? जो अपने सगे भाई को छोड़ सकता है, वो किसे नहीं छोड़ेगा?"
+  },
+  {
+   "i": 80,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 81,
+   "score": 3,
+   "problem": "Literal translation of English idiom 'weigh this against everything else' ('बाक़ी सब बातों के साथ तौलो')",
+   "rewrite": "पर ज़रा इसे बाकी बातों के तराज़ू पर भी तौलो। उन्होंने भरी सभा में रावण को तब चेताया था, जब एक भी सैनिक नहीं मरा था।"
+  },
+  {
+   "i": 82,
+   "score": 4,
+   "problem": "Abrupt, clipped antithesis copied from English ('धिक्कार मिली, कोई इनाम नहीं')",
+   "rewrite": "इसके लिए उन्हें सिर्फ़ धिक्कार मिली, कोई इनाम नहीं। और मुकुट तो उन्हें युद्ध से पहले ही मिल चुका था।"
+  },
+  {
+   "i": 83,
+   "score": 3,
+   "problem": "Fragmented phrasing and literal translation of 'falls' and 'grieves for him'",
+   "rewrite": "और एक आख़िरी दृश्य। जब रावण का अंत होता है, तो विभीषण शोक में डूब जाते हैं।"
+  },
+  {
+   "i": 84,
+   "score": 4,
+   "problem": "Stiff translation in quote ('भाई के रूप में मेरा दुश्मन था' vs mythological 'शत्रु था')",
+   "rewrite": "पर उसका अंतिम संस्कार करने से साफ़ मना कर देते हैं। वो कहते हैं, «वो क्रूर था, भाई के रूप में मेरा शत्रु था»।"
+  },
+  {
+   "i": 85,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 86,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 87,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 88,
+   "score": 3,
+   "problem": "Grammatical agreement error ('अकेले वो इंसान' instead of 'अकेला') and awkward question structure",
+   "rewrite": "तो तुम क्या कहोगे? एक गद्दार, या पूरी लंका में अकेला वो इंसान जिसने सच बोला?"
+  },
+  {
+   "i": 89,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

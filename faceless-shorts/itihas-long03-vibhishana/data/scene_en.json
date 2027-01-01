@@ -1,0 +1,533 @@
+{
+ "title": "Itihas Untold long-form #2 (en): Indrajit",
+ "lang": "en",
+ "speakers": {
+  "narrator": "narrator_en"
+ },
+ "segments": [
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "In front of the whole court, Ravan kicked his own brother. Vibhishan fell, got up, and walked over to the enemy.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "That's the story most of us grew up with. And it's why you'll rarely meet a boy named Vibhishan.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "But open Valmiki's Ramayana, and the kick isn't where you expect it.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "Instead you'll find a king crowned before the war had even begun, a spear meant for Vibhishan that struck someone else, and a funeral he refused to perform.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "Today we check five things everyone believes about Vibhishan, one verse at a time.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "And at the end, the one charge that still sticks.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "Lanka's war council. Hanuman has burned the city, and Ram's army is gathering across the sea.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "One voice in the hall keeps saying the same thing. Give Sita back.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "He even paints the picture for them. Before those monkeys, big as mountain peaks, with teeth and claws for weapons, come rushing at Lanka, give Mythili back to Ram.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "That voice is Vibhishan, Ravan's youngest brother.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "Ravan's answer, in Valmiki, is words. Harsh ones.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "A curse upon you. You disgrace our family.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "And then Vibhishan rises into the sky, mace in hand, with four companions, and leaves.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "So where does the kick come from? Mainly from Tulsidas. In the Ramcharitmanas, Ravan does kick him, and Vibhishan clasps his brother's feet again and again before he goes.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "One honest footnote: Ralph Griffith, who translated Valmiki in the eighteen-seventies, notes that one old regional version of the text, the Bengal recension, also has the kick.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "So in the standard text most of India reads, the brother isn't kicked out. He chooses to leave.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_one_the_kick",
+   "text": "Scorecard, check one: the kick. Not in the standard Valmiki. Tulsidas, yes.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "Vibhishan stops in the sky above Ram's camp and calls down. I am Ravan's younger brother.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "I have come for refuge.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "The first to answer is Sugriv, king of the monkeys. This is Ravan's spy, he says.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "Kill him, along with his ministers.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "Others in the council urge caution. Only Hanuman speaks for him. He has seen the wickedness in Ravan, Hanuman says, and the valour in you.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "His coming here makes sense.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "Sugriv tries one more argument. If he can leave his own brother, whom won't he leave?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "Ram's reply is gentle, and a little pointed. Not all brothers are like Bharat.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "And then the vow.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "Whoever comes to me even once, saying I am yours, I protect from every being.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "Bring him here, Sugriv. Even if it were Ravan himself.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_two_a_spy,_kill_him",
+   "text": "Check two: the spy. Sugriv really did call him one. And Ram took him in anyway, with his eyes open.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_three_king_before_the_war",
+   "text": "Here is the part the famous TV scene doesn't make you notice. When it happens.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_three_king_before_the_war",
+   "text": "Vibhishan comes down and falls at Ram's feet. He says he has given up Lanka, his friends, his wealth.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_three_king_before_the_war",
+   "text": "Ram promises to kill Ravan and make Vibhishan king. Then he asks Lakshman to bring water from the sea.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_three_king_before_the_war",
+   "text": "And there, on the shore, among the monkey chiefs, Ram consecrates Vibhishan king of Lanka.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_three_king_before_the_war",
+   "text": "Not one arrow has been fired. The bridge hasn't even been built.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_three_king_before_the_war",
+   "text": "Lanka still stands across the water, ruled by Ravan.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_three_king_before_the_war",
+   "text": "So the next time someone says Vibhishan switched sides for the throne, remember who made the first move.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_three_king_before_the_war",
+   "text": "The crown was offered before the war, by Ram.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_three_king_before_the_war",
+   "text": "Check three: the crown came first, and it came from Ram.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "Now jump to the last days of the war.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "Vibhishan is fighting beside Ram's army, and with his mace he kills Ravan's horses.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "Ravan hurls a spear straight at him.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "Lakshman's arrows save him.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "Ravan turns to Lakshman. Because you saved Vibhishan, he says, take this instead.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "And he throws a second spear.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "It strikes Lakshman, and he falls.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "If you watched our Indrajit video, you know what comes next. This is the spear that sends Hanuman for his second mountain.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "So the man everyone calls a traitor is the man Lakshman took a spear for.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_four_the_spear",
+   "text": "Check four: Ram's own brother bled for Ravan's brother.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "And then there's the line. Ghar ka bhedi, Lanka dhaaye. The insider who brings down Lanka.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "We couldn't find it in Valmiki. It isn't in Tulsidas either. It's a folk proverb.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "In fact, the two texts most people know by heart praise Vibhishan.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "In the Manas, even after the kick, his parting words are a surrender, not a betrayal.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "Ram is true to his resolve, he tells Ravan, and your court is in the grip of time.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "I go to Ram for refuge now. Don't blame me.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "So who painted him as the traitor? One poet, with a date.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "In 1861, Michael Madhusudan Dutt wrote the Meghnad Badh Kavya in Bengali, told from Lanka's side.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "There, Vibhishan leads Lakshman into the temple where an unarmed Meghnad is killed, and Meghnad's speech to his uncle is the voice of betrayal.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "Other tellings soften him even more. In Kamban's Tamil Ramayana, Kumbhakarna, the brother who stays loyal to Ravan, asks Ram to keep Vibhishan safe.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "And in Thailand's Ramakien, he's a court astrologer, banished for reading the king's dream truthfully.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "check_five_ghar_ka_bhedi",
+   "text": "Check five: the proverb is folk, and the picture of him as a traitor comes from a nineteenth-century poem.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "So is Vibhishan cleared? Not completely. There's one charge left, and it's a fair one.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "Leaving is one thing. Leaking is another.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "His ministers slip into Lanka and come back with its defences.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "And it's Vibhishan who tells Ram's side about Nikumbhila, the one place where Indrajit can be beaten.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "That's not just walking out. That's using what he knew from inside the family.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "Remember Sugriv on the first night? If he can leave his own brother, whom won't he leave?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "On this one point, Sugriv wasn't entirely wrong.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "But weigh it against the rest. He warned Ravan in open court before a single soldier died.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "He was cursed for it, not paid for it. And the crown came to him before the war.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "And one more scene. When Ravan finally falls, Vibhishan grieves for him.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "But he won't perform his funeral. He was cruel, Vibhishan says, my enemy in the guise of a brother.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "It's Ram who answers. Hostilities end with death. He is your brother. Perform his rites.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "So the man who walked out on Ravan had to be told by Ravan's enemy to forgive him.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "Traitor? Or the only one in Lanka who told the truth?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_charge_that_sticks",
+   "text": "Tell us in the comments. And if you think we missed a verse, send it. We'll check it.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "title": "Bigg Boss itna viral kaise? 3 pal, reels aur Hotstar ka server",
+ "brand": "Tech ki Tapri",
+ "lang": "hi",
+ "pillar": "how tech works",
+ "captions_script": "latin-hinglish",
+ "voice": "VoxCPM2 voice D (design_3) + post chain",
+ "music": "audio/hype_mumbai.mp3",
+ "jingle": "",
+ "jingle_start": 5.4,
+ "music_start": 0.0,
+ "music_level": -13,
+ "tempo": 1.07,
+ "sources": [
+  "Bigg Boss S20: 1 billion hours of watch-time on JioHotstar in under 60 days; 3.5 billion votes (+71% vs S19), voters +48% (JioStar figures, Deadline exclusive 6 Nov 2026: https://deadline.com/2026/11/jiohotstar-big-boss-season-20-1-billion-hours-watch-time-1237215358/).",
+  "Reiss & Wiltz 2004, Why People Watch Reality TV, Media Psychology 6(4): status (feeling more important than the people shown) was the main motive of reality-TV fans.",
+  "Krach et al. 2011 PLoS ONE (Your flaws are my pain) + Melchers et al. 2015 NeuroImage: vicarious embarrassment activates anterior cingulate and anterior insula, regions involved in feeling others' pain.",
+  "Rathje, Van Bavel & van der Linden 2021 PNAS: posts about the out-group were shared about twice as often (political posts; applied to fandoms as an analogy).",
+  "JioHotstar engineering blog (Oct 2024): scaled to 59 million concurrent streams; principle 'The video must play!'.",
+  "Song (outro): Bas Jhut – Seedhe Maut (Encore ABJ = Abhijay Negi, Calm = Siddhant Sharma), prod. Hurricane, from DL91 FM (Seedhe Maut, Hurricane & DL91 ERA), released 15 May 2025, ℗ 2025 DL91 ERA (official Topic upload rtMR_JEKGhw).",
+  "JioHotstar YouTube: 'Bigg Boss 20 | Streaming 6th September | JioHotstar' (20 s teaser), 65,802,268 views (yt-dlp listing, 26 Nov 2026).",
+  "Ormax StreamView via Indian Express (23 Sep 2026): Bigg Boss 20 crossed 20 million weekly streaming viewers (21.0M), up from 16.8M the previous week; the week of Salman's Weekend Ka Vaar takedown of body-shaming trolls (Sep 19-20).",
+  "Our count (26 Nov 2026, two YouTube searches + JioHotstar uploads): 21 uploads of the shirtless/anti-trolls moment across 17 channels (incl. COLORS full episode 2.73M, Hungama 583k, Lallantop), total 3.9M views.",
+  "Chest-pain promo: Hindustan Times 20 Sep 2026: the promo showed Salman holding his chest; fans worried; it was a prank to call out Qazi Touqeer, who had faked a medical emergency in week 1; Salman: 'The bigg boss promo should not have been cut like the way it was cut ... Guess it's the format that they use in promoting the shows, I apologise on their behalf.'",
+  "Curiosity gap: Loewenstein 1994, The psychology of curiosity, Psychological Bulletin 116(1) (information-gap theory); review Kidd & Hayden 2015, Neuron.",
+  "JioHotstar's own episode description (msvAk_YR1mg, 17 Nov 2026): '100+ cameras tracking their every move 24/7'; the episode: Salman plays a video clip as proof against Rhiti."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "tag": "65.8M VIEWS",
+   "pose": "point",
+   "text": "बिग बॉस बीस के सिर्फ़ बीस सेकंड के टीज़र पर करीब साढ़े-छह-करोड़ व्यूज़ आ गए! ये बीस साल पुराना शो आज भी इतना वायरल कैसे है?",
+   "caps": "*Bigg Boss 20 ke | sirf *20 second ke teaser par | kareeb *6.5-crore views aa gaye! | Ye 20 saal purana show | aaj bhi itna *viral kaise hai?"
+  },
+  {
+   "key": "reels",
+   "tag": "JAWAB: REELS",
+   "pose": "explain",
+   "text": "और इसका जवाब है रील्स! ये शो ऐसे मोमेंट्स बनाता है, जिनकी क्लिप्स सीधे तुम्हारे फ़ोन तक पहुँचती हैं।",
+   "caps": "Aur iska jawab hai *reels! | Ye show aise *moments banata hai, | jinki clips | *seedhe tumhare phone tak pahunchti hain."
+  },
+  {
+   "key": "m1",
+   "tag": "PAL #1: SHIRTLESS",
+   "pose": "point",
+   "text": "पहला मोमेंट देखो: ट्रोल्स को जवाब देते हुए सलमान ने शर्ट उतार दी, और उस हफ़्ते स्ट्रीमिंग व्यूअरशिप एक-करोड़-अड़सठ-लाख से सीधे दो-करोड़-दस-लाख पहुँच गई!",
+   "caps": "*Pehla moment dekho: | trolls ko jawab dete hue | *Salman ne shirt utaar di, | aur us hafte | streaming viewership | *1.68-crore se seedhe 2.1-crore | pahunch gayi!"
+  },
+  {
+   "key": "m1why",
+   "tag": "KYUN CHALA?",
+   "pose": "explain",
+   "text": "आख़िर ये चला क्यों? रिसर्च कहती है कि रियलिटी टीवी में सबसे ज़्यादा मज़ा तब आता है, जब किसी को उसके किए का सबक मिलता है।",
+   "caps": "*Aakhir ye chala kyun? | Research kehti hai ki | reality TV mein *sabse zyada maza | tab aata hai, | jab kisi ko uske kiye ka | *sabak milta hai."
+  },
+  {
+   "key": "m1clips",
+   "tag": "1 PAL = 21 VIDEO",
+   "pose": "point",
+   "text": "बाक़ी काम रील्स ने कर दिया: हमने गिना तो सोलह चैनलों पर इस एक मोमेंट के इक्कीस वीडियो मिले, जिन पर करीब चालीस लाख व्यूज़ आए!",
+   "caps": "Baaki kaam *reels ne kar diya: | hamne gina to | *16 channelon par | is ek moment ke *21 video mile, | jin par | kareeb *40 lakh views aaye!"
+  },
+  {
+   "key": "m2",
+   "tag": "PAL #2: CHEST PAIN",
+   "pose": "shrug",
+   "text": "अब दूसरा मोमेंट देखो: प्रोमो में सलमान के सीने में दर्द उठा, फ़ैन्स डर गए, पर एपिसोड में वो क़ाज़ी को सबक सिखाने वाला प्रैंक निकला।",
+   "caps": "*Ab doosra moment dekho: | promo mein Salman ke | *seene mein dard utha, | fans dar gaye, | par episode mein | wo Qazi ko sabak | sikhane wala *prank nikla."
+  },
+  {
+   "key": "m2why",
+   "tag": "CURIOSITY GAP",
+   "pose": "explain",
+   "text": "इसे कहते हैं क्यूरियोसिटी गैप: अधूरी बात तुम्हारे दिमाग़ से निकलती ही नहीं, और ख़ुद सलमान ने भी माना कि प्रोमो ऐसे नहीं कटना चाहिए था।",
+   "caps": "Ise kehte hain | *curiosity gap: | adhoori baat | *tumhare dimaag se nikalti hi nahi, | aur khud *Salman ne bhi maana | ki promo | *aise nahi katna chahiye tha."
+  },
+  {
+   "key": "m3",
+   "tag": "PAL #3: VIDEO PROOF",
+   "pose": "point",
+   "text": "और तीसरा मोमेंट देखो: वीकेंड के वार में वीडियो प्रूफ़ दिखाया गया, क्योंकि घर में सौ से ज़्यादा कैमरे लगे हैं, जो चौबीसों घंटे सब कुछ रिकॉर्ड करते हैं!",
+   "caps": "*Aur teesra moment dekho: | Weekend ke Vaar mein | *video proof dikhaya gaya, | kyunki ghar mein | *100 se zyada camere lage hain, | jo chaubeeson ghante | sab kuch record karte hain!"
+  },
+  {
+   "key": "m3war",
+   "tag": "TEAM VS TEAM → VOTE",
+   "pose": "explain",
+   "text": "सबूत आते ही दोनों टीमों के फ़ैन्स में घमासान छिड़ जाता है, ऐसी पोस्ट्स को करीब दोगुने शेयर मिलते हैं, और ये पूरी लड़ाई साढ़े तीन अरब वोटों पर जाकर ख़त्म होती है!",
+   "caps": "Saboot aate hi | *dono teamon ke fans mein | ghamasaan chhid jaata hai, | aisi posts ko | kareeb *double share milte hain, | aur ye poori ladai | *saade teen arab voton par | jaakar khatam hoti hai!"
+  },
+  {
+   "key": "server",
+   "tag": "THE VIDEO MUST PLAY",
+   "pose": "thumbs",
+   "text": "और ये सब संभालता है हॉटस्टार का सर्वर, जो क्रिकेट में पाँच-करोड़-नब्बे-लाख स्ट्रीम्स झेल चुका है, और फंडा बस एक ही है: वीडियो चलता रहना चाहिए!",
+   "caps": "Aur ye sab sambhalta hai | *Hotstar ka server, | jo cricket mein | *5.9-crore streams | jhel chuka hai, | aur funda bas ek hi hai: | *video chalta rehna chahiye!"
+  },
+  {
+   "key": "loop",
+   "tag": "THE FORMULA",
+   "pose": "chai",
+   "text": "तो फ़ॉर्मूला एकदम सीधा है: पहले क्लिप बनने लायक मोमेंट्स, फिर रील्स, फिर फ़ैन वॉर, फिर वोट्स, और अगले हफ़्ते फिर वही सब!",
+   "caps": "To *formula ekdum seedha hai: | pehle *clip banne layak moments, | phir reels, phir fan war, | phir votes, | aur *agle hafte phir wahi sab!"
+  },
+  {
+   "key": "cta",
+   "tag": "COMMENT \"LOOP\"",
+   "pose": "wave",
+   "text": "क्या पूरा ब्रेकडाउन चाहिए? कमेंट में लूप लिखो, और बताओ कि तुम्हें इस सीज़न का सबसे वायरल पल कौन-सा लगा?",
+   "caps": "*Kya poora breakdown chahiye? | Comment mein *LOOP likho, | aur batao ki | tumhe is season ka | *sabse viral pal | kaun-sa laga?"
+  },
+  {
+   "key": "outro",
+   "tag": "CODING SOUNDTRACK",
+   "pose": "chai",
+   "text": "हरिकेन की बीट पर एनकोर और काल्म के फ़्लो के साथ, आज का कोडिंग साउंडट्रैक है सीधे मौत का बस झूठ! क्योंकि जैसा प्रोमो कटता है, वैसी ही रियलिटी दिखती है, बाक़ी सब बस झूठ है!",
+   "caps": "*Hurricane ki beat par | Encore aur Calm ke flow ke saath, | aaj ka *coding soundtrack hai | *Seedhe Maut ka Bas Jhut! | Kyunki jaisa promo katta hai, | waisi hi *reality dikhti hai, | baaki sab *bas jhut hai!"
+  }
+ ],
+ "end_card": false,
+ "outro_song": {
+  "file": "audio/bas_jhut_clip.wav",
+  "drop": 19.0,
+  "lead": 0.1,
+  "under_db": -12,
+  "title": "BAS JHUT",
+  "artists": "SEEDHE MAUT · HURRICANE",
+  "cover": "media/bas_jhut_cover.jpg",
+  "credit": "Bas Jhut – Seedhe Maut (prod. Hurricane) · DL91 FM",
+  "source": "song 0-34 s from the official Topic upload rtMR_JEKGhw; beat hits at 19.00 s after a break"
+ },
+ "tail": 9.6
+}

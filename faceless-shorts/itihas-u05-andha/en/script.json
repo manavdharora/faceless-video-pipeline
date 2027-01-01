@@ -1,0 +1,58 @@
+{
+ "brand": "Itihas Untold",
+ "lang": "en",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "name": "Viraj - Rich, Confident and Expressive",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75
+ },
+ "series": "Upanishad 5",
+ "title": "Forwarded without reading? The Upanishads saw it coming | Upanishads #5 #shorts",
+ "header": "The blind leading the blind",
+ "hook": "Forwarded it<br><b>without checking?</b>",
+ "sources": [
+  "Katha Upanishad 1.2.5 (wisdomlib doc145182, opened): 'Living in the middle of ignorance and regarding themselves as intelligent and learned, the ignorant go round and round, in many crooked ways, like the blind led by the blind.' Yama speaks to Nachiketa.",
+  "Mundaka Upanishad 1.2.8 (opened): nearly the same verse.",
+  "The forwarded message is our own example. Say the same idea is in the Upanishad, never that the idiom came from it."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "pace": "brisk",
+   "text": "A message landed in the group. Nobody checked it. Everybody forwarded it! The Upanishads described this mistake long ago."
+  },
+  {
+   "key": "verse",
+   "pace": "normal",
+   "text": "In the Katha Upanishad, Yama tells the boy Nachiketa: some people live in the dark of ignorance, and still think they are very wise."
+  },
+  {
+   "key": "blind",
+   "pace": "slow",
+   "text": "They go round and round on crooked roads, like the blind being led by the blind."
+  },
+  {
+   "key": "mundaka",
+   "pace": "normal",
+   "text": "The Mundaka Upanishad says it too, in almost the same words."
+  },
+  {
+   "key": "who",
+   "pace": "slow",
+   "text": "But blind here doesn't mean someone who can't see. It means someone who doesn't know that they don't know."
+  },
+  {
+   "key": "today",
+   "pace": "normal",
+   "text": "Today the same thing happens on your phone. One person sends it without checking. The next one believes it. And the third sends it to ten more."
+  },
+  {
+   "key": "cta",
+   "pace": "normal",
+   "text": "So check once before you forward. And be honest: which fake story did you once believe?"
+  }
+ ]
+}

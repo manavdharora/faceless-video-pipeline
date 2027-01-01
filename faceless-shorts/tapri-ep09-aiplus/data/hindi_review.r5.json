@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.62,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Literal calque 'इसके लिए एलिजिबल हो' sounds bureaucratic rather than conversational.",
+   "rewrite": "अगर तुम अठारह साल से ऊपर के हो और कॉलेज या यूनिवर्सिटी में पढ़ते हो, तो तुम भी इसका फ़ायदा उठा सकते हो।"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Telegraphic fragment copied from English bullet points lacking a verb in the second sentence.",
+   "rewrite": "इसमें क्या-क्या मिलेगा? तुम्हें मिलेगी डबल लिमिट, चार-सौ जीबी स्टोरेज, और जेमिनी ओम्नी से वीडियो बनाने का मौका!"
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "Stiff translation; causative 'वेरिफ़ाई करवा लो' is more natural than 'वेरिफ़ाई करो' for third-party verification.",
+   "rewrite": "गूगल के स्टूडेंट पेज पर जाकर शीयर-आईडी से अपना स्टूडेंट स्टेटस वेरिफ़ाई करवा लो, और पेमेंट मेथड ऐड कर लो।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Literal translation of 'the catch here is that'; Hindi naturally uses 'यह है कि' rather than 'यहाँ है कि'.",
+   "rewrite": "और असली पेंच तो यह है कि साल ख़त्म होते ही हर महीने तीन-सौ-निन्यानवे रुपये कटने लगेंगे।"
+  },
+  {
+   "i": 5,
+   "score": 4,
+   "problem": "Incomplete conditional clause; missing auxiliary verb 'है' in 'अगर आगे नहीं रखना'.",
+   "rewrite": "तो क्लेम करते ही कैलेंडर में रिमाइंडर लगा लो, और अगर आगे नहीं रखना है, तो साल पूरा होने से पहले कैंसिल कर देना।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Unnatural word order due to literal translation; the verb 'है' should precede the track title.",
+   "rewrite": "आज का कोडिंग साउंडट्रैक है यंग डीएसए का हुड टॉक, यानी पुणे का कड़क स्ट्रीट रैप! यंग भाऊ बिग बॉस में हैं, तो उन्हें जियोहॉटस्टार पर वोट करो!"
+  }
+ ]
+}

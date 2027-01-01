@@ -1,0 +1,632 @@
+{
+ "title": "Itihas Untold long-form #4 (hi): Markandeya",
+ "lang": "hi",
+ "space": "forest",
+ "speakers": {
+  "narrator": "narrator_hi"
+ },
+ "segments": [
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "पूरी सृष्टि ख़त्म हो चुकी है। न धरती बची है, न आसमान, न देवता।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "चारों तरफ़ बस काला पानी है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "और उस पानी में एक बूढ़ा आदमी अब भी ज़िंदा है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "वो इतने समय से भटक रहा है कि अब उसने किनारा ढूँढना भी छोड़ दिया है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "तभी उसे एक पेड़ दिखता है, और उसकी डाल पर एक बच्चा बैठा है, जो उसे देखकर कहता है कि तुम थक गए होगे, आओ, मेरे भीतर आराम कर लो।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "ये कहानी महाभारत की है। और उस बच्चे के भीतर उसे जो दिखा, ब्रह्मांड के बारे में उससे अनोखी बात मैंने आज तक नहीं पढ़ी।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "ये बूढ़े आदमी हैं ऋषि मार्कण्डेय। वनवास के दिनों में वो ये कहानी युधिष्ठिर को सुना रहे हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "और ऐसे सुना रहे हैं जैसे सब अपनी आँखों से देखा हो।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "वो बताते हैं कि सबसे पहले बारिश रुक जाती है। बरसों तक एक बूँद नहीं गिरती।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "कमज़ोर लोग हज़ारों की तादाद में मरने लगते हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "फिर आसमान में एक साथ सात सूरज निकलते हैं। वो नदियाँ पी जाते हैं, समंदर पी जाते हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "गीला हो या सूखा, जो भी बचता है, राख हो जाता है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "उसके बाद आग आती है। ऐसी आग जो ज़मीन को चीरती हुई पाताल तक पहुँच जाती है, और उसे देखकर देवता भी डर जाते हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "और फिर बादल घिरते हैं। मार्कण्डेय कहते हैं कि वो हाथियों के झुंड जैसे लगते थे, जिन्होंने बिजली की मालाएँ पहन रखी हों।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "कोई नीला, कोई हल्दी जैसा पीला।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "बारह साल तक लगातार बारिश होती है। पहाड़ टूट जाते हैं, और धरती डूब जाती है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "अब एक बात ध्यान से सुनना।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "नासा भी कहता है कि हमारा सूरज धीरे-धीरे और तेज़ हो रहा है, और क़रीब दो अरब साल बाद उसकी गर्मी से समंदर सूखने लगेंगे।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "इसका मतलब ये नहीं कि महाभारत लिखने वालों के पास दूरबीन थी।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "एक तरफ़ कहानी है, तो दूसरी तरफ़ हिसाब। पर दोनों ने उसी सूरज को देखा जो हमें ज़िंदगी देता है, और दोनों को उसी में अंत भी दिखा।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "तो सब कुछ मिट चुका है, पर मार्कण्डेय अब भी बचे हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "वो उस पानी पर भटकते रहते हैं। और कहते हैं कि बस मैं अकेला बचा था।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "न कहीं किनारा मिलता है, न रुकने की जगह। और तभी उस ख़ालीपन के बीच उन्हें बरगद का एक विशाल पेड़ दिखता है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "उसकी एक डाल पर छोटा सा बिछौना है, और उस पर रोशनी से दमकता एक बालक बैठा है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "और मुझे इस कहानी की सबसे प्यारी बात यही लगती है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "मार्कण्डेय भूत, वर्तमान और भविष्य, तीनों जानते हैं। फिर भी वो समझ नहीं पाते कि ये बच्चा है कौन।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "पहले बच्चा ही बोलता है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.45
+  },
+  {
+   "spk": "child",
+   "sec": "two_the_child_on_the_tree",
+   "text": "«मैं जानता हूँ कि आप थक गए हैं। मेरे शरीर के भीतर आ जाइए, और जब तक मन करे, आराम कीजिए।»",
+   "style": "child",
+   "pause": 0.9
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "फिर वो अपना मुँह खोलता है। और मार्कण्डेय चाहकर भी ख़ुद को रोक नहीं पाते।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "उन्हें लगा था कि भीतर अँधेरा होगा। पर वहाँ तो गंगा बह रही थी।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "यमुना भी थी, गोदावरी भी, कावेरी भी।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "वो एक के बाद एक नदियों के नाम लेते जाते हैं, जैसे कोई उन अपनों के नाम ले रहा हो जिन्हें वो खो चुका था।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "वहाँ समंदर था, हिमालय था। शहर थे, जंगल थे, शेर थे, खेतों में काम करते किसान थे।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "और आसमान में सूरज और चाँद, दोनों चमक रहे थे।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "जो कुछ बाहर मिट चुका था, वो सब यहाँ सलामत था।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "तो वो चलते गए। फल खाते जाते, और चलते जाते। कई सदियाँ बीत गईं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "पर उस बच्चे के शरीर का छोर उन्हें कभी नहीं मिला।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "ये दृश्य तुम्हें जाना-पहचाना लग रहा होगा। भागवत पुराण में यशोदा मैया नन्हे कृष्ण से मुँह खोलने को कहती हैं, ये देखने के लिए कि उन्होंने मिट्टी तो नहीं खाई।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "और उन्हें भी यही सब दिखता है। पहाड़, समंदर, चाँद और तारे।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "आख़िर में मार्कण्डेय हार मानकर उसी की शरण माँगते हैं। और तभी हवा का एक झोंका उन्हें बाहर ले आता है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "फिर वही काला पानी, और सामने मुस्कुराता हुआ वही बालक।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "मार्कण्डेय पूछते हैं, «आप कौन हैं? और पूरी सृष्टि को अपने भीतर समेटे यहाँ क्यों बैठे हैं?»",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "बालक कहता है,",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.45
+  },
+  {
+   "spk": "child",
+   "sec": "four_how_long_is_a_night",
+   "text": "«मैं नारायण हूँ। जब तक ब्रह्मा सो रहे हैं, मैं यहाँ बालक के रूप में रहता हूँ। जब वो जागेंगे, तो मैं सब कुछ फिर से रचूँगा।»",
+   "style": "child",
+   "pause": 0.9
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "तो ब्रह्मा की ये रात आख़िर कितनी लंबी होती है?",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "इसका हिसाब गीता में मिलता है। ब्रह्मा का एक दिन एक हज़ार महायुगों का होता है, और रात भी उतनी ही लंबी।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "पुराणों के हिसाब से ये हुए चार अरब बत्तीस करोड़ साल।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "तुमने शायद सुना होगा कि हमारी पृथ्वी की उम्र भी लगभग इतनी ही है, क़रीब साढ़े चार अरब साल।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "ये सच है, और बड़ा ही सुंदर संयोग है। पर पुराणों में ये संख्या युगों को जोड़कर निकली है, चट्टानों की जाँच करके नहीं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "फिर भी सोचो, उस ज़माने में कोई अरबों में गिनती कर रहा था।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "पुराणों में एक राजा थे, जिन्हें समय का ये खेल बहुत महँगा पड़ा।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "राजा ककुद्मी ब्रह्मा से पूछने गए कि अपनी बेटी रेवती का ब्याह किससे करें।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "वहाँ संगीत चल रहा था, तो वो उसके ख़त्म होने का इंतज़ार करने लगे।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "उनकी बात सुनकर ब्रह्मा हँस पड़े। बोले, «जितनी देर तुम यहाँ रुके, उतनी देर में धरती पर सत्ताईस चतुर्युग बीत गए।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "जिनके नाम तुम सोचकर आए थे, अब न वो रहे, न उनके नाती-पोते।»",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "अब एक ऐसी बात, जो शायद तुमने पहले न सुनी हो।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "मार्कण्डेय की ये कहानी एक और ग्रंथ में भी है, और वहाँ इसका अंत बिल्कुल अलग है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "भागवत पुराण में वो करोड़ों साल तक भटकते हैं। फिर उन्हें वही बालक मिलता है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "बालक साँस अंदर लेता है, और मार्कण्डेय एक मच्छर की तरह उसके भीतर खिंचे चले जाते हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "वो साँस छोड़ता है, और मार्कण्डेय फिर से पानी में आ गिरते हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "वो उस बालक को गले लगाने के लिए आगे बढ़ते हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "और बालक ग़ायब हो जाता है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "पेड़ भी ग़ायब। पानी भी ग़ायब।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "मार्कण्डेय अपने ही आश्रम में बैठे हैं, जैसे पहले बैठे थे।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "सब कुछ बस एक पल में हो गया।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "तो सच क्या है? एक ग्रंथ में उन्होंने प्रलय को जिया।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "दूसरे में उन्हें प्रलय बस एक पल के लिए दिखाया गया।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "ग्रंथ दो हैं, बालक एक ही है। पर दोनों में अंत बिल्कुल अलग है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "और भागवत पुराण तो इससे भी आगे की बात कहता है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "उसमें लिखा है कि हमारा ब्रह्मांड इकलौता नहीं है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "ऐसे अनगिनत ब्रह्मांड हैं, हर एक अपने आवरण में लिपटा हुआ।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "और वो सब अनंत में ऐसे घूम रहे हैं, जैसे हवा में धूल के कण।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "क्या ये वही मल्टीवर्स है जिसकी बात आज के वैज्ञानिक करते हैं?",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "नहीं। वो बिल्कुल अलग बात है, और उस पर तो ख़ुद वैज्ञानिक भी एकमत नहीं हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "पर सोचो, सदियों पहले किसी ने इस पूरी सृष्टि को देखकर कहा कि हो सकता है ये भी बस धूल का एक कण हो।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "तो फिर ये सब बनाया किसने? इसका एक बहुत पुराना जवाब मुझे सबसे ज़्यादा पसंद है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "ऋग्वेद का एक सूक्त पूछता है कि ये सृष्टि आई कहाँ से।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "और उसका अंत कुछ ऐसे होता है। जो सबसे ऊँचे आकाश से इसे देख रहा है, वही जानता है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "या शायद, वो भी नहीं जानता।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "अब वापस उसी वन में चलते हैं। मार्कण्डेय की कहानी पूरी हो चुकी है।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "युधिष्ठिर सुन रहे हैं, उनके भाई सुन रहे हैं। और वहीं उनके एक रिश्तेदार भी बैठे हैं, जो मिलने आए हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "मार्कण्डेय उन्हीं की तरफ़ मुड़ते हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "और कहते हैं कि बरगद की डाल पर बैठा वो बालक, जिसके भीतर पूरी सृष्टि थी, वो यही हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "जो तुम्हारे सामने बैठे हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "वो कृष्ण थे।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "तो जाते-जाते वही सवाल, जो ये दोनों ग्रंथ हमारे लिए छोड़ जाते हैं।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "क्या मार्कण्डेय ने सच में प्रलय को जिया था? या उन्हें वो सब बस एक साँस में दिखाया गया था?",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "कमेंट में एक या दो लिखकर बताओ। एक, उन्होंने जिया था।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "दो, उन्हें दिखाया गया था।",
+   "style": "warm, curious documentary storyteller, measured pace, clear Hindi diction"
+  }
+ ]
+}

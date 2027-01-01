@@ -1,0 +1,93 @@
+{
+ "title": "1 January se bina SIM ke WhatsApp band? Asli niyam",
+ "brand": "Tech ki Tapri",
+ "lang": "hi",
+ "pillar": "how tech works / how-to",
+ "captions_script": "latin-hinglish",
+ "voice": "VoxCPM2 voice D (design_3)",
+ "music": "audio/hype_mumbai.mp3",
+ "jingle": "",
+ "jingle_start": 5.4,
+ "music_start": 0.0,
+ "music_level": -13,
+ "tempo": 1.0,
+ "sources": [
+  "PIB, Ministry of Communications, 12 Dec 2026, 'SIM binding directions to messaging app providers effective from 1.1.2027': https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348812 (pdf saved: research/pib-2348812-sim-binding-2026-12-12.pdf)",
+  "PIB 10 Dec 2026, graded implementation: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348099",
+  "PIB 1 Dec 2025, original DoT directions of 28 Nov 2025 (apps named: WhatsApp, Telegram, Snapchat, Arattai, Sharechat, Josh, Jiochat, Signal): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197146"
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "tag": "NO SIM?",
+   "pose": "point",
+   "text": "फ़ोन से सिम निकाली, तो क्या व्हाट्सऐप भी बंद? एक-जनवरी से सरकार का नया नियम आ रहा है, और ये सिर्फ़ व्हाट्सऐप के लिए नहीं है।",
+   "caps": "Phone se *SIM nikaali, | to kya *WhatsApp bhi band? | *1-January se | sarkaar ka naya niyam | aa raha hai, | aur ye sirf | WhatsApp ke liye | nahi hai."
+  },
+  {
+   "key": "rule",
+   "tag": "SIM + PHONE",
+   "pose": "explain",
+   "text": "जिस नंबर से ऐप चलता है, वो सिम उसी फ़ोन में होनी चाहिए। और टेलीग्राम, सिग्नल, स्नैपचैट पर भी यही नियम है।",
+   "caps": "Jis *number se app chalta hai, | woh *SIM usi phone mein | honi chahiye. | Aur *Telegram, Signal, | *Snapchat par bhi | yahi niyam hai."
+  },
+  {
+   "key": "why",
+   "tag": "KYUN?",
+   "pose": "explain",
+   "text": "इसकी वजह है फ्रॉड। ठग सिम से अकाउंट बनाते हैं, फिर सिम हटाकर लोगों को लूटते हैं, और पकड़ में नहीं आते।",
+   "caps": "Iski wajah hai *fraud. | Thag SIM se | *account banaate hain, | phir *SIM hataakar | logon ko loot-te hain, | aur *pakad mein nahi aate."
+  },
+  {
+   "key": "old",
+   "tag": "EKDUM BAND NAHI",
+   "pose": "thumbs",
+   "text": "पर घबराओ मत, पुराना अकाउंट एकदम से बंद नहीं होगा। सिम नहीं मिली तो पहले नोटिफ़िकेशन आएगा, फिर कुछ पाबंदियाँ लग सकती हैं, और आख़िर में लॉगआउट हो सकता है।",
+   "caps": "Par ghabrao mat, | *purana account | ekdum se band *nahi hoga. | SIM nahi mili to | pehle *notification aayega, | phir kuch *paabandiyaan | lag sakti hain, | aur aakhir mein | *logout ho sakta hai."
+  },
+  {
+   "key": "new",
+   "tag": "NAYA ACCOUNT",
+   "pose": "point",
+   "text": "हाँ, एक-जनवरी से नया अकाउंट बिना सिम के नहीं बनेगा। और लैपटॉप पर व्हाट्सऐप वेब चलता रहेगा।",
+   "caps": "Haan, 1-January se | *naya account | bina SIM ke | *nahi banega. | Aur laptop par | *WhatsApp Web | chalta rahega."
+  },
+  {
+   "key": "send",
+   "tag": "BHEJO",
+   "pose": "wave",
+   "take": "t1", "text": "आज ही चेक करो, मम्मी-पापा का व्हाट्सऐप किसी पुराने नंबर पर तो नहीं चल रहा? ये वीडियो उन्हें भेज दो।",
+   "caps": "Aaj hi *check karo, | *Mummy-Papa ka WhatsApp | kisi *puraane number par to | nahi chal raha? | Ye video | unhein *bhej do."
+  },
+  {
+   "key": "cta",
+   "tag": "COMMENT \"SIM\"",
+   "pose": "wave",
+   "text": "और तुम्हारा व्हाट्सऐप किस सिम पर है, पहली या दूसरी? कमेंट में सिम लिखो, मैं चेकलिस्ट भेज दूँगा।",
+   "caps": "Aur tumhara WhatsApp | kis SIM par hai, | *pehli ya *doosri? | Comment mein *SIM likho, | main checklist | bhej dunga."
+  },
+  {
+   "key": "outro",
+   "tag": "CODING SOUNDTRACK",
+   "pose": "chai",
+   "text": "और आज का कोडिंग साउंडट्रैक है, वासु-कैंठ और अंश-फ़ॉर-श्योर का आई-मस्ट-नो। सिम तुम्हारे फ़ोन में है या नहीं? आई-मस्ट-नो!",
+   "caps": "Aur aaj ka | *coding soundtrack hai, | *Vasu-Kainth aur | *Ansh4sure ka | *IMUSTKNOW. | SIM tumhaare phone mein | hai ya nahi? | *I-must-know!"
+  }
+ ],
+ "end_card": false,
+ "outro_song": {
+  "file": "audio/imustknow_full.wav",
+  "drop": 7.9,
+  "lead": 0.1,
+  "under_db": -12,
+  "title": "IMUSTKNOW",
+  "cover": "media/imustknow_cover.jpg",
+  "artists": "VASU KAINTH · ANSH4SURE",
+  "credit": "Imustknow – Vasu Kainth & Ansh4sure (single, 14 Dec 2026)",
+  "source": "Apple's official 30 s preview, track 6845428519 (itunes.apple.com lookup); the song link came from the owner (youtu.be/rXVRzeqjpyE)"
+ },
+ "tail": 8.97,
+ "gap": 0.16,
+ "stretch": false,
+ "speaker_ref": false
+}

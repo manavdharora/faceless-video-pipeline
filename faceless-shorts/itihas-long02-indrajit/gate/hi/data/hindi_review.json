@@ -1,0 +1,476 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 4.72,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Unnatural word order in 'जान लगभग ले ली थी'",
+   "rewrite": "और जिस शक्ति ने लक्ष्मण की लगभग जान ही ले ली थी, वो वाल्मीकि में मेघनाद ने चलाई ही नहीं थी। रावण ने चलाई थी।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 8,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 9,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 10,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 13,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 14,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 15,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 16,
+   "score": 2,
+   "problem": "Literal translation of 'snakes' as 'साँप' instead of 'नाग', and missing 'कोई'",
+   "rewrite": "और ये कोई मामूली बाण नहीं हैं, ये नाग हैं।"
+  },
+  {
+   "i": 17,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 18,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 19,
+   "score": 3,
+   "problem": "Awkward passive phrasing with double 'को' copied from English",
+   "rewrite": "फिर पुष्पक विमान में सीता को रणभूमि के ऊपर ले जाकर गिरे हुए दोनों भाई दिखाए जाते हैं।"
+  },
+  {
+   "i": 20,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 21,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 22,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 23,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 24,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 25,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 26,
+   "score": 3,
+   "problem": "Missing object for 'ढूँढते हैं', literal translation of 'search the battlefield'",
+   "rewrite": "उस रात विभीषण और हनुमान मशालें लेकर रणभूमि में तलाश करते हैं, और उन्हें बूढ़े जाम्बवान मिलते हैं, इतने घायल कि देख तक नहीं पा रहे।"
+  },
+  {
+   "i": 27,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 28,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 29,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 30,
+   "score": 3,
+   "problem": "Missing 'सिर्फ़' makes 'एक जड़ी लेकर नहीं लौटते' sound like a literal translation",
+   "rewrite": "वहाँ जड़ी-बूटियाँ हनुमान से छिप जाती हैं। तो हनुमान सिर्फ़ एक जड़ी लेकर नहीं लौटते।"
+  },
+  {
+   "i": 31,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 32,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 33,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 34,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 35,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 36,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 37,
+   "score": 2,
+   "problem": "Literal translation of 'flies for the mountain' as 'पर्वत के लिए उड़ते हैं'",
+   "rewrite": "और हनुमान भी पर्वत लाने के लिए दो बार उड़ते हैं: पहली बार इंद्रजित के ब्रह्मास्त्र के बाद, और दूसरी बार रावण की दूसरी शक्ति के बाद।"
+  },
+  {
+   "i": 38,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 39,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 40,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 41,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 42,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 43,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 44,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 45,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 46,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 47,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 48,
+   "score": 3,
+   "problem": "Missing oblique case and 'को' on topicalized object",
+   "rewrite": "और इसी दृश्य, इसी यज्ञशाला और इसी अग्नि को, अठारह सौ इकसठ में एक बंगाली कवि ने पूरी तरह उलट दिया। वहाँ तक भी पहुँचेंगे।"
+  },
+  {
+   "i": 49,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 50,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 51,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 52,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 53,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 54,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 55,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 56,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 57,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 58,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 59,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 60,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 61,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 62,
+   "score": 2,
+   "problem": "Literal translation of English 'gives their battle three whole cantos'",
+   "rewrite": "और वाल्मीकि उनके इस युद्ध पर पूरे तीन सर्ग लिखते हैं।"
+  },
+  {
+   "i": 63,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 64,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 65,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 66,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 67,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 68,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 69,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 70,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 71,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 72,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 73,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 74,
+   "score": 2,
+   "problem": "Translated metaphor: 'सीता से लड़ा' incorrectly implies fighting against Sita",
+   "rewrite": "जो माया से लड़ा, ब्रह्मा के अस्त्र से लड़ा, और जिसने नक़ली सीता का छल रचा।"
+  },
+  {
+   "i": 75,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 76,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 77,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 4.08,
+ "min": 3,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "'मोमेंट्स बनाता है' is a literal translation of 'makes moments', and the opening is stiff.",
+   "rewrite": "और इसका जवाब छिपा है रील्स में! ये शो ऐसे मोमेंट्स देता है, जिनकी क्लिप्स सीधे तुम्हारे फ़ोन तक पहुँचती हैं।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'पहला मोमेंट देखो' is a stiff English cue, and 'दो-करोड़-दस-लाख पहुँच गई' is missing the postposition 'पर'.",
+   "rewrite": "पहला मोमेंट ही देखो: ट्रोल्स को जवाब देते हुए सलमान ने शर्ट उतार दी, और उस हफ़्ते स्ट्रीमिंग व्यूअरशिप एक-करोड़-अड़सठ-लाख से सीधे दो-करोड़-दस-लाख पर पहुँच गई!"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "'रिसर्च कहती है' is an English calque and 'किए का सबक मिलता है' is an unnatural phrasing.",
+   "rewrite": "आख़िर ये चला क्यों? रिसर्च बताती है कि रियलिटी टीवी में सबसे ज़्यादा मज़ा तब आता है, जब किसी को उसके किए का सबक सिखाया जाता है।"
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "'अब दूसरा मोमेंट देखो' is a stiff formulaic transition, and the sentence lacks natural discourse particles like 'तो'.",
+   "rewrite": "अब ज़रा दूसरा मोमेंट देखो: प्रोमो में सलमान के सीने में दर्द उठा, फ़ैन्स डर गए, पर एपिसोड में वो तो क़ाज़ी को सबक सिखाने वाला प्रैंक निकला।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Formulaic English cue ('तीसरा मोमेंट देखो') and passive, clause-heavy translated syntax.",
+   "rewrite": "और अब तीसरा मोमेंट देखो: वीकेंड के वार में वीडियो प्रूफ़ दिखा दिया गया, क्योंकि घर में लगे सौ से ज़्यादा कैमरे चौबीसों घंटे सब कुछ रिकॉर्ड करते हैं!"
+  },
+  {
+   "i": 8,
+   "score": 4,
+   "problem": "'ऐसी पोस्ट्स को करीब दोगुने शेयर मिलते हैं' is translated literally from 'posts get double the shares'.",
+   "rewrite": "सबूत आते ही दोनों टीमों के फ़ैन्स में घमासान छिड़ जाता है, ऐसी पोस्ट्स करीब दोगुना ज़्यादा शेयर होती हैं, और ये पूरी लड़ाई साढ़े तीन अरब वोटों पर जाकर ख़त्म होती है!"
+  },
+  {
+   "i": 9,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 10,
+   "score": 4,
+   "problem": "'क्लिप बनने लायक मोमेंट्स' is an awkward literal translation of 'clip-worthy moments'.",
+   "rewrite": "तो फ़ॉर्मूला एकदम सीधा है: पहले क्लिप काटने लायक मोमेंट्स, फिर रील्स, फिर फ़ैन वॉर, फिर वोट्स, और अगले हफ़्ते फिर वही सब!"
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

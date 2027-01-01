@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Itihas Untold Daily</title>
+<style>
+@font-face { font-family: 'Cinzel'; font-weight: 400 900; src: url('fonts/Cinzel-VF.ttf'); }
+@font-face { font-family: 'Caladea'; font-weight: 700; src: url('fonts/Caladea-Bold.ttf'); }
+@font-face { font-family: 'Rozha One'; font-weight: 400; src: url('fonts/RozhaOne-Regular.ttf'); }
+@font-face { font-family: 'Mukta'; font-weight: 600; src: url('fonts/Mukta-SemiBold.ttf'); }
+@font-face { font-family: 'Mukta'; font-weight: 700; src: url('fonts/Mukta-Bold.ttf'); }
+@font-face { font-family: 'Tiro Devanagari Hindi'; font-weight: 400; src: url('fonts/TiroDevanagariHindi-Regular.ttf'); }
+html, body { margin: 0; background: #111; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; }
+canvas { display: block; height: 100vh; width: auto; }
+body.capture canvas { width: auto; height: auto; }
+#play { position: fixed; font: 700 28px Caladea, serif; padding: 18px 36px; border: 0; border-radius: 40px; background: #D9A441; color: #24140B; cursor: pointer; }
+</style></head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<button id="play" hidden>▶ PLAY</button>
+<script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+<!-- Upgrade #6 (lab 30 Nov 2026): huashu-art-motion libs (MIT, vendor/huashu/LICENSE), unchanged, as globals U PAINT KIT MEDIUM for src/patta.js -->
+<script src="vendor/huashu/util.js"></script>
+<script src="vendor/huashu/paint.js"></script>
+<script src="vendor/huashu/kit.js"></script>
+<script src="vendor/huashu/brush.js"></script>
+<script src="vendor/huashu/medium.js"></script>
+<script>U.setStage(1080, 1920);</script>
+<script type="module" src="src/main.js"></script>
+</body></html>

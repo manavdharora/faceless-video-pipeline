@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 2.62,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Telegraphic fragment copied from English; missing natural conjunctions connecting the hook to the viewer.",
+   "rewrite": "बिग बॉस बीस के इक्कीस सेकंड के टीज़र पर लगभग साढ़े-छह-करोड़ व्यूज़! ये बीस साल पुराना शो आज भी इतना वायरल कैसे है?"
+  },
+  {
+   "i": 1,
+   "score": 2,
+   "problem": "Literal translation of English colon structure and awkward subjunctive verb ending.",
+   "rewrite": "इसका जवाब है रील्स! ये शो ऐसे पल बनाता है जो कटकर हर फ़ोन तक पहुँचते हैं।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Telegraphic header and unnatural growth phrasing lacking proper change verbs.",
+   "rewrite": "पहला पल देखो: ट्रोल्स को जवाब देते हुए सलमान ने शर्ट उतारी, और उस हफ़्ते स्ट्रीमिंग व्यूअर्स एक-करोड़-अड़सठ-लाख से बढ़कर दो-करोड़-दस-लाख हो गए।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "Telegraphic question, missing 'कि', and translated English phrasing.",
+   "rewrite": "ये चला क्यों? रिसर्च कहती है कि रियलिटी टीवी का सबसे बड़ा मज़ा किसी को सबक मिलते देखना है।"
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "Telegraphic comma-separated data list lacking spoken postpositions and verbs.",
+   "rewrite": "बाक़ी काम रील्स ने किया: हमने गिना तो इस एक पल के इक्कीस वीडियो, सोलह चैनल्स पर उनतालीस लाख व्यूज़ मिले!"
+  },
+  {
+   "i": 5,
+   "score": 2,
+   "problem": "Verbless telegraphic fragments copied from English notes and calqued phrasing.",
+   "rewrite": "दूसरा पल देखो: प्रोमो में सलमान को सीने में दर्द हुआ, फ़ैन्स डर गए, पर एपिसोड में वो क़ाज़ी को सबक सिखाने का प्रैंक निकला।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Unnatural translated metaphor and English colon syntax.",
+   "rewrite": "इसे कहते हैं क्यूरियोसिटी गैप: अधूरी बात कभी दिमाग़ से निकलती नहीं, और ख़ुद सलमान ने माना कि प्रोमो ऐसे नहीं कटना चाहिए था।"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Telegraphic verbless fragment and incomplete verb usage.",
+   "rewrite": "तीसरा पल देखो: वीकेंड का वार पर वीडियो प्रूफ़ दिखाना, क्योंकि घर में सौ से ज़्यादा कैमरे चौबीस घंटे रिकॉर्डिंग करते हैं।"
+  },
+  {
+   "i": 8,
+   "score": 2,
+   "problem": "Verbless shorthand and unnatural dramatic colon construct.",
+   "rewrite": "सबूत आते ही टीम वर्सेस टीम शुरू होती है, ऐसी पोस्ट्स लगभग दोगुनी शेयर होती हैं, और लड़ाई ख़त्म होती है साढ़े तीन अरब वोटों पर!"
+  },
+  {
+   "i": 9,
+   "score": 3,
+   "problem": "Word-for-word calque of an English dramatic trope and awkward transition.",
+   "rewrite": "और ये सब संभालता है हॉटस्टार का सर्वर, जो क्रिकेट में पाँच-करोड़-नब्बे-लाख स्ट्रीम्स झेल चुका है, जिनका पहला नियम है: वीडियो चलना चाहिए!"
+  },
+  {
+   "i": 10,
+   "score": 2,
+   "problem": "Jarring calque and an abrupt, incomplete sentence ending.",
+   "rewrite": "तो फ़ॉर्मूला ये है: क्लिप वाले पल, रील, फ़ैन वॉर, वोट, और अगले हफ़्ते फिर वही!"
+  },
+  {
+   "i": 11,
+   "score": 4,
+   "problem": "Literal translation of 'your most viral moment', which unnaturally implies the viewer went viral.",
+   "rewrite": "क्या पूरा ब्रेकडाउन चाहिए? कमेंट में लूप लिखो, और बताओ, तुम्हें इस सीज़न का सबसे वायरल पल कौन-सा लगा?"
+  },
+  {
+   "i": 12,
+   "score": 3,
+   "problem": "Telegraphic clauses lacking linking verbs and truncated conditional phrasing.",
+   "rewrite": "हरिकेन की बीट, एनकोर और काल्म का फ़्लो, आज का कोडिंग साउंडट्रैक है सीधे मौत का बस झूठ! क्योंकि प्रोमो जैसे कटता है, रियलिटी वैसी दिखती है, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

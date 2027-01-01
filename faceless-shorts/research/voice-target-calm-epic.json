@@ -1,0 +1,66 @@
+{
+ "name": "reference",
+ "f0_med": 163.9,
+ "f0_med_st": 8.56,
+ "f0_range": 10.0,
+ "f0_sd": 3.2,
+ "tilt": -22.2,
+ "bw": 15628,
+ "rate": 5.39,
+ "note": "f0 level/rate/tilt measured on the video + clean preview; range/sd uncertain under the music bed",
+ "tone_bands_hz": [
+  [
+   100,
+   200
+  ],
+  [
+   200,
+   400
+  ],
+  [
+   400,
+   800
+  ],
+  [
+   800,
+   1600
+  ],
+  [
+   1600,
+   2500
+  ],
+  [
+   2500,
+   3500
+  ],
+  [
+   3500,
+   5000
+  ],
+  [
+   5000,
+   7000
+  ],
+  [
+   7000,
+   10000
+  ],
+  [
+   10000,
+   14000
+  ]
+ ],
+ "tone_db_vs_300_3k": [
+  16.7,
+  13.8,
+  9.7,
+  2.8,
+  -4.5,
+  -7.8,
+  -13.6,
+  -21.2,
+  -22.8,
+  -30.0
+ ],
+ "tone_note": "long-term tonal balance of the clean reference (mic/mix character: chest, low mud, strong 2-3.5 kHz presence, little hiss); voice_polish --tone pulls a take toward it, max +-5 dB per band"
+}

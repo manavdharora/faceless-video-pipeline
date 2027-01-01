@@ -1,0 +1,61 @@
+{
+ "brand": "Itihas Untold",
+ "series": "VALMIKI CHECK · DAY 6",
+ "captions_script": "latin",
+ "music": "../audio/bed_a.mp3",
+ "music_level": -15,
+ "tempo": 1.05,
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda 1.48.29-32 (Gita Press; Critical Edition 1.47.29-30): Gautama curses Ahalya to live many thousands of years in the hermitage, unseen by all beings, living on air, without food, lying on ash, until Rama comes. No word for stone.",
+  "Bala Kanda 1.49.14: she appears 'like a blazing flame veiled by smoke' (धूमेनाभिपरीताङ्गीं दीप्तामग्निशिखामिव). 1.49.17: 'राघवौ तु ततस्तस्याः पादौ जगृहतुर्मुदा' (the two Raghavas gladly took hold of her feet).",
+  "Kalidasa, Raghuvamsha 11.34 (c. 4th-5th c. CE): 'गौतमवधूः शिलामयी', freed by the dust of Rama's feet. Earliest datable stone. Then Kamban (12th c.), Adhyatma Ramayana (c. 14th-15th c.), Tulsidas Ramcharitmanas Bal Kand Doha 210 ('गौतम नारि श्राप बस उपल देह धरि धीर').",
+  "Ramanand Sagar's Ramayan (1987), Episode 5 (Tilak official synopsis): Ahalya as a stone, freed by the touch of Rama's feet.",
+  "Research: faceless-shorts/research/2026-11-28-itihas-d06-ahalya-research.md (two sources per claim; verse numbers to re-check on IIT Kanpur)."
+ ],
+ "title": "Valmiki Check #6: Who touched whose feet? (Ahalya)",
+ "lang": "en",
+ "voice": "VoxCPM2 narrator_en (Itihas)",
+ "header": "Who touched whose feet?",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "In the TV Ramayan, Ram's foot touches a stone and it turns into Ahalya. But in Valmiki's Ramayana, it's the other way round: Ram and Lakshman touch her feet!",
+   "caps": "In the TV Ramayan, | Ram's foot touches a *stone | and it turns into *Ahalya. | But in Valmiki's Ramayana, | it's the ^other way round: | Ram and Lakshman | touch ^her ^feet!"
+  },
+  {
+   "key": "curse",
+   "text": "In Valmiki, the sage Gautama curses her: you will live here for thousands of years, living on air, lying on ash, unseen by every living being.",
+   "caps": "In Valmiki, | the sage *Gautama curses her: | you will live here | for thousands of years, | living on *air, | lying on ash, | ^unseen by every living being."
+  },
+  {
+   "key": "unseen",
+   "text": "So the curse was not stone. It was to be invisible.",
+   "caps": "So the curse | was not *stone. | It was to be ^invisible."
+  },
+  {
+   "key": "arrive",
+   "text": "Then Ram arrives at the hermitage, and Ahalya appears like a blazing flame wrapped in smoke.",
+   "caps": "Then Ram arrives | at the hermitage, | and Ahalya appears | like a blazing *flame | wrapped in *smoke."
+  },
+  {
+   "key": "feet",
+   "text": "Both brothers step forward and touch her feet. Ram's foot touching her? Nowhere in Valmiki.",
+   "caps": "Both brothers step forward | and touch *her *feet. | Ram's foot touching her? | ^Nowhere in Valmiki."
+  },
+  {
+   "key": "stone",
+   "text": "So where does the stone come from? The earliest one we found is Kalidasa's Raghuvamsha, about fifteen hundred years ago.",
+   "caps": "So where does | the stone come from? | The earliest one we found | is *Kalidasa's *Raghuvamsha, | about fifteen hundred years ago."
+  },
+  {
+   "key": "cta",
+   "text": "Which version did you grow up with? Tell us in the comments, and see you tomorrow for the next Valmiki Check.",
+   "caps": "Which version | did you grow up with? | Tell us in the comments, | and see you tomorrow | for the next ^Valmiki ^Check."
+  }
+ ],
+ "stretch": false,
+ "ceiling": false,
+ "pitch_weight": 0.25,
+ "utmos_weight": 3.0,
+ "tail": 0.7
+}

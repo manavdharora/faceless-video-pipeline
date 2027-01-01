@@ -1,0 +1,124 @@
+{
+ "lines": [
+  {
+   "line": 0,
+   "readback": 0.078,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.11,
+   "longest_pause": 0.47,
+   "identical_pauses": 4,
+   "melody_st": 9.6,
+   "jumps": 0.012,
+   "sec": 12.11,
+   "take": "hi_L0_t0.wav",
+   "tail": 0.06,
+   "verdict": "WARN",
+   "issues": [
+    "pauses"
+   ]
+  },
+  {
+   "line": 1,
+   "readback": 0.075,
+   "edits": 1,
+   "pitchfix": 0.0,
+   "pace_spread": 1.0,
+   "longest_pause": 0.44,
+   "identical_pauses": 3,
+   "melody_st": 7.7,
+   "jumps": 0.011,
+   "sec": 10.96,
+   "take": "hi_L1_t4.wav",
+   "tail": 0.06,
+   "verdict": "WARN",
+   "issues": [
+    "uniform tempo"
+   ]
+  },
+  {
+   "line": 2,
+   "readback": 0.111,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.36,
+   "longest_pause": 0.19,
+   "identical_pauses": 2,
+   "melody_st": 7.8,
+   "jumps": 0.006,
+   "sec": 3.22,
+   "take": "hi_L2_t0.wav",
+   "tail": 0.08,
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 3,
+   "readback": 0.079,
+   "edits": 1,
+   "pitchfix": 0.0,
+   "pace_spread": 1.0,
+   "longest_pause": 0.63,
+   "identical_pauses": 1,
+   "melody_st": 9.2,
+   "jumps": 0.019,
+   "sec": 5.87,
+   "take": "hi_L3_t2.wav",
+   "tail": 0.05,
+   "verdict": "WARN",
+   "issues": [
+    "uniform tempo"
+   ]
+  },
+  {
+   "line": 4,
+   "readback": 0.056,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.0,
+   "longest_pause": 0.44,
+   "identical_pauses": 1,
+   "melody_st": 6.0,
+   "jumps": 0.011,
+   "sec": 6.13,
+   "take": "hi_L4_t2.wav",
+   "tail": 0.07,
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 5,
+   "readback": 0.145,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.0,
+   "longest_pause": 0.39,
+   "identical_pauses": 2,
+   "melody_st": 8.7,
+   "jumps": 0.014,
+   "sec": 7.15,
+   "take": "hi_L5_t4.wav",
+   "tail": 0.05,
+   "verdict": "WARN",
+   "issues": [
+    "readback"
+   ]
+  },
+  {
+   "line": 6,
+   "readback": 0.046,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.22,
+   "longest_pause": 0.5,
+   "identical_pauses": 1,
+   "melody_st": 8.3,
+   "jumps": 0.018,
+   "sec": 5.67,
+   "take": "hi_L6_t0.wav",
+   "tail": 0.06,
+   "verdict": "PASS",
+   "issues": []
+  }
+ ]
+}

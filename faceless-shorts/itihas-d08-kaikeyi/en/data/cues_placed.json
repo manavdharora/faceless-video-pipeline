@@ -1,0 +1,276 @@
+{
+ "kept": [
+  {
+   "t": 0.05,
+   "type": "whoosh",
+   "align": "peak",
+   "start": 0.0,
+   "peak_at": 0.0,
+   "peak_vs_cue_frames": -1.5
+  },
+  {
+   "t": 2.6,
+   "type": "tock",
+   "align": "peak",
+   "start": 2.59,
+   "peak_at": 2.6,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 3.36,
+   "type": "slam",
+   "align": "peak",
+   "start": 3.349,
+   "peak_at": 3.36,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 5.14,
+   "type": "slam",
+   "align": "peak",
+   "start": 5.129,
+   "peak_at": 5.14,
+   "peak_vs_cue_frames": -0.0
+  },
+  {
+   "t": 6.82,
+   "type": "thud",
+   "align": "peak",
+   "start": 6.809,
+   "peak_at": 6.82,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 8.06,
+   "type": "slam",
+   "align": "peak",
+   "start": 8.045,
+   "peak_at": 8.06,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 10.749,
+   "type": "swell",
+   "align": "riser",
+   "start": 9.023,
+   "peak_at": 10.749,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 11.379,
+   "type": "tock",
+   "align": "peak",
+   "start": 11.369,
+   "peak_at": 11.379,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 14.789,
+   "type": "thud",
+   "align": "peak",
+   "start": 14.778,
+   "peak_at": 14.789,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 16.529,
+   "type": "riser",
+   "align": "riser",
+   "start": 15.841,
+   "peak_at": 16.529,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 17.029,
+   "type": "pop",
+   "align": "peak",
+   "start": 17.018,
+   "peak_at": 17.029,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 19.22,
+   "type": "tock",
+   "align": "peak",
+   "start": 19.21,
+   "peak_at": 19.22,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 19.57,
+   "type": "thud",
+   "align": "peak",
+   "start": 19.559,
+   "peak_at": 19.57,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 21.46,
+   "type": "slam",
+   "align": "peak",
+   "start": 21.444,
+   "peak_at": 21.46,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 21.97,
+   "type": "whoosh",
+   "align": "peak",
+   "start": 21.707,
+   "peak_at": 21.887,
+   "peak_vs_cue_frames": -2.5
+  },
+  {
+   "t": 22.77,
+   "type": "tock",
+   "align": "peak",
+   "start": 22.76,
+   "peak_at": 22.77,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 24.56,
+   "type": "sparkle",
+   "align": "peak",
+   "start": 24.347,
+   "peak_at": 24.56,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 26.886,
+   "type": "sparkle",
+   "align": "peak",
+   "start": 26.673,
+   "peak_at": 26.886,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 27.686,
+   "type": "pop",
+   "align": "peak",
+   "start": 27.675,
+   "peak_at": 27.686,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 30.074,
+   "type": "thud",
+   "align": "peak",
+   "start": 30.063,
+   "peak_at": 30.074,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 32.354,
+   "type": "swell",
+   "align": "riser",
+   "start": 30.628,
+   "peak_at": 32.354,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 33.714,
+   "type": "tock",
+   "align": "peak",
+   "start": 33.704,
+   "peak_at": 33.714,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 34.064,
+   "type": "pop",
+   "align": "peak",
+   "start": 34.053,
+   "peak_at": 34.064,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 36.484,
+   "type": "slam",
+   "align": "peak",
+   "start": 36.468,
+   "peak_at": 36.484,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 37.742,
+   "type": "whoosh",
+   "align": "peak",
+   "start": 37.464,
+   "peak_at": 37.659,
+   "peak_vs_cue_frames": -2.5
+  },
+  {
+   "t": 40.222,
+   "type": "pop",
+   "align": "peak",
+   "start": 40.211,
+   "peak_at": 40.222,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 44.986,
+   "type": "pop",
+   "align": "peak",
+   "start": 44.975,
+   "peak_at": 44.986,
+   "peak_vs_cue_frames": 0.0
+  },
+  {
+   "t": 47.066,
+   "type": "tock",
+   "align": "peak",
+   "start": 47.056,
+   "peak_at": 47.066,
+   "peak_vs_cue_frames": 0.0
+  }
+ ],
+ "dropped": [
+  {
+   "t": 4.69,
+   "type": "whoosh",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 5.97,
+   "type": "slide",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 8.919,
+   "type": "whoosh",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 13.469,
+   "type": "whoosh",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 30.274,
+   "type": "whoosh",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 41.542,
+   "type": "riser",
+   "dur": 0.8,
+   "why": "over 1 riser per 30 s"
+  },
+  {
+   "t": 43.266,
+   "type": "slide",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 45.686,
+   "type": "pop",
+   "why": "same sound within 1.5 s of 44.99"
+  },
+  {
+   "t": 47.812,
+   "type": "slide",
+   "why": "over 2 whoosh-like per 30 s"
+  }
+ ]
+}

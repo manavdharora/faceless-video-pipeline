@@ -1,0 +1,19 @@
+{
+ "title": "The Only Way to Kill Indrajit (It Wasn't 14 Years Without Sleep)",
+ "brand": "Itihas Untold",
+ "format": "long-form",
+ "lang": "multi",
+ "voice": "VoxCPM2 narrator (Kaggle T4) + designed character voices",
+ "note": "Index file for the Studio Library. The long-form scripts live in script_en.md / script_hi.md; the shots are in src/film.js.",
+ "sources": [
+  "Uttara Kanda 7.30 (Meghanada captures Indra; named Indrajit; the boon). The Uttara Kanda is widely held to be a later addition.",
+  "Yuddha Kanda 6.45 (serpent arrows), 6.47–48 (Sita in the Pushpaka; Trijata), 6.50 (\"like two porcupines\"; Garuda)",
+  "Yuddha Kanda 6.59 and 6.101 (Ravana's spear fells Lakshmana, twice), 6.73–74 (Brahmastra; Jambavan; the first herb mountain)",
+  "Yuddha Kanda 6.81–6.85 (the illusory Sita; Vibhishana; Brahma's condition at Nikumbhila), 6.88–6.90 (the duel; the Aindra missile and Lakshmana's oath)",
+  "Ayodhya Kanda 2.46, 2.51, 2.56.1 (\"Rama gently woke Lakshmana, who was asleep\"); Bala Kanda 1.71.21–22 (Urmila)",
+  "Tilaka commentary on 2.56.1 (tr. Sheldon Pollock, Princeton): the belief that Lakshmana neither ate nor slept for 14 years \"is laid to rest by this verse\"",
+  "Tulsidas, Ramcharitmanas, Lanka Kand (doha 53–54): Meghnad's Shakti; Brahmavaivarta Purana, Krishna-janma-khanda 116.4–9",
+  "Telugu women's songs \"Urmiladevi nidra\" (C. R. Sarma, The Ramayana in Telugu and Tamil, 1973); Michael Madhusudan Dutt, Meghnad Badh Kavya (1861)"
+ ],
+ "lines": []
+}

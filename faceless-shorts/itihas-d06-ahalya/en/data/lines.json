@@ -1,0 +1,173 @@
+{
+ "duration": 47.276,
+ "voice": "VoxCPM2 narrator_en (Itihas) + post chain",
+ "lines": [
+  {
+   "i": 0,
+   "text": "In the TV Ramayan, Ram's foot touches a stone and it turns into Ahalya. But in Valmiki's Ramayana, it's the other way round: Ram and Lakshman touch her feet!",
+   "start": 0.1,
+   "end": 8.761
+  },
+  {
+   "i": 1,
+   "text": "In Valmiki, the sage Gautama curses her: you will live here for thousands of years, living on air, lying on ash, unseen by every living being.",
+   "start": 8.941,
+   "end": 18.602
+  },
+  {
+   "i": 2,
+   "text": "So the curse was not stone. It was to be invisible.",
+   "start": 18.782,
+   "end": 21.98
+  },
+  {
+   "i": 3,
+   "text": "Then Ram arrives at the hermitage, and Ahalya appears like a blazing flame wrapped in smoke.",
+   "start": 22.16,
+   "end": 27.471
+  },
+  {
+   "i": 4,
+   "text": "Both brothers step forward and touch her feet. Ram's foot touching her? Nowhere in Valmiki.",
+   "start": 27.651,
+   "end": 33.473
+  },
+  {
+   "i": 5,
+   "text": "So where does the stone come from? The earliest one we found is Kalidasa's Raghuvamsha, about fifteen hundred years ago.",
+   "start": 33.653,
+   "end": 40.526
+  },
+  {
+   "i": 6,
+   "text": "Which version did you grow up with? Tell us in the comments, and see you tomorrow for the next Valmiki Check.",
+   "start": 40.706,
+   "end": 46.396
+  }
+ ],
+ "picks": [
+  {
+   "take": "en_L0_t1.wav",
+   "cer": 0.008,
+   "pitch": 2.268,
+   "p95_st": 8.0,
+   "sec": 9.64,
+   "fast": 0.0,
+   "pauses": 0.05,
+   "utmos": 4.466,
+   "score": 0.71,
+   "spk": 0.6288,
+   "slowed": [
+    [
+     "line",
+     14.6,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L1_t3.wav",
+   "cer": 0.0,
+   "pitch": 0.642,
+   "p95_st": 5.2,
+   "sec": 10.72,
+   "fast": 0.0,
+   "pauses": 0.22,
+   "utmos": 4.49,
+   "score": 0.51,
+   "spk": 0.5737,
+   "slowed": [
+    [
+     "line",
+     12.2,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.15
+  },
+  {
+   "take": "en_L2_t3.wav",
+   "cer": 0.0,
+   "pitch": 2.668,
+   "p95_st": 9.7,
+   "sec": 4.04,
+   "fast": 0.0,
+   "pauses": 0.15,
+   "utmos": 4.379,
+   "score": 1.105,
+   "spk": 0.6499,
+   "slowed": [
+    [
+     "line",
+     8.6,
+     1.103
+    ]
+   ],
+   "pause_cut_s": 0.07
+  },
+  {
+   "take": "en_L3_t3.wav",
+   "cer": 0.0,
+   "pitch": 0.283,
+   "p95_st": 4.1,
+   "sec": 5.62,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.453,
+   "score": 0.212,
+   "spk": 0.6482,
+   "slowed": [
+    [
+     "line",
+     13.9,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L4_t0.wav",
+   "cer": 0.0,
+   "pitch": 1.202,
+   "p95_st": 5.5,
+   "sec": 6.34,
+   "fast": 0.0,
+   "pauses": 0.48,
+   "utmos": 4.238,
+   "score": 1.326,
+   "spk": 0.6518,
+   "pause_cut_s": 0.43
+  },
+  {
+   "take": "en_L5_t3.wav",
+   "cer": 0.144,
+   "pitch": 3.963,
+   "p95_st": 11.2,
+   "sec": 7.73,
+   "fast": 0.0,
+   "pauses": 0.04,
+   "utmos": 4.448,
+   "score": 1.455,
+   "spk": 0.6499,
+   "slowed": [
+    [
+     "line",
+     12.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L6_t1.wav",
+   "cer": 0.0,
+   "pitch": 0.483,
+   "p95_st": 4.9,
+   "sec": 6.27,
+   "fast": 0.0,
+   "pauses": 0.16,
+   "utmos": 4.422,
+   "score": 0.435,
+   "spk": 0.6418,
+   "pause_cut_s": 0.14
+  }
+ ]
+}

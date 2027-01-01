@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><title>brand</title>
+<style>@font-face{font-family:Caladea;src:url(/fonts/Caladea-Bold.ttf);font-weight:700}@font-face{font-family:Tiro;src:url(/fonts/TiroDevanagariHindi-Regular.ttf)}
+html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block}</style><canvas id="c"></canvas>
+<script type="module">
+// Brand assets drawn in code. ?a=avatar|banner|mark  &v=hi|en  (window size = output size)
+const q = new URLSearchParams(location.search), a = q.get('a') || 'avatar', v = q.get('v') || 'hi';
+const W = innerWidth, H = innerHeight, c = document.getElementById('c'); c.width = W; c.height = H; const x = c.getContext('2d');
+const P = v === 'en' ? { top: '#1E2A3A', hor: '#C9A07A', far: '#55606E', mid: '#3A4450', near: '#1E2428', sun: '#FFD9A0', gold: '#E9D29A' }
+                     : { top: '#1E1A24', hor: '#B0603C', far: '#5A3A36', mid: '#3A2A2C', near: '#1A1416', sun: '#FFB870', gold: '#E9D29A' };
+await document.fonts.load('700 100px Caladea'); await document.fonts.load('400 100px Tiro', 'इ');
+function ridge(seed, yb, amp, col, w = W) { x.fillStyle = col; x.beginPath(); x.moveTo(0, H);
+  for (let i = 0; i <= w; i += 4) { const u = i / w * 6; x.lineTo(i, yb - amp * (0.5 + 0.3 * Math.sin(u * 1.3 + seed) + 0.2 * Math.sin(u * 2.9 + seed * 2.1)) - amp * 0.06 * Math.sin(u * 17 + seed)); }
+  x.lineTo(w, H); x.closePath(); x.fill(); }
+function scene(sx, sy, sr, horizon) {
+  const g = x.createLinearGradient(0, 0, 0, horizon); g.addColorStop(0, P.top); g.addColorStop(1, P.hor); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const s = x.createRadialGradient(sx, sy, 0, sx, sy, sr * 6); s.addColorStop(0, P.sun); s.addColorStop(0.14, P.sun + '99'); s.addColorStop(1, P.sun + '00'); x.fillStyle = s; x.fillRect(0, 0, W, H);
+  x.fillStyle = P.sun; x.beginPath(); x.arc(sx, sy, sr, 0, 7); x.fill();
+  ridge(1, horizon, H * 0.16, P.far); const hz = x.createLinearGradient(0, horizon - H * 0.1, 0, horizon + H * 0.1); hz.addColorStop(0, P.hor + '00'); hz.addColorStop(0.5, P.hor + '88'); hz.addColorStop(1, P.hor + '00'); x.fillStyle = hz; x.fillRect(0, horizon - H * 0.1, W, H * 0.2);
+  ridge(4, horizon + H * 0.12, H * 0.16, P.mid); ridge(8, horizon + H * 0.3, H * 0.2, P.near);
+}
+function glyph(cx, cy, size) { x.font = `400 ${size}px Tiro`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.shadowColor = 'rgba(0,0,0,.6)'; x.shadowBlur = size * 0.08; x.shadowOffsetY = size * 0.02; x.fillStyle = P.gold; x.fillText('इ', cx, cy); x.shadowColor = 'transparent'; }
+if (a === 'avatar') { scene(W / 2, H * 0.42, W * 0.2, H * 0.6); glyph(W / 2, H * 0.5, W * 0.56); }
+if (a === 'mark') { x.save(); x.beginPath(); x.arc(W / 2, H / 2, W / 2, 0, 7); x.clip(); scene(W / 2, H * 0.42, W * 0.2, H * 0.6); glyph(W / 2, H * 0.5, W * 0.6); x.restore(); }
+if (a === 'banner') { scene(W * 0.5, H * 0.46, H * 0.05, H * 0.6);
+  const v2 = x.createRadialGradient(W / 2, H / 2, H * 0.1, W / 2, H / 2, W * 0.6); v2.addColorStop(0, 'rgba(0,0,0,.35)'); v2.addColorStop(1, 'rgba(0,0,0,.55)'); x.fillStyle = v2; x.fillRect(0, 0, W, H);
+  // everything important sits inside the 1546x423 safe area (scaled)
+  const k = W / 2560, cy = H / 2; x.textAlign = 'center'; x.textBaseline = 'middle'; x.shadowColor = 'rgba(0,0,0,.7)'; x.shadowBlur = 24 * k;
+  x.fillStyle = P.gold; x.font = `700 ${150 * k}px Caladea`; x.letterSpacing = `${14 * k}px`; x.fillText('ITIHAS UNTOLD', W / 2, cy - 60 * k);
+  x.letterSpacing = '0px'; x.fillStyle = '#F4EEE2';
+  if (v === 'hi') { x.font = `400 ${62 * k}px Tiro`; x.fillText('रामायण की अनसुनी कथाएँ · वाल्मीकि के स्रोतों के साथ', W / 2, cy + 70 * k); }
+  else { x.font = `700 ${43 * k}px Caladea`; x.letterSpacing = `${4 * k}px`; x.fillText('UNTOLD STORIES OF THE RAMAYANA · SOURCED FROM VALMIKI', W / 2, cy + 70 * k); }
+  x.letterSpacing = '0px'; x.fillStyle = 'rgba(244,238,226,.75)'; x.font = v === 'hi' ? `400 ${40 * k}px Tiro` : `700 ${32 * k}px Caladea`; if (v === 'en') x.letterSpacing = `${4 * k}px`;
+  x.fillText(v === 'hi' ? 'हर हफ़्ते नई कहानियाँ' : 'NEW STORIES EVERY WEEK', W / 2, cy + 150 * k); }
+document.title = 'ready';
+</script>

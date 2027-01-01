@@ -1,0 +1,174 @@
+{
+ "duration": 51.549,
+ "voice": "VoxCPM2 narrator_en (Itihas) + post chain",
+ "lines": [
+  {
+   "i": 0,
+   "text": "In the TV Ramayan, Parashuram storms into the hall the moment the bow breaks, and argues with Lakshman. But in Valmiki, that argument never happens!",
+   "start": 0.1,
+   "end": 8.759
+  },
+  {
+   "i": 1,
+   "text": "Ram came to Mithila just to see the bow. It lay in an iron chest on an eight-wheeled cart that five thousand men hauled in.",
+   "start": 8.939,
+   "end": 17.147
+  },
+  {
+   "i": 2,
+   "text": "Ram strung it, drew it, and it snapped in the middle, so loud that all but four people fainted.",
+   "start": 17.327,
+   "end": 22.72
+  },
+  {
+   "i": 3,
+   "text": "Then came the wedding and the dowry, and the party set off for Ayodhya. Only then did Parashuram appear, on the road!",
+   "start": 22.9,
+   "end": 30.183
+  },
+  {
+   "i": 4,
+   "text": "Parashuram challenged Ram, and Ram strung even the bow of Vishnu that he had brought. In this whole episode, Lakshman isn't even named.",
+   "start": 30.363,
+   "end": 39.417
+  },
+  {
+   "i": 5,
+   "text": "The hall argument comes from Tulsidas's Ramcharitmanas, and that's the version taught in schools today.",
+   "start": 39.597,
+   "end": 45.617
+  },
+  {
+   "i": 6,
+   "text": "Which one did you grow up with, the hall or the road? Tell us below. Happy Vivah Panchami!",
+   "start": 45.797,
+   "end": 50.669
+  }
+ ],
+ "picks": [
+  {
+   "take": "en_L0_t0.wav",
+   "cer": 0.025,
+   "pitch": 1.82,
+   "p95_st": 7.2,
+   "sec": 9.61,
+   "fast": 0.0,
+   "pauses": 0.18,
+   "utmos": 4.474,
+   "score": 0.673,
+   "spk": 0.6336,
+   "slowed": [
+    [
+     "line",
+     13.3,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.13
+  },
+  {
+   "take": "en_L1_t0.wav",
+   "cer": 0.0,
+   "pitch": 1.042,
+   "p95_st": 5.8,
+   "sec": 9.65,
+   "fast": 0.0,
+   "pauses": 0.61,
+   "utmos": 3.941,
+   "score": 2.243,
+   "spk": 0.7085,
+   "slowed": [
+    [
+     "line",
+     11.3,
+     1.103
+    ]
+   ],
+   "pause_cut_s": 0.44
+  },
+  {
+   "take": "en_L2_t3.wav",
+   "cer": 0.0,
+   "pitch": 1.348,
+   "p95_st": 6.3,
+   "sec": 5.81,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.321,
+   "score": 0.874,
+   "spk": 0.6921,
+   "pinned": true,
+   "slowed": [
+    [
+     "line",
+     13.9,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L3_t0.wav",
+   "cer": 0.0,
+   "pitch": 0.553,
+   "p95_st": 5.1,
+   "sec": 7.64,
+   "fast": 0.0,
+   "pauses": 0.01,
+   "utmos": 4.44,
+   "score": 0.323,
+   "spk": 0.7178,
+   "slowed": [
+    [
+     "line",
+     13.3,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L4_t0.wav",
+   "cer": 0.0,
+   "pitch": 1.269,
+   "p95_st": 6.2,
+   "sec": 9.49,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.42,
+   "score": 0.557,
+   "spk": 0.7137,
+   "slowed": [
+    [
+     "line",
+     12.4,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L5_t1.wav",
+   "cer": 0.012,
+   "pitch": 3.228,
+   "p95_st": 12.1,
+   "sec": 6.02,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.43,
+   "score": 1.041,
+   "spk": 0.7134
+  },
+  {
+   "take": "en_L6_t5.wav",
+   "cer": 0.014,
+   "pitch": 2.078,
+   "p95_st": 6.8,
+   "sec": 5.5,
+   "fast": 0.0,
+   "pauses": 0.08,
+   "utmos": 4.45,
+   "score": 0.737,
+   "spk": 0.6603,
+   "pinned": true,
+   "pause_cut_s": 0.07
+  }
+ ]
+}

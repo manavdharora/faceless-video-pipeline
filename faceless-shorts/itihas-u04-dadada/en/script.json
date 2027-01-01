@@ -1,0 +1,63 @@
+{
+ "brand": "Itihas Untold",
+ "lang": "en",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "name": "Viraj - Rich, Confident and Expressive",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75
+ },
+ "series": "Upanishad 4",
+ "title": "One sound, three meanings! Which one is yours? | Upanishads #4 #shorts",
+ "header": "Da Da Da",
+ "hook": "One sound: Da!<br><b>Three meanings?</b>",
+ "sources": [
+  "Brihadaranyaka Upanishad 5.2.1-5.2.3 (wisdomlib, opened 25 Dec): Prajapati's three classes of sons, gods, men and Asuras; the same syllable Da to each; heard as damyata (control yourselves), datta (give), dayadhvam (be compassionate); 'Yes, you have understood' to each; the thunder repeats da da da.",
+  "The reasons (gods unruly, men avaricious) are from Shankara's commentary on 5.2.1-2; the asuras' cruelty also: say so in the pinned comment.",
+  "Prajapati and the gods: light only."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "pace": "brisk",
+   "text": "Just one sound: Da! Three groups heard it, and each heard something different. And all three were right!"
+  },
+  {
+   "key": "set",
+   "pace": "normal",
+   "text": "This story is from the Brihadaranyaka Upanishad. Gods, humans and asuras all studied under Prajapati. When they finished, each group asked him: «Teach us something.»"
+  },
+  {
+   "key": "gods",
+   "pace": "normal",
+   "text": "To the gods, Prajapati said only: «Da!» The gods understood: damyata. Control yourselves."
+  },
+  {
+   "key": "men",
+   "pace": "normal",
+   "text": "Then came the humans. Again, just: «Da!» The humans understood: datta. Give. Because we collect a lot, and share very little."
+  },
+  {
+   "key": "asura",
+   "pace": "normal",
+   "text": "Last came the asuras. The same again: «Da!» And the asuras understood: dayadhvam. Be kind."
+  },
+  {
+   "key": "yes",
+   "pace": "slow",
+   "text": "To all three, Prajapati said: «Yes, you have understood.» The sound was the same. But each one heard the thing they were missing."
+  },
+  {
+   "key": "thunder",
+   "pace": "normal",
+   "text": "The Upanishad says the thunder still repeats it today: Da! Da! Da!"
+  },
+  {
+   "key": "cta",
+   "pace": "normal",
+   "text": "It's a new year, so here's a question. Which one is yours this year: control, giving, or kindness?"
+  }
+ ]
+}

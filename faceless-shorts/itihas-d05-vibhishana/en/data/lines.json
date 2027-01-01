@@ -1,0 +1,173 @@
+{
+ "duration": 54.896,
+ "voice": "VoxCPM2 narrator_en (Itihas) + post chain",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Did Ravan really kick Vibhishan in front of the whole court? In Valmiki's Ramayana, that kick is nowhere to be found.",
+   "start": 0.1,
+   "end": 7.434
+  },
+  {
+   "i": 1,
+   "text": "Vibhishan tells the court to return Sita. Ravan's answer: shame on you, you disgrace to our family!",
+   "start": 7.614,
+   "end": 14.38
+  },
+  {
+   "i": 2,
+   "text": "That's it. Valmiki gives him harsh words, not a kick. Then Vibhishan rises into the sky, mace in hand, with four companions.",
+   "start": 14.56,
+   "end": 21.307
+  },
+  {
+   "i": 3,
+   "text": "So where does the kick come from? The Ramcharitmanas, in the sixteenth century. There, Ravan really does kick him, and Vibhishan still clasps his feet again and again.",
+   "start": 21.487,
+   "end": 31.219
+  },
+  {
+   "i": 4,
+   "text": "To be fair, the translator Griffith notes an old Bengali version with a kick. But in the standard Valmiki, Vibhishan leaves by choice.",
+   "start": 31.399,
+   "end": 40.799
+  },
+  {
+   "i": 5,
+   "text": "And the biggest surprise: Ram crowned him king of Lanka before the war even began. That whole story is in our new video.",
+   "start": 40.979,
+   "end": 48.949
+  },
+  {
+   "i": 6,
+   "text": "So was Vibhishan a traitor, or a righteous man? Tell us in the comments.",
+   "start": 49.129,
+   "end": 54.016
+  }
+ ],
+ "picks": [
+  {
+   "take": "en_L0_t1.wav",
+   "cer": 0.011,
+   "pitch": 1.627,
+   "p95_st": 7.2,
+   "sec": 7.73,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.352,
+   "score": 0.873,
+   "slowed": [
+    [
+     "line",
+     13.0,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L1_t0.wav",
+   "cer": 0.013,
+   "pitch": 3.081,
+   "p95_st": 8.2,
+   "sec": 7.69,
+   "fast": 0.0,
+   "pauses": 0.04,
+   "utmos": 4.48,
+   "score": 0.876,
+   "slowed": [
+    [
+     "line",
+     11.5,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L2_t2.wav",
+   "cer": 0.031,
+   "pitch": 0.378,
+   "p95_st": 4.4,
+   "sec": 8.07,
+   "fast": 0.0,
+   "pauses": 0.04,
+   "utmos": 4.461,
+   "score": 0.293,
+   "slowed": [
+    [
+     "line",
+     12.8,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.09
+  },
+  {
+   "take": "en_L3_t3.wav",
+   "cer": 0.052,
+   "pitch": 1.583,
+   "p95_st": 6.5,
+   "sec": 10.77,
+   "fast": 0.0,
+   "pauses": 0.45,
+   "utmos": 4.376,
+   "score": 1.097,
+   "pause_cut_s": 0.4
+  },
+  {
+   "take": "en_L4_t3.wav",
+   "cer": 0.009,
+   "pitch": 0.821,
+   "p95_st": 5.4,
+   "sec": 10.43,
+   "fast": 0.0,
+   "pauses": 0.82,
+   "utmos": 4.48,
+   "score": 0.693,
+   "slowed": [
+    [
+     "line",
+     12.4,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.68
+  },
+  {
+   "take": "en_L5_t1.wav",
+   "cer": 0.0,
+   "pitch": 1.142,
+   "p95_st": 5.9,
+   "sec": 8.87,
+   "fast": 0.0,
+   "pauses": 0.27,
+   "utmos": 4.438,
+   "score": 0.607,
+   "slowed": [
+    [
+     "line",
+     11.7,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.21
+  },
+  {
+   "take": "en_L6_t0.wav",
+   "cer": 0.018,
+   "pitch": 0.387,
+   "p95_st": 4.2,
+   "sec": 5.15,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.308,
+   "score": 0.709,
+   "slowed": [
+    [
+     "line",
+     12.4,
+     1.05
+    ]
+   ]
+  }
+ ]
+}

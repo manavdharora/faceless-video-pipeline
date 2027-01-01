@@ -1,0 +1,423 @@
+<!doctype html><meta charset="utf-8"><title>brand_final</title>
+<style>
+@font-face{font-family:Cinzel;src:url(/fonts/Cinzel-VF.ttf);font-weight:400 900}
+@font-face{font-family:Mukta;src:url(/fonts/Mukta-SemiBold.ttf);font-weight:600}
+@font-face{font-family:Mukta;src:url(/fonts/Mukta-Bold.ttf);font-weight:700}
+@font-face{font-family:Mukta;src:url(/fonts/Mukta-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:Tiro;src:url(/fonts/TiroDevanagariHindi-Regular.ttf)}
+@font-face{font-family:Caladea;src:url(/fonts/Caladea-Bold.ttf);font-weight:700}
+html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block}
+</style><canvas id="c"></canvas>
+<script type="module">
+// Itihas Untold: FINAL merged identity, drawn in code.
+// ?a=avatar|banner|mark|preview  &v=hi|en|ig   (fixed output sizes; ?w=&h= override; &guides=1 on banner)
+const q = new URLSearchParams(location.search), A = q.get('a') || 'avatar', V = q.get('v') || 'hi';
+const SIZES = { avatar: [V === 'ig' ? 1080 : 800, V === 'ig' ? 1080 : 800], banner: [2560, 1440], mark: [600, 600], preview: [1400, 2000], sheet: [1700, 1060] };
+const [W, H] = [+q.get('w') || SIZES[A][0], +q.get('h') || SIZES[A][1]];
+const cv = document.getElementById('c'); cv.width = W; cv.height = H; const ctx = cv.getContext('2d');
+
+// Shared family: saffron-gold sun disc + parchment text. Channel colour: oxblood (Hindi) / indigo (English) / dusk plum (Instagram).
+const GOLD1 = '#FFD36B', GOLD2 = '#EE8A2A', PARCH = '#F7ECD6', CHIP = '#E4B968', TITLE_A = '#E4B968', TITLE_B = '#F2E8D3', RING = '#F2E8D3';
+// shirorekha extension (x r) and ridge line (cy + r*RIDGE). Spec start 0.08 / 0.86; raised to 0.11 / 0.80 because
+// the Hindi avatar still read as ₹ at 32 px in the ₹ test row (fix 7).
+const EXT = +(q.get('ext') || 0.11), RIDGE = +(q.get('ry') || 0.80);
+const PAL = {
+  hi: { bgIn: '#7A2430', bgOut: '#2A0A10', r1: '#4C1520', r2: '#220810', ink: '#3A0E14', glyph: 'hi',
+        sky: [[0, '#120A12'], [0.3, '#2B1424'], [0.5, '#4E2230'], [0.62, '#8E4636'], [0.69, '#D88A48'], [0.75, '#7E3E34'], [1, '#22100F']],
+        far: '#6A3438', mid: '#45202A', near: '#2A1219', nearest: '#16090D', fog: '#D08A60', sun: '#FFC779' },
+  en: { bgIn: '#27407A', bgOut: '#0A1230', r1: '#17264F', r2: '#091027', ink: '#101A3C', glyph: 'en',
+        sky: [[0, '#080D1A'], [0.3, '#152040'], [0.5, '#25365A'], [0.62, '#5E5E70'], [0.69, '#D3A16A'], [0.75, '#4F5266'], [1, '#0F1424']],
+        far: '#46536E', mid: '#2C3754', near: '#19223C', nearest: '#0C1122', fog: '#A8B2C2', sun: '#FFD28E' },
+  ig: { bgIn: '#4A2A55', bgOut: '#140A1C', r1: '#3A1E3E', r2: '#1A0C1E', ink: '#2A0E20', glyph: 'hi', inner: 0.92 },
+};
+
+await Promise.all([
+  document.fonts.load('800 100px Cinzel', 'IU'), document.fonts.load('700 100px Cinzel', 'ITIHAS UNTOLD'),
+  document.fonts.load('600 50px Mukta', 'रा a'), document.fonts.load('700 50px Mukta', 'रा a'), document.fonts.load('800 50px Mukta', 'इ ₹'),
+  document.fonts.load('400 60px Tiro', 'रामायण इतिहास अनकहा'), document.fonts.load('700 60px Caladea', 'The Ramayana’s'),
+]);
+
+// ---------- helpers ----------
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function off(w, h) { const c = document.createElement('canvas'); c.width = w; c.height = h; return c; }
+const ridgeY = (seed, yb, amp, x, wb) => { const u = x / wb * 6; return yb - amp * (0.5 + 0.3 * Math.sin(u * 1.3 + seed) + 0.2 * Math.sin(u * 2.9 + seed * 2.1)) - amp * 0.05 * Math.sin(u * 17 + seed); };
+function ridge(g, wb, hb, seed, yb, amp, col) { g.fillStyle = col; g.beginPath(); g.moveTo(0, hb); for (let x = 0; x <= wb + 4; x += 4) g.lineTo(x, ridgeY(seed, yb, amp, x, wb)); g.lineTo(wb, hb); g.closePath(); g.fill(); }
+const hexA = (col, a) => col + Math.round(a * 255).toString(16).padStart(2, '0');
+// fog band: transparent -> a (at 0.55) -> transparent, so no band has a hard edge
+function fog(g, wb, y0, y1, col, a) { const f = g.createLinearGradient(0, y0, 0, y1); f.addColorStop(0, hexA(col, 0)); f.addColorStop(0.55, hexA(col, a)); f.addColorStop(1, hexA(col, 0)); g.fillStyle = f; g.fillRect(0, y0, wb, y1 - y0); }
+function grain(g, w, h, amt, seed = 7) { const r = rng(seed), d = g.getImageData(0, 0, w, h), p = d.data;
+  for (let i = 0; i < p.length; i += 4) { const n = (r() - 0.5) * amt; p[i] += n; p[i + 1] += n; p[i + 2] += n; } g.putImageData(d, 0, 0); }
+function grainOv(ctx, w, h, amt, alpha, seed, scale = 1) { // neutral-grey overlay noise (ported from brand_heritage)
+  const gw = Math.ceil(w / scale), gh = Math.ceil(h / scale), gc = off(gw, gh), gg = gc.getContext('2d'), id = gg.createImageData(gw, gh), d = id.data, r = rng(seed);
+  for (let i = 0; i < d.length; i += 4) { const v = 128 + (r() - 0.5) * 2 * amt; d[i] = d[i + 1] = d[i + 2] = v; d[i + 3] = 255; } gg.putImageData(id, 0, 0);
+  ctx.save(); ctx.globalCompositeOperation = 'overlay'; ctx.globalAlpha = alpha; ctx.imageSmoothingEnabled = scale > 1; ctx.drawImage(gc, 0, 0, w, h); ctx.restore();
+}
+function rr(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+const shadow = (g, col, blur, oy) => { g.shadowColor = col; g.shadowBlur = blur; g.shadowOffsetY = oy; g.shadowOffsetX = 0; };
+const noShadow = (g) => { g.shadowColor = 'transparent'; g.shadowBlur = 0; g.shadowOffsetY = 0; };
+
+// Devanagari head-line (shirorekha) as a reed-pen stroke: ported from brand_heritage headlineOf/devaWord,
+// with a size-aware scan canvas and optional stroke thickening.
+function headlineOf(txt, font, px, thick) {
+  const cw = Math.ceil(px * 3), chh = Math.ceil(px * 2.4), bx = Math.ceil(px * 0.5), by = Math.ceil(px * 1.6);
+  const c = off(cw, chh), g = c.getContext('2d'); g.font = font; g.textBaseline = 'alphabetic'; g.fillStyle = '#000'; g.strokeStyle = '#000'; g.lineJoin = 'round';
+  g.fillText(txt, bx, by); if (thick) { g.lineWidth = thick * 2; g.strokeText(txt, bx, by); }
+  const m = g.measureText(txt), L = bx - m.actualBoundingBoxLeft - thick, R = bx + m.actualBoundingBoxRight + thick, gw = R - L;
+  const d = g.getImageData(0, 0, cw, chh).data; let top = -1, bot = -1;
+  for (let y = 0; y < chh; y++) { let n = 0; for (let X = Math.floor(L); X < R; X++) if (d[(y * cw + X) * 4 + 3] > 128) n++;
+    if (n > gw * 0.55) { if (top < 0) top = y; bot = y; } else if (top >= 0) break; }
+  return { top: top < 0 ? -9999 : top - by, bot: bot - by, L: L - bx, R: R - bx };
+}
+function devaWord(g, txt, font, px, cx, base, ext, thick = 0) { // draws in current fillStyle
+  g.font = font; g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+  const hl = headlineOf(txt, font, px, thick), w = hl.R - hl.L, x0 = cx - w / 2 - hl.L;
+  g.fillText(txt, x0, base); if (thick) { g.strokeStyle = g.fillStyle; g.lineJoin = 'round'; g.lineWidth = thick * 2; g.strokeText(txt, x0, base); }
+  if (ext > 0 && hl.top > -999) {
+    const t = base + hl.top, b = base + hl.bot + 1, th = b - t, L = x0 + hl.L - ext, R = x0 + hl.R + ext;
+    g.beginPath(); // reed-pen stroke: angled cut on the left, tapering flick rising on the right
+    g.moveTo(L, b - th * 0.1); g.lineTo(L + th * 0.9, t); g.lineTo(R - th * 1.4, t);
+    g.quadraticCurveTo(R - th * 0.2, t - th * 0.05, R, t - th * 0.35);
+    g.quadraticCurveTo(R - th * 0.5, b + th * 0.05, R - th * 2.2, b); g.lineTo(L + th * 0.6, b); g.closePath(); g.fill();
+  }
+}
+
+// ---------- EMBLEMS (no letters): drawn in ink inside the sun disc, standing on the horizon ----------
+// ?e=bow|leaves|diya|bird|temple   (unset = the old letter glyph)
+const EM = q.get('e') || 'jd3';   // final logo: Jatayu rising from a diya's flame (chosen 2026-11-10)
+function emblem(g, cx, cy, r, ink, kind) {
+  g.save(); g.fillStyle = ink; g.strokeStyle = ink; g.lineCap = 'round'; g.lineJoin = 'round';
+  if (kind === 'bow') {                       // strung recurve bow, drawn, arrow nocked and pointing left
+    g.translate(cx + 0.06 * r, cy - 0.04 * r); g.rotate(-0.1);
+    g.lineWidth = 0.1 * r; g.beginPath();
+    g.moveTo(0.06 * r, -0.80 * r); g.quadraticCurveTo(-0.02 * r, -0.78 * r, -0.08 * r, -0.70 * r);
+    g.bezierCurveTo(-0.66 * r, -0.44 * r, -0.66 * r, 0.40 * r, -0.08 * r, 0.64 * r);
+    g.quadraticCurveTo(-0.02 * r, 0.72 * r, 0.06 * r, 0.74 * r); g.stroke();
+    g.lineWidth = 0.15 * r; g.beginPath(); g.moveTo(-0.5 * r, -0.12 * r); g.lineTo(-0.5 * r, 0.06 * r); g.stroke();   // grip
+    const nx = 0.32 * r, ny = -0.03 * r;
+    g.lineWidth = 0.028 * r; g.beginPath(); g.moveTo(-0.05 * r, -0.72 * r); g.lineTo(nx, ny); g.lineTo(-0.05 * r, 0.66 * r); g.stroke();   // string
+    g.lineWidth = 0.05 * r; g.beginPath(); g.moveTo(nx + 0.02 * r, ny); g.lineTo(-0.82 * r, ny); g.stroke();   // shaft
+    g.beginPath(); g.moveTo(-0.98 * r, ny); g.lineTo(-0.78 * r, ny - 0.10 * r); g.lineTo(-0.82 * r, ny); g.lineTo(-0.78 * r, ny + 0.10 * r); g.closePath(); g.fill();   // head
+    for (const s of [-1, 1]) { g.beginPath(); g.moveTo(nx - 0.02 * r, ny); g.lineTo(nx - 0.10 * r, ny + s * 0.10 * r); g.lineTo(nx - 0.24 * r, ny + s * 0.10 * r); g.lineTo(nx - 0.17 * r, ny); g.closePath(); g.fill(); }   // fletching
+  } else if (kind === 'leaves') {             // palm-leaf manuscript opened into a fan: the source text as sun rays
+    const px = cx, py = cy + 0.62 * r, n = 7;
+    for (let i = 0; i < n; i++) {
+      const a = -Math.PI / 2 + (i - (n - 1) / 2) * 0.27, L = 1.12 * r, w = 0.16 * r;
+      g.save(); g.translate(px, py); g.rotate(a + Math.PI / 2);
+      rr(g, -w / 2, -L, w, L - 0.12 * r, w / 2); g.fill();
+      g.fillStyle = GOLD1; g.globalAlpha = 0.55;                                   // string hole near the tip
+      g.beginPath(); g.arc(0, -L + 0.2 * r, 0.026 * r, 0, Math.PI * 2); g.fill(); g.restore();
+    }
+    g.beginPath(); g.arc(px, py - 0.06 * r, 0.11 * r, 0, Math.PI * 2); g.fill();  // binding knot
+  } else if (kind === 'diya') {               // clay lamp with a tall flame
+    const by = cy + 0.58 * r;
+    g.beginPath(); g.moveTo(-0.62 * r + cx, by - 0.28 * r);
+    g.quadraticCurveTo(cx - 0.55 * r, by + 0.05 * r, cx - 0.05 * r, by + 0.06 * r);
+    g.quadraticCurveTo(cx + 0.42 * r, by + 0.04 * r, cx + 0.70 * r, by - 0.36 * r);   // spout
+    g.quadraticCurveTo(cx + 0.30 * r, by - 0.20 * r, cx - 0.62 * r, by - 0.28 * r); g.closePath(); g.fill();
+    const fx = cx + 0.48 * r, fy = by - 0.34 * r;                                     // flame rising from the spout
+    g.beginPath(); g.moveTo(fx, fy); g.bezierCurveTo(fx - 0.30 * r, fy - 0.20 * r, fx - 0.10 * r, fy - 0.62 * r, fx - 0.06 * r, fy - 1.02 * r);
+    g.bezierCurveTo(fx + 0.12 * r, fy - 0.66 * r, fx + 0.30 * r, fy - 0.24 * r, fx, fy); g.fill();
+    g.fillStyle = GOLD1; g.beginPath(); g.ellipse(fx - 0.03 * r, fy - 0.24 * r, 0.055 * r, 0.14 * r, -0.08, 0, Math.PI * 2); g.fill();   // core
+  } else if (kind === 'jd' || kind === 'jd2') {   // Jatayu rising from a diya's flame (jd: flame merges into the tail; jd2: bird above a separate lamp)
+    const merged = kind === 'jd', by = cy + 0.58 * r;
+    g.beginPath(); g.moveTo(cx - 0.50 * r, by - 0.12 * r);                                     // diya bowl
+    g.quadraticCurveTo(cx - 0.44 * r, by + 0.16 * r, cx, by + 0.17 * r); g.quadraticCurveTo(cx + 0.44 * r, by + 0.16 * r, cx + 0.50 * r, by - 0.12 * r);
+    g.quadraticCurveTo(cx, by - 0.02 * r, cx - 0.50 * r, by - 0.12 * r); g.closePath(); g.fill();
+    const fb = by - 0.09 * r, ft = merged ? cy - 0.02 * r : cy + 0.16 * r, fw = merged ? 0.13 * r : 0.11 * r;   // flame
+    g.beginPath(); g.moveTo(cx, fb); g.bezierCurveTo(cx - fw * 1.6, fb - (fb - ft) * 0.35, cx - fw * 0.5, ft + (fb - ft) * 0.25, cx, ft);
+    g.bezierCurveTo(cx + fw * 0.5, ft + (fb - ft) * 0.25, cx + fw * 1.6, fb - (fb - ft) * 0.35, cx, fb); g.fill();
+    g.fillStyle = GOLD1; g.beginPath(); g.ellipse(cx, fb - (fb - ft) * 0.3, fw * 0.32, (fb - ft) * 0.16, 0, 0, Math.PI * 2); g.fill(); g.fillStyle = ink;
+    if (merged) bird(g, cx, cy - 0.24 * r, 0.84 * r, ink);
+    else bird(g, cx, cy - 0.40 * r, 0.80 * r, ink);
+  } else if (kind === 'jd3') {                // Jatayu climbing up-right out of a diya's flame (asymmetric, so it never reads as a face)
+    const dx = cx - 0.22 * r, by = cy + 0.60 * r;
+    g.beginPath(); g.moveTo(dx - 0.40 * r, by - 0.10 * r);
+    g.quadraticCurveTo(dx - 0.36 * r, by + 0.14 * r, dx, by + 0.15 * r); g.quadraticCurveTo(dx + 0.30 * r, by + 0.13 * r, dx + 0.50 * r, by - 0.16 * r);
+    g.quadraticCurveTo(dx + 0.10 * r, by - 0.03 * r, dx - 0.40 * r, by - 0.10 * r); g.closePath(); g.fill();
+    g.beginPath(); g.moveTo(dx - 0.07 * r, by + 0.13 * r); g.lineTo(dx + 0.07 * r, by + 0.13 * r); g.lineTo(dx + 0.12 * r, by + 0.21 * r); g.lineTo(dx - 0.12 * r, by + 0.21 * r); g.closePath(); g.fill();   // foot, so it reads as a lamp, not a boat
+    const fx = dx + 0.30 * r, fb = by - 0.04 * r, tx = cx + 0.10 * r, ty = cy - 0.04 * r;
+    g.beginPath(); g.moveTo(fx - 0.05 * r, fb);
+    g.bezierCurveTo(fx - 0.24 * r, fb - 0.22 * r, tx - 0.16 * r, ty + 0.22 * r, tx, ty);
+    g.bezierCurveTo(tx + 0.02 * r, ty + 0.24 * r, fx + 0.16 * r, fb - 0.12 * r, fx + 0.06 * r, fb); g.closePath(); g.fill();
+    g.fillStyle = GOLD1; g.beginPath(); g.ellipse(fx - 0.01 * r, fb - 0.22 * r, 0.045 * r, 0.10 * r, 0.45, 0, Math.PI * 2); g.fill(); g.fillStyle = ink;
+    const th = 0.5, s2 = 0.80 * r, d = 0.38 * s2;
+    g.save(); g.translate(tx + d * Math.sin(th), ty - d * Math.cos(th)); g.rotate(th); bird(g, 0, 0, s2, ink); g.restore();
+  } else if (kind === 'bird') {               // Jatayu gliding across the sun
+    bird(g, cx, cy - 0.12 * r, 0.93 * r, ink);
+  } else if (kind === 'temple') {             // shikhara with a lit doorway
+    shikhara(g, cx, cy + 0.74 * r, 1.28 * r, ink, GOLD1);
+  }
+  g.restore();
+}
+
+// ---------- AVATAR: one bold shape (sun disc) + ink glyph + ridge horizon. No ring, no grain. ----------
+function drawAvatar(g, S, v, em = EM) {
+  const P = PAL[v];
+  const bg = g.createRadialGradient(S / 2, S * 0.42, 0, S / 2, S * 0.5, S * 0.72); bg.addColorStop(0, P.bgIn); bg.addColorStop(1, P.bgOut);
+  g.fillStyle = bg; g.fillRect(0, 0, S, S);
+  const cx = S / 2, cy = S * 0.445, r = S * 0.35;
+  const halo = g.createRadialGradient(cx, cy, r * 0.95, cx, cy, r * 1.3); halo.addColorStop(0, GOLD2 + (v === 'en' ? '30' : '48')); halo.addColorStop(1, GOLD2 + '00');
+  g.fillStyle = halo; g.fillRect(0, 0, S, S);
+  const dg = g.createLinearGradient(0, cy - r, 0, cy + r); dg.addColorStop(0, GOLD1); dg.addColorStop(1, GOLD2);
+  g.fillStyle = dg; g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.fill();
+  // glyph, optically centred in the band above the ridge line
+  g.fillStyle = P.ink; g.textAlign = 'left'; g.textBaseline = 'alphabetic'; g.letterSpacing = '0px';
+  const thick = S * 0.004, top = cy - r * 0.70, bot = cy + r * 0.52;
+  if (em) emblem(g, cx, cy, r, P.ink, em);
+  else if (P.glyph === 'hi') {
+    const px = S * 0.6, font = `800 ${px}px Mukta`; g.font = font; const m = g.measureText('इ');
+    const base = (top + bot) / 2 - (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent) / 2 + m.actualBoundingBoxAscent;
+    devaWord(g, 'इ', font, px, cx, base, r * EXT, thick);
+  } else {
+    g.font = `800 ${S * 0.32}px Cinzel`; g.letterSpacing = `${-S * 0.004}px`; const m = g.measureText('IU');
+    const base = (top + bot) / 2 - (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent) / 2 + m.actualBoundingBoxAscent;
+    const x = cx - (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2;
+    g.fillText('IU', x, base); g.strokeStyle = P.ink; g.lineJoin = 'round'; g.lineWidth = thick * 2; g.strokeText('IU', x, base); g.letterSpacing = '0px';
+  }
+  // horizon: two ridges across the bottom of the sun
+  const rl = off(S, S), rg = rl.getContext('2d');
+  ridge(rg, S, S, 2.2, cy + r * RIDGE, S * 0.085, P.r1);
+  ridge(rg, S, S, 5.1, cy + r * (RIDGE + 0.26), S * 0.07, P.r2);
+  if (P.inner) { // Instagram: keep all artwork inside the central 92% circle (ridges fade out before it)
+    const rad = S * P.inner / 2, m = rg.createRadialGradient(S / 2, S / 2, S * 0.41, S / 2, S / 2, rad);   // opaque over the sun (max 0.405S), gone by the 92% edge
+    m.addColorStop(0, '#000'); m.addColorStop(1, 'rgba(0,0,0,0)'); rg.globalCompositeOperation = 'destination-in'; rg.fillStyle = m; rg.fillRect(0, 0, S, S);
+  }
+  g.drawImage(rl, 0, 0);
+}
+
+// ---------- BANNER silhouettes ----------
+function bird(g, cx, cy, s, col) { // Jatayu: great vulture gliding, seen from below
+  g.fillStyle = col; g.beginPath();
+  for (const d of [1, -1]) {
+    const X = (x) => cx + d * x * s, Y = (y) => cy + y * s;
+    g.moveTo(X(0.06), Y(-0.06));
+    g.bezierCurveTo(X(0.35), Y(-0.2), X(0.7), Y(-0.24), X(0.9), Y(-0.16));
+    const fingers = [[1.0, -0.12, 0.93, -0.075], [0.985, -0.045, 0.91, -0.01], [0.95, 0.025, 0.875, 0.05], [0.9, 0.085, 0.82, 0.1]];
+    for (const [ox, oy, ix, iy] of fingers) { g.quadraticCurveTo(X(ox + 0.02), Y(oy + 0.02), X(ox - 0.01), Y(oy + 0.03)); g.lineTo(X(ix), Y(iy)); }
+    for (let k = 0; k < 6; k++) { const x0 = 0.82 - k * 0.12, x1 = x0 - 0.12; g.quadraticCurveTo(X((x0 + x1) / 2), Y(0.19 - k * 0.006), X(x1), Y(0.12 - k * 0.004)); }
+    g.lineTo(X(0.06), Y(-0.06)); g.closePath();
+  }
+  g.fill();
+  g.beginPath(); g.ellipse(cx, cy + 0.04 * s, 0.075 * s, 0.17 * s, 0, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.moveTo(cx - 0.06 * s, cy + 0.15 * s); g.lineTo(cx - 0.15 * s, cy + 0.34 * s); g.quadraticCurveTo(cx, cy + 0.42 * s, cx + 0.15 * s, cy + 0.34 * s); g.lineTo(cx + 0.06 * s, cy + 0.15 * s); g.fill();
+  g.beginPath(); g.arc(cx, cy - 0.14 * s, 0.045 * s, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.moveTo(cx - 0.02 * s, cy - 0.17 * s); g.quadraticCurveTo(cx, cy - 0.26 * s, cx + 0.025 * s, cy - 0.2 * s); g.lineTo(cx + 0.02 * s, cy - 0.15 * s); g.fill();
+}
+function shikhara(g, cx, by, h, col, lamp) { // curvilinear temple tower + kalasha + flag + lit doorway
+  const b = h * 0.42; g.fillStyle = col;
+  g.fillRect(cx - b * 0.75, by - h * 0.16, b * 1.5, h * 0.16 + 40);
+  g.beginPath(); g.moveTo(cx - b / 2, by - h * 0.14);
+  g.bezierCurveTo(cx - b * 0.52, by - h * 0.55, cx - b * 0.3, by - h * 0.8, cx - b * 0.12, by - h * 0.86);
+  g.lineTo(cx + b * 0.12, by - h * 0.86);
+  g.bezierCurveTo(cx + b * 0.3, by - h * 0.8, cx + b * 0.52, by - h * 0.55, cx + b / 2, by - h * 0.14); g.closePath(); g.fill();
+  g.beginPath(); g.ellipse(cx, by - h * 0.875, b * 0.2, h * 0.025, 0, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.ellipse(cx, by - h * 0.92, b * 0.06, h * 0.03, 0, 0, Math.PI * 2); g.fill();
+  g.fillRect(cx - 2, by - h * 1.06, 4, h * 0.14);
+  g.beginPath(); g.moveTo(cx + 2, by - h * 1.06); g.lineTo(cx + b * 0.32, by - h * 1.02); g.lineTo(cx + 2, by - h * 0.98); g.fill();
+  g.strokeStyle = 'rgba(255,255,255,0.05)'; g.lineWidth = 3;
+  for (const t of [-0.25, 0, 0.25]) { g.beginPath(); g.moveTo(cx + t * b, by - h * 0.15); g.quadraticCurveTo(cx + t * b * 0.9, by - h * 0.6, cx + t * b * 0.3, by - h * 0.85); g.stroke(); }
+  const dw = b * 0.22, dh = h * 0.13, dy = by - h * 0.02;
+  const gl = g.createRadialGradient(cx, dy - dh * 0.4, 0, cx, dy - dh * 0.4, h * 0.35); gl.addColorStop(0, lamp + 'AA'); gl.addColorStop(1, lamp + '00');
+  g.fillStyle = gl; g.fillRect(cx - h * 0.4, dy - h * 0.5, h * 0.8, h * 0.7);
+  g.fillStyle = lamp; g.beginPath(); g.moveTo(cx - dw / 2, dy); g.lineTo(cx - dw / 2, dy - dh * 0.7); g.quadraticCurveTo(cx, dy - dh * 1.25, cx + dw / 2, dy - dh * 0.7); g.lineTo(cx + dw / 2, dy); g.fill();
+}
+// palm-leaf strip: heritage palmLeaf() texture, reshaped to a rounded rectangle of radius `rad`
+function palmLeaf(w, h, seed, tone, rad) {
+  const pad = 10, L = off(w + pad * 2, h + pad * 2), lx = L.getContext('2d'), r = rng(seed), x0 = pad, y0 = pad;
+  const shape = () => rr(lx, x0, y0, w, h, rad);
+  shape(); lx.save(); lx.clip();
+  const g = lx.createLinearGradient(0, y0, 0, y0 + h); g.addColorStop(0, tone[0]); g.addColorStop(0.45, tone[1]); g.addColorStop(1, tone[2]);
+  lx.fillStyle = g; lx.fillRect(0, 0, L.width, L.height);
+  for (let i = 0; i < h * 1.4; i++) { const y = y0 + r() * h, a = r() * 0.07, dark = r() < 0.6; lx.strokeStyle = dark ? `rgba(90,60,25,${a})` : `rgba(255,245,215,${a * 1.2})`;
+    lx.lineWidth = 0.6 + r() * 1.4; lx.beginPath(); const sx = x0 + r() * w * 0.3, ex = x0 + w * (0.7 + r() * 0.3); lx.moveTo(sx, y);
+    for (let X = sx; X < ex; X += 120) lx.lineTo(X, y + (r() - 0.5) * 1.2); lx.stroke(); }
+  lx.strokeStyle = 'rgba(110,75,30,.10)'; lx.lineWidth = 3; lx.beginPath(); lx.moveTo(x0, y0 + h * 0.52); lx.lineTo(x0 + w, y0 + h * 0.5); lx.stroke();
+  for (let i = 0; i < 40; i++) { const bx = x0 + r() * w, by = y0 + r() * h, br = 20 + r() * 120, bg = lx.createRadialGradient(bx, by, 0, bx, by, br);
+    bg.addColorStop(0, `rgba(120,80,35,${0.03 + r() * 0.07})`); bg.addColorStop(1, 'rgba(120,80,35,0)'); lx.fillStyle = bg; lx.fillRect(bx - br, by - br, br * 2, br * 2); }
+  for (let i = 0; i < 160; i++) { lx.fillStyle = `rgba(95,60,25,${r() * 0.25})`; lx.beginPath(); lx.arc(x0 + r() * w, y0 + r() * h, r() * 1.8 + 0.3, 0, 7); lx.fill(); }
+  shape(); lx.strokeStyle = 'rgba(85,52,20,.5)'; lx.lineWidth = 3.5; lx.stroke(); lx.strokeStyle = 'rgba(85,52,20,.08)'; lx.lineWidth = 12; lx.stroke();
+  for (const ex of [x0, x0 + w]) { const eg = lx.createRadialGradient(ex, y0 + h / 2, 0, ex, y0 + h / 2, h * 1.1); eg.addColorStop(0, 'rgba(95,58,22,.35)'); eg.addColorStop(1, 'rgba(95,58,22,0)'); lx.fillStyle = eg; lx.fillRect(ex - h * 1.1, y0 - 10, h * 2.2, h + 20); }
+  lx.restore();
+  grainOv(lx, L.width, L.height, 46, 0.5, seed + 1); grainOv(lx, L.width, L.height, 40, 0.3, seed + 2, 5);
+  lx.globalCompositeOperation = 'destination-in'; shape(); lx.fill(); lx.globalCompositeOperation = 'source-over';
+  return { L, pad };
+}
+
+// ---------- BANNER ----------
+function drawBanner(g, Wo, Ho, v) {
+  const P = PAL[v], BW = 2560, BH = 1440; g.save(); g.scale(Wo / BW, Ho / BH);
+  const SX = 507, SY = 508.5, SW = 1546, SH = 423;     // mobile-safe area
+  const sky = g.createLinearGradient(0, 0, 0, BH); for (const [o, c] of P.sky) sky.addColorStop(o, c); g.fillStyle = sky; g.fillRect(0, 0, BW, BH);
+  const r = rng(v === 'hi' ? 11 : 23);
+  for (let i = 0; i < 70; i++) { const y = 150 + r() * 700, x = r() * BW, w = 200 + r() * 700, h = 6 + r() * 22;
+    g.fillStyle = `rgba(${v === 'hi' ? '255,190,140' : '190,205,235'},${0.025 + r() * 0.05 * (y / 850)})`; g.beginPath(); g.ellipse(x, y, w, h, 0, 0, Math.PI * 2); g.fill(); }
+  const sx = 2270, sy = 905;
+  const s = g.createRadialGradient(sx, sy, 0, sx, sy, 900); s.addColorStop(0, P.sun + 'CC'); s.addColorStop(0.12, P.sun + '55'); s.addColorStop(1, P.sun + '00'); g.fillStyle = s; g.fillRect(0, 0, BW, BH);
+  g.fillStyle = P.sun; g.beginPath(); g.arc(sx, sy, 78, 0, Math.PI * 2); g.fill();
+  ridge(g, BW, BH, 1.3, 1010, 150, P.far);
+  const tx = 250, tby = ridgeY(1.3, 1010, 150, tx, BW) + 18; shikhara(g, tx, tby, 330, P.far, P.sun);
+  fog(g, BW, 860, 1080, P.fog, 0.42);
+  ridge(g, BW, BH, 4.2, 1110, 150, P.mid); fog(g, BW, 1000, 1180, P.fog, 0.2);
+  ridge(g, BW, BH, 7.7, 1250, 170, P.near); fog(g, BW, 1140, 1320, P.fog, 0.11);
+  ridge(g, BW, BH, 9.1, 1400, 160, P.nearest);
+  bird(g, 2335, 640, 250, P.near);                       // Jatayu, crossing the sun's glow (right of the mobile crop)
+  const tv = g.createRadialGradient(1420, 720, 50, 1420, 720, 820); tv.addColorStop(0, 'rgba(0,0,0,0.38)'); tv.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = tv; g.fillRect(0, 0, BW, BH);
+  g.restore();
+  grain(g, Wo, Ho, 14, v === 'hi' ? 3 : 5);
+  g.save(); g.scale(Wo / BW, Ho / BH);
+
+  // emblem: avatar art, 300 px, left edge SX+32, centre y SY+211
+  const ER = 150, ec = { x: SX + 32 + ER, y: SY + 211 };
+  const em = off(600, 600); drawAvatar(em.getContext('2d'), 600, v);
+  g.save(); shadow(g, 'rgba(0,0,0,.45)', 28, 0); g.fillStyle = PAL[v].bgOut; g.beginPath(); g.arc(ec.x, ec.y, ER, 0, Math.PI * 2); g.fill(); g.restore();
+  g.save(); g.beginPath(); g.arc(ec.x, ec.y, ER, 0, Math.PI * 2); g.clip(); g.drawImage(em, ec.x - ER, ec.y - ER, ER * 2, ER * 2); g.restore();
+  g.strokeStyle = hexA(RING, 0.8); g.lineWidth = 3; g.beginPath(); g.arc(ec.x, ec.y, ER + 1.5, 0, Math.PI * 2); g.stroke();
+
+  // text block
+  const L = ec.x + ER + 52, R = SX + SW - 30, MW = R - L;
+  const T = v === 'hi'
+    ? { val: 'रामायण की अनसुनी कथाएँ, सीधे वाल्मीकि से', valF: (z) => `400 ${z}px Tiro`, valZ: [58, 52],
+        stories: 'कुंभकर्ण · बाली · जटायु · शबरी', storiesF: '600 40px Mukta', chipZ: [40, 34],
+        chips: ['हर हफ़्ते नए Shorts', 'हर कथा का स्रोत: कांड + सर्ग'] }
+    : { val: 'Untold stories of the Ramayana, from Valmiki', valF: (z) => `700 ${z}px Caladea`, valZ: [54, 48],
+        stories: 'Kumbhakarna · Bali · Jatayu · Shabari', storiesF: '600 40px Mukta', chipZ: [38, 34],
+        chips: ['New Shorts every week', 'Cited to kanda + sarga'] };
+  g.textAlign = 'left'; g.textBaseline = 'alphabetic';
+  // title: two-tone flat Cinzel 700, tracking 8
+  let tz = 110; const setT = (z) => { g.font = `700 ${z}px Cinzel`; g.letterSpacing = '8px'; }; setT(tz);
+  while (g.measureText('ITIHAS UNTOLD').width - 8 > MW && tz > 92) setT(--tz);
+  const tb = SY + 108, w1 = g.measureText('ITIHAS ').width;
+  shadow(g, 'rgba(0,0,0,.55)', 18, 3); g.fillStyle = TITLE_A; g.fillText('ITIHAS', L, tb); g.fillStyle = TITLE_B; g.fillText('UNTOLD', L + w1, tb); noShadow(g);
+  g.letterSpacing = '0px';
+  // Hindi name line under the title (both banners)
+  g.font = '400 46px Tiro'; shadow(g, 'rgba(0,0,0,.5)', 10, 2); g.fillStyle = '#D9C394'; g.fillText('इतिहास अनकहा', L + 4, SY + 170); noShadow(g);
+  // value line
+  let vz = T.valZ[0]; g.font = T.valF(vz); while (g.measureText(T.val).width > MW && vz > T.valZ[1]) g.font = T.valF(--vz);
+  // still too wide at the minimum size (Caladea is broad): tighten tracking/word spacing rather than go below the 52 px floor
+  let vls = 0; if (g.measureText(T.val).width > MW) { g.wordSpacing = '-3px'; while (g.measureText(T.val).width > MW && vls > -3) { vls -= 0.1; g.letterSpacing = `${vls.toFixed(1)}px`; } }
+  shadow(g, 'rgba(0,0,0,.5)', 12, 2); g.fillStyle = PARCH; g.fillText(T.val, L, SY + 238); noShadow(g);
+  const valFit = g.measureText(T.val).width; g.letterSpacing = '0px'; g.wordSpacing = '0px';
+  // stories
+  g.font = T.storiesF; shadow(g, 'rgba(0,0,0,.5)', 10, 2); g.fillStyle = '#E9C88C'; g.fillText(T.stories, L, SY + 300); noShadow(g);
+  // chips
+  const ct = SY + 326, ch = 64, gap = 22, ink = PAL[v].ink;
+  let cz = T.chipZ[0]; const chipW = () => { g.font = `700 ${cz}px Mukta`; return [30 + 24 + 14 + g.measureText(T.chips[0]).width + 32, 56 + g.measureText(T.chips[1]).width + 56]; };
+  let [w0, wl] = chipW(); while (w0 + gap + wl > MW && cz > T.chipZ[1]) { cz--; [w0, wl] = chipW(); }
+  const centreBase = (t) => { const m = g.measureText(t); return ct + ch / 2 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2; };
+  // chip 1: flat pill with play triangle
+  rr(g, L, ct, w0, ch, ch / 2); shadow(g, 'rgba(0,0,0,.35)', 12, 3); g.fillStyle = CHIP; g.fill(); noShadow(g);
+  g.fillStyle = ink; { const px = L + 30, py = ct + ch / 2; g.beginPath(); g.moveTo(px, py - 14); g.lineTo(px + 24, py); g.lineTo(px, py + 14); g.closePath(); g.fill(); }
+  g.fillText(T.chips[0], L + 30 + 24 + 14, centreBase(T.chips[0]));
+  // chip 2: palm-leaf strip with vermilion inset rule and string holes
+  const lxp = L + w0 + gap, leaf = palmLeaf(wl, ch, v === 'hi' ? 33 : 34, ['#E2C993', '#D6BA82', '#C3A26A'], 10);
+  shadow(g, 'rgba(0,0,0,.4)', 14, 4); g.drawImage(leaf.L, lxp - leaf.pad, ct - leaf.pad); noShadow(g);
+  rr(g, lxp + 6, ct + 6, wl - 12, ch - 12, 6); g.strokeStyle = '#A8361F'; g.lineWidth = 1.5; g.stroke();
+  for (const hx of [lxp + 16 + 9, lxp + wl - 16 - 9]) { g.fillStyle = '#A8361F'; g.beginPath(); g.arc(hx, ct + ch / 2, 9, 0, Math.PI * 2); g.fill(); g.fillStyle = '#211812'; g.beginPath(); g.arc(hx, ct + ch / 2, 5, 0, Math.PI * 2); g.fill(); }
+  g.font = `700 ${cz}px Mukta`; g.fillStyle = '#211812'; g.fillText(T.chips[1], lxp + 56, centreBase(T.chips[1]));
+  if (q.get('guides')) { g.strokeStyle = '#0f0'; g.lineWidth = 3; g.strokeRect(SX, SY, SW, SH); g.strokeStyle = '#ff0'; g.strokeRect(0, SY, BW, SH);
+    g.strokeStyle = '#f0f'; g.beginPath(); g.moveTo(SX, SY + SH - 28); g.lineTo(SX + SW, SY + SH - 28); g.stroke(); }
+  g.font = T.valF(vz); const valW = g.measureText(T.val).width; g.font = T.valF(T.valZ[1]); const valWmin = g.measureText(T.val).width;
+  window.__metrics = { tz, vz, vls: +vls.toFixed(1), valFit, cz, L, R, MW, valW, valWmin, chipsRight: L + w0 + gap + wl, chipBottom: ct + ch, safeBottom: SY + SH };
+  g.restore();
+}
+
+// ---------- WATERMARK: avatar art in a circle (r 71/150), 4 px parchment ring, soft shadow, transparent ----------
+function drawMark(g, S, v) {
+  g.clearRect(0, 0, S, S);
+  const k = S / 150, c = S / 2, R = 71 * k;
+  g.save(); shadow(g, 'rgba(0,0,0,.5)', 6 * k, 0); g.fillStyle = PAL[v].bgOut; g.beginPath(); g.arc(c, c, R, 0, Math.PI * 2); g.fill(); g.restore();
+  const em = off(S, S); drawAvatar(em.getContext('2d'), S, v);
+  g.save(); g.beginPath(); g.arc(c, c, R, 0, Math.PI * 2); g.clip(); g.drawImage(em, c - R, c - R, R * 2, R * 2); g.restore();
+  g.strokeStyle = hexA(RING, 0.85); g.lineWidth = 4 * k; g.beginPath(); g.arc(c, c, R - 2 * k, 0, Math.PI * 2); g.stroke();
+}
+
+// ---------- PREVIEW ----------
+function downscale(src, w) { let c = src; while (c.width / 2 >= w) { const n = off(c.width / 2, c.height / 2); n.getContext('2d').drawImage(c, 0, 0, n.width, n.height); c = n; }
+  const n = off(w, Math.round(c.height * w / c.width)); const ng = n.getContext('2d'); ng.imageSmoothingQuality = 'high'; ng.drawImage(c, 0, 0, n.width, n.height); return n; }
+function circ(g, img, x, y, d) { g.save(); g.beginPath(); g.arc(x + d / 2, y + d / 2, d / 2, 0, Math.PI * 2); g.clip(); g.drawImage(img, x, y, d, d); g.restore(); }
+function coin(S) { // generic gold ₹ coin icon for the confusion test
+  const c = off(S, S), g = c.getContext('2d');
+  g.fillStyle = '#B8862E'; g.beginPath(); g.arc(S / 2, S / 2, S / 2, 0, Math.PI * 2); g.fill();
+  g.fillStyle = CHIP; g.beginPath(); g.arc(S / 2, S / 2, S * 0.44, 0, Math.PI * 2); g.fill();
+  g.fillStyle = '#3A0E14'; g.font = `800 ${S * 0.62}px Mukta`; g.textAlign = 'center'; g.textBaseline = 'alphabetic';
+  const m = g.measureText('₹'); g.fillText('₹', S / 2 + (m.actualBoundingBoxLeft - m.actualBoundingBoxRight) / 2, S / 2 + (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2);
+  return c;
+}
+function drawPreview(g) {
+  g.fillStyle = '#0F0F0F'; g.fillRect(0, 0, W, H);
+  const lab = (t, x, y, col = '#FFFFFF', f = '700 22px Mukta') => { g.font = f; g.fillStyle = col; g.textAlign = 'left'; g.fillText(t, x, y); };
+  const av = {}; for (const v of ['hi', 'en']) { const c = off(800, 800); drawAvatar(c.getContext('2d'), 800, v); av[v] = c; }
+  lab('FEED MOCK  (24 px comment / 48 px Shorts & feed / 98 px channel page)', 30, 42, '#FFFFFF', '700 24px Mukta');
+  [['#0F0F0F', '#F1F1F1', '#AAAAAA', 30], ['#FFFFFF', '#0F0F0F', '#606060', 710]].forEach(([bgc, fg, sub, px]) => {
+    g.fillStyle = bgc; rr(g, px, 62, 660, 250, 14); g.fill(); g.strokeStyle = '#303030'; g.lineWidth = 1; g.stroke();
+    ['hi', 'en'].forEach((v, i) => {
+      const y = 82 + i * 115, h = v === 'hi' ? '@ItihaasUntoldHindi' : '@ItihasUntoldEnglish';
+      circ(g, downscale(av[v], 98), px + 20, y, 98);
+      circ(g, downscale(av[v], 48), px + 140, y + 4, 48);
+      g.font = '600 20px Mukta'; g.fillStyle = fg; g.fillText(v === 'hi' ? 'Itihas Untold' : 'Itihas Untold English', px + 200, y + 24);
+      g.font = '600 17px Mukta'; g.fillStyle = sub; g.fillText('Kumbhakarna slept for 6 months? · 12K views', px + 200, y + 48);
+      circ(g, downscale(av[v], 24), px + 140, y + 66, 24);
+      g.font = '600 15px Mukta'; g.fillStyle = fg; g.fillText(h + '  · 2 days ago', px + 174, y + 84);
+    });
+  });
+  // ₹ test row
+  lab('₹ TEST  ·  Hindi avatar, English avatar, gold ₹ coin at 24 / 32 / 48 px', 30, 352);
+  const cn = coin(800);
+  [['#0F0F0F', 30], ['#FFFFFF', 710]].forEach(([bgc, px]) => {
+    g.fillStyle = bgc; rr(g, px, 368, 660, 110, 14); g.fill(); g.strokeStyle = '#303030'; g.lineWidth = 1; g.stroke();
+    let x = px + 24;
+    for (const d of [24, 32, 48]) {
+      for (const img of [av.hi, av.en, cn]) { circ(g, downscale(img, d), x, 423 - d / 2, d); x += d + 14; }
+      x += 34;
+    }
+    g.font = '600 15px Mukta'; g.fillStyle = bgc === '#FFFFFF' ? '#606060' : '#AAAAAA'; g.fillText('24 px', px + 24, 468); g.fillText('32 px', px + 172, 468); g.fillText('48 px', px + 344, 468);
+  });
+  let y = 530;
+  for (const v of ['hi', 'en']) {
+    const b = off(2560, 1440); drawBanner(b.getContext('2d'), 2560, 1440, v);
+    lab((v === 'hi' ? 'HINDI' : 'ENGLISH') + ' BANNER  ·  mobile crop 1546x423 (left)  ·  desktop crop 2560x423 (below)', 30, y);
+    const mw = 860, mh = mw * 423 / 1546; g.drawImage(b, 507, 508.5, 1546, 423, 30, y + 14, mw, mh);
+    circ(g, downscale(av[v], 98), 920, y + 14, 98);
+    g.font = '700 26px Mukta'; g.fillStyle = '#F1F1F1'; g.fillText(v === 'hi' ? 'Itihas Untold' : 'Itihas Untold English', 1035, y + 52);
+    g.font = '600 19px Mukta'; g.fillStyle = '#AAAAAA'; g.fillText(v === 'hi' ? '@ItihaasUntoldHindi' : '@ItihasUntoldEnglish', 1035, y + 80);
+    g.fillStyle = '#F1F1F1'; rr(g, 1035, y + 100, 130, 40, 20); g.fill(); g.fillStyle = '#0F0F0F'; g.font = '700 18px Mukta'; g.fillText('Subscribe', 1060, y + 127);
+    const dy = y + 14 + mh + 14, dw = 1340, dh = dw * 423 / 2560; g.drawImage(b, 0, 508.5, 2560, 423, 30, dy, dw, dh);
+    y = dy + dh + 50;
+  }
+  lab('WATERMARK over a bright frame (kumbhakarna t66.00)  ·  player size ~60 px (left)  ·  native 150 px (right)', 30, y);
+  window.__wmY = y + 14;   // ffmpeg composites the frame + watermark into this area
+}
+
+// ---------- EMBLEM OPTIONS SHEET ----------
+function drawSheet(g) {
+  g.fillStyle = '#0F0F0F'; g.fillRect(0, 0, W, H);
+  const opts = (q.get('opts') || 'bow,leaves,diya,bird,temple').split(',').map((e) => [e, { bow: 'A  Bow and arrow', leaves: 'B  Palm-leaf fan', diya: 'C  Diya', bird: 'D  Jatayu', temple: 'E  Temple', jd: '1  Flame becomes Jatayu', jd2: '2  Jatayu above the diya', jd3: '3  Jatayu rising from the flame' }[e] || e]);
+  const cw = W / opts.length;
+  opts.forEach(([e, name], i) => {
+    const x0 = i * cw, mid = x0 + cw / 2, av = {};
+    for (const v of ['hi', 'en']) { const c = off(800, 800); drawAvatar(c.getContext('2d'), 800, v, e); av[v] = c; }
+    g.font = '700 30px Mukta'; g.fillStyle = '#F1F1F1'; g.textAlign = 'center'; g.fillText(name, mid, 52);
+    circ(g, downscale(av.hi, 280), mid - 140, 80, 280);
+    circ(g, downscale(av.en, 150), mid - 75, 380, 150);
+    // small sizes on dark and light (what the feed shows)
+    g.fillStyle = '#FFFFFF'; rr(g, x0 + 20, 560, cw - 40, 86, 10); g.fill();
+    for (const [d, dx] of [[48, -60], [24, 20]]) { circ(g, downscale(av.hi, d), mid + dx - d / 2 - 20, 603 - d / 2, d); circ(g, downscale(av.en, d), mid + dx + d / 2 - 14, 603 - d / 2, d); }
+    for (const [d, dx] of [[48, -60], [24, 20]]) { circ(g, downscale(av.hi, d), mid + dx - d / 2 - 20, 703 - d / 2, d); circ(g, downscale(av.en, d), mid + dx + d / 2 - 14, 703 - d / 2, d); }
+    // lockup: emblem + full name
+    circ(g, downscale(av.hi, 120), mid - 60, 790, 120);
+    g.textAlign = 'center'; g.font = '700 34px Cinzel'; g.letterSpacing = '3px';
+    const t1 = 'ITIHAS ', t2 = 'UNTOLD', w1 = g.measureText(t1).width, w2 = g.measureText(t2).width, sx = mid - (w1 + w2) / 2;
+    g.textAlign = 'left'; g.fillStyle = TITLE_A; g.fillText(t1, sx, 960); g.fillStyle = TITLE_B; g.fillText(t2, sx + w1, 960); g.letterSpacing = '0px';
+    g.font = '400 28px Tiro'; g.fillStyle = '#C9B48A'; g.textAlign = 'center'; g.fillText('इतिहास अनकहा', mid, 1002);
+  });
+  g.font = '600 18px Mukta'; g.fillStyle = '#888'; g.textAlign = 'left';
+  g.fillText('Row 1-2: Hindi / English avatars  ·  Row 3: 48 px and 24 px on light and dark feeds  ·  Row 4: emblem + full name lockup', 24, H - 18);
+}
+
+if (A === 'sheet') drawSheet(ctx);
+else if (A === 'avatar') drawAvatar(ctx, W, V);
+else if (A === 'banner') drawBanner(ctx, W, H, V);
+else if (A === 'mark') drawMark(ctx, W, V);
+else if (A === 'preview') drawPreview(ctx);
+document.title = q.get('m') ? JSON.stringify(window.__metrics || {}) : 'ready';
+</script>

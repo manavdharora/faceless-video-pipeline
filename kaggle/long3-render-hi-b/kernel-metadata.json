@@ -1,0 +1,15 @@
+{
+ "id": "YOUR_KAGGLE_USERNAME/itihas-long3-render-hi-b",
+ "title": "itihas-long3-render-hi-b",
+ "code_file": "render.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "YOUR_KAGGLE_USERNAME/itihas-long3-pkg"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

@@ -1,0 +1,26 @@
+== action per scene (camera move removed; flag when the median residual < 1.0 or < 30% of the total; 4 samples/s):
+     #1 00:00.00-00:01.97  residual  9.41  total 13.33  ok
+     #2 00:01.97-00:03.95  residual  2.69  total  7.27  ok
+     #3 00:03.95-00:05.92  residual  3.99  total 10.37  ok
+     #4 00:05.92-00:07.90  residual  4.13  total 16.97  CHECK: camera-led, the subject barely acts
+     #5 00:07.90-00:09.87  residual  4.14  total 24.64  CHECK: camera-led, the subject barely acts
+     #6 00:09.87-00:11.84  residual  3.63  total  8.46  ok
+     #7 00:11.84-00:13.82  residual  2.28  total 17.74  CHECK: camera-led, the subject barely acts
+     #8 00:13.82-00:15.79  residual  2.71  total  8.63  ok
+     #9 00:15.79-00:17.77  residual  3.45  total  6.56  ok
+    #10 00:17.77-00:19.74  residual  1.93  total  4.05  ok
+    #11 00:19.74-00:21.71  residual  1.55  total  2.10  ok
+    #12 00:21.71-00:23.69  residual  6.24  total  8.07  ok
+    #13 00:23.69-00:25.66  residual 23.12  total 29.65  ok
+    #14 00:25.66-00:27.64  residual  7.60  total  8.34  ok
+    #15 00:27.64-00:29.61  residual  7.48  total 11.84  ok
+    #16 00:29.61-00:31.58  residual  3.89  total  5.74  ok
+    #17 00:31.58-00:33.56  residual  3.45  total  3.79  ok
+    #18 00:33.56-00:35.53  residual 12.64  total 13.38  ok
+    #19 00:35.53-00:37.51  residual  4.23  total  4.38  ok
+    #20 00:37.51-00:39.48  residual  1.26  total  1.26  ok
+    #21 00:39.48-00:41.45  residual  3.40  total  9.66  ok
+    #22 00:41.45-00:43.43  residual  4.68  total  6.13  ok
+    #23 00:43.43-00:45.40  residual  6.19  total  6.52  ok
+    #24 00:45.40-00:47.38  residual  9.11  total  9.99  ok
+  3 scene(s) flagged; look at their strips (qc.py strip) and give each an action

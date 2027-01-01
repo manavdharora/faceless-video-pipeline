@@ -1,0 +1,19 @@
+.env
+*.env
+client_secret*.json
+ig_tokens*.txt
+kaggle.json
+**/tokens/*.json
+**/renders/
+**/review/
+**/takes/
+**/_chunks_*/
+node_modules/
+__pycache__/
+*.wav
+*.mov
+*.webm
+faceless-shorts/*/data/asr_cache_*.json
+# the example episode's narration is included on purpose
+!faceless-shorts/itihas-u01-satyameva/data/voice.wav
+!faceless-shorts/itihas-u01-satyameva/data/voice_en.wav

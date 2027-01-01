@@ -1,0 +1,65 @@
+{
+ "brand": "Itihas Untold",
+ "series": "VALMIKI CHECK · DAY 5",
+ "captions_script": "latin",
+ "music": "../audio/bed_a.mp3",
+ "music_level": -15,
+ "tempo": 1.05,
+ "sources": [
+  "Valmiki Ramayana, Yuddha Kanda 6.16.16: Ravana rebukes Vibhishana with words only: 'tvaam tu dhik kulapaamsanam' (fie on you, disgrace of the clan). 6.16.17: hearing these harsh words, Vibhishana rose into the sky, mace in hand, with four rakshasas. (IIT Kanpur Valmiki Ramayana, Sanskrit + Murthy translation; Griffith, Book VI, Canto XVI.)",
+  "Griffith, The Ramayan of Valmiki (1870-74), note to Book VI Canto XVI: in the Bengal recension 'Vibhishan is kicked from his seat by Ravan'. So the standard (vulgate) text has no kick; one regional recension does.",
+  "Tulsidas, Ramcharitmanas (16th c.), Sundar Kand, chaupai before Doha 41: 'अस कहि कीन्हेसि चरन प्रहारा। अनुज गहे पद बारहिं बारा॥' (saying this he kicked him; his younger brother clasped his feet again and again). manaschintan.in; ramayana.com Doha 41.",
+  "Valmiki, Yuddha Kanda 6.19.24-26: Lakshmana brings sea water and Rama consecrates Vibhishana king of Lanka among the vanaras, before the war. (IIT Kanpur 6.19.26; Griffith, Canto XIX.)"
+ ],
+ "title": "Valmiki Check #5: Ravan ne laat maari?",
+ "lang": "hi",
+ "voice": "svara-tts voiceclone (narrator_hi ref)",
+ "header": "रावण ने लात मारी?",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "क्या रावण ने सच में भरी सभा में विभीषण को लात मारी थी? वाल्मीकि रामायण में तो ऐसी किसी लात का ज़िक्र तक नहीं मिलता।",
+   "caps": "Kya Ravan ne sach mein | bhari sabha mein | *Vibhishan ko *laat maari thi? | Valmiki Ramayan mein toh | aisi kisi laat ka | ^zikr tak nahi milta."
+  },
+  {
+   "key": "court",
+   "text": "विभीषण ने रावण से कहा, सीता जी को लौटा दीजिए। इस पर रावण बोला, धिक्कार है तुझ पर, तू कुल का कलंक है!",
+   "caps": "Vibhishan ne Ravan se kaha, | *Sita ji ko lauta dijiye. | Is par Ravan bola, | *dhikkaar hai tujh par, | tu kul ka *kalank hai!",
+   "take": "t1"
+  },
+  {
+   "key": "words",
+   "text": "वाल्मीकि रामायण में रावण सिर्फ़ कड़वी बातें सुनाता है, लात मारने का कहीं कोई ज़िक्र नहीं है। फिर विभीषण गदा उठाकर अपने चार साथियों के साथ आकाश में उड़ जाते हैं।",
+   "caps": "Valmiki Ramayan mein | Ravan sirf | *kadvi *baatein sunaata hai, | laat maarne ka | kahin koi zikr nahi hai. | Phir Vibhishan *gada uthaakar | apne chaar saathiyon ke saath | *aakaash mein ud jaate hain."
+  },
+  {
+   "key": "tulsi",
+   "text": "तो लात वाली बात आई कहाँ से? ये बात सोलहवीं सदी के रामचरितमानस से आई है। उसमें रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उनके चरण छूते हैं।",
+   "caps": "Toh laat waali baat | aayi kahan se? | Ye baat solahvi sadi ke | *Ramcharitmanas se aayi hai. | Usmein Ravan sachmuch | *laat maarta hai, | aur Vibhishan phir bhi | ^baar-baar unke | charan chhoote hain."
+  },
+  {
+   "key": "bengal",
+   "text": "वैसे अनुवादक ग्रिफ़िथ बताते हैं कि वाल्मीकि रामायण के एक पुराने बांग्ला संस्करण में लात का ज़िक्र मिलता है। लेकिन प्रचलित वाल्मीकि रामायण में विभीषण अपनी मर्ज़ी से लंका छोड़ते हैं।",
+   "caps": "Waise anuvaadak *Griffith | batate hain ki | Valmiki Ramayan ke ek purane | *Bangla sanskaran mein | laat ka zikr milta hai. | Lekin prachalit | Valmiki Ramayan mein | Vibhishan ^apni ^marzi se | Lanka chhodte hain.",
+   "take": "t6"
+  },
+  {
+   "key": "crown",
+   "text": "और सबसे दिलचस्प बात ये है कि श्रीराम ने उन्हें युद्ध से पहले ही लंका का राजा बना दिया था।",
+   "caps": "Aur sabse dilchasp baat | ye hai ki | Shriram ne unhe | *yuddh se pehle hi | *Lanka ka raja bana diya tha.",
+   "hold": 0.8
+  },
+  {
+   "key": "cta",
+   "text": "तो तुम्हारे हिसाब से विभीषण ग़द्दार थे या धर्मात्मा? कमेंट में ज़रूर बताओ।",
+   "caps": "Toh tumhare hisaab se | Vibhishan | ^gaddaar the ya ^dharmatma? | Comment mein zaroor batao."
+  }
+ ],
+ "stretch": false,
+ "ceiling": false,
+ "pitch_weight": 0.25,
+ "utmos_weight": 3.0,
+ "tail": 1.0,
+ "spk_target": 0.66,
+ "spk_weight": 10.0
+}

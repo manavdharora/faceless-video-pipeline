@@ -1,0 +1,16 @@
+{
+ "VOX": {
+  "b1": "Deep male Hindi broadcast narrator, rich low baritone, crystal clear studio recording, crisp consonants, warm and engaging storytelling, moderate pace",
+  "b2": "Indian male audiobook narrator in his forties, deep resonant chest voice, clean professional microphone, expressive storytelling with natural rises and falls, measured pace",
+  "b3": "Male mythology storyteller, deep and smooth voice, slight husk, very clear and close studio sound, dramatic pauses, captivating and warm",
+  "b4": "Confident Indian male documentary voice-over artist, low pitch, polished broadcast quality, crisp diction, emotional emphasis on key words, calm pace",
+  "b5": "Mature male kathavachak, deep baritone, devotional warmth, high fidelity studio recording, clear articulation, gently rising and falling melody, unhurried pace",
+  "b6": "Deep-voiced male narrator for epic Indian history, gravelly low tone, cinematic, pristine studio audio, crisp and present, storytelling with suspense"
+ },
+ "PARLER": {
+  "p_rohit1": "Rohit speaks in a deep, resonant voice with expressive, dramatic storytelling delivery at a moderate pace. The recording is of very high quality, with the speaker's voice sounding clear and very close up.",
+  "p_rohit2": "Rohit narrates a story in a low-pitched, warm voice with natural, slightly expressive intonation and a measured pace. The recording is very clear and close-sounding, with no background noise.",
+  "p_aman1": "Aman speaks in a deep, resonant voice with expressive, dramatic storytelling delivery at a moderate pace. The recording is of very high quality, with the speaker's voice sounding clear and very close up.",
+  "p_male1": "A male speaker with a deep, low-pitched voice narrates a story expressively with natural rises and falls in pitch at a moderate pace. The recording is of very high quality, clear and very close up."
+ }
+}

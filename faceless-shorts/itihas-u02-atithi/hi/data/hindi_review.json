@@ -1,0 +1,62 @@
+{
+ "model": "gemini-4-hydrogen",
+ "mean": 4.67,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 4,
+   "problem": "Missing 'ये' makes the opening abrupt, and the relative clause feels slightly translated.",
+   "rewrite": "ये कठ उपनिषद की कहानी है। एक आदमी दान में ऐसी गायें दे रहा था जो बूढ़ी हो चुकी थीं और दूध भी नहीं देती थीं।"
+  },
+  {
+   "i": 2,
+   "score": 4,
+   "problem": "'मुझे किसे दान करेंगे' sounds slightly stiff in spoken Hindi without 'आप' or 'दान में देंगे'.",
+   "rewrite": "उसके बेटे नचिकेता से ये देखा नहीं गया। उसने पूछा: «पिताजी, आप मुझे किसको दान में देंगे?» एक बार नहीं, तीन बार!"
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 8,
+   "score": 4,
+   "problem": "'वो अगली कहानी में।' is a telegraphic fragment copied from English and needs a verb.",
+   "rewrite": "पर तीसरे वरदान पर तो मौत भी बात टालने लगी। वो अगली कहानी में बताऊँगा। तुम होते, तो मौत से क्या माँगते?"
+  }
+ ]
+}

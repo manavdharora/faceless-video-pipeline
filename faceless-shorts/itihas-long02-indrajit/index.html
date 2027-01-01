@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Indrajit long-form</title>
+<style>
+@font-face { font-family: 'Cinzel'; font-weight: 400 900; src: url('fonts/Cinzel-VF.ttf'); }
+@font-face { font-family: 'Caladea'; font-weight: 700; src: url('fonts/Caladea-Bold.ttf'); }
+@font-face { font-family: 'Rozha One'; font-weight: 400; src: url('fonts/RozhaOne-Regular.ttf'); }
+@font-face { font-family: 'Mukta'; font-weight: 500; src: url('fonts/Mukta-Medium.ttf'); }
+@font-face { font-family: 'Mukta'; font-weight: 600; src: url('fonts/Mukta-SemiBold.ttf'); }
+@font-face { font-family: 'Mukta'; font-weight: 700; src: url('fonts/Mukta-Bold.ttf'); }
+@font-face { font-family: 'Tiro Devanagari Hindi'; font-weight: 400; src: url('fonts/TiroDevanagariHindi-Regular.ttf'); }
+html, body { margin: 0; background: #000; overflow: hidden; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform: translate(-50%, -50%) scale(var(--fit, 1)); transform-origin: 50% 50%; overflow: hidden; background: #05040a; }
+body.capture #stage { left: 0; top: 0; transform: none; }
+#gl { position: absolute; inset: 0; width: 1920px; height: 1080px; }
+#hud { position: absolute; inset: 0; pointer-events: none; }
+.leak { position: absolute; width: 2400px; height: 2400px; border-radius: 50%; mix-blend-mode: screen; filter: blur(64px); opacity: 0; pointer-events: none; }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/" } }</script>
+<script src="vendor/gsap.min.js"></script>
+</head><body>
+<div id="stage"><canvas id="gl" width="1920" height="1080"></canvas><canvas id="ov" width="1920" height="1080" style="position:absolute;inset:0"></canvas><div id="hud"></div>
+<div class="leak" id="leakA"></div><div class="leak" id="leakB"></div></div>
+<script>if (location.search.includes('capture')) document.body.className = 'capture';
+else { const f = () => document.documentElement.style.setProperty('--fit', Math.min(innerWidth / 1920, innerHeight / 1080)); addEventListener('resize', f); f(); }</script>
+<script type="module" src="src/main.js"></script>
+</body></html>

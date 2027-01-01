@@ -1,0 +1,101 @@
+{
+ "title": "Student ho? Google AI Plus 1 saal FREE (31 Dec tak)",
+ "brand": "Tech ki Tapri",
+ "lang": "hi",
+ "pillar": "AI tools and dev workflow",
+ "captions_script": "latin-hinglish",
+ "voice": "VoxCPM2 voice D (design_3) + post chain",
+ "music": "audio/hype_mumbai.mp3",
+ "jingle": "",
+ "jingle_start": 5.4,
+ "music_start": 0.0,
+ "music_level": -13,
+ "tempo": 1.07,
+ "sources": [
+  "Google AI Plus student plan free of charge for one year for eligible university students aged 18+ in India; includes 2x higher usage limits, 400 GB cloud storage, access to Gemini Omni (video generation), unlimited uploads for Study Notebooks, Visuals and Live; redeem until 31 December 2026; valid form of payment required at sign-up; unless cancelled, Google AI Plus automatically charges Rs 399/month after the trial ends; cancel any time; students whose 2025 AI Pro trial expired can qualify; eligibility re-verified each year (Gemini for Students India: https://gemini.google/in/students/?hl=en-IN, read 25 Nov 2026).",
+  "Google India blog, 20 Aug 2026, 'Start the academic year with one year of Gemini, on us': one year of Google AI Plus free for college students in India; redeem until 31 Dec 2026 (https://blog.google/intl/en-in/products/start-the-academic-year-with-one-year-of-gemini-on-us/).",
+  "Offer terms (Google One, studentoffer8, updated 19 Aug 2026): 12 months free from the day you redeem; must be 18+, enrolled at a higher-education institution, verified via SheerID, personal Google Account, qualifying payment method; charged the standard monthly price when the offer period ends unless cancelled; to avoid the charge cancel before the end of the offer period; not for family-group members or school-issued Workspace accounts (https://one.google.com/offer/studentoffer8?hl=en-IN).",
+  "Song (outro): Hood Talk - YUNG DSA (artist, lyrics, composition), produced by Starboi Beatz, official lyric video on the YUNG DSA channel, released 19 Nov 2026, about 6.1M views by 25 Nov; Pune-rooted street rap (video description).",
+  "YUNG DSA is a contestant on Bigg Boss 20; viewers vote in the JioHotstar app (Bigg Boss page -> Vote). Vote counts per user differ between fan sites (1 vs 99 a day), so the reel does not state a number."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "tag": "1 SAAL FREE",
+   "pose": "point",
+   "text": "क्या तुम स्टूडेंट हो? तो सुनो, तीन-सौ-निन्यानवे रुपये महीने वाला गूगल एआई प्लस पूरे एक साल के लिए फ़्री मिल रहा है, लेकिन सिर्फ़ इकतीस दिसंबर तक ही!",
+   "caps": "*Kya tum student ho? | To suno, *399 rupaye | mahine wala | *Google AI Plus | poore *ek saal ke liye | free mil raha hai, | lekin sirf | *31 December tak hi!",
+   "visual": "Warp open into a neon void: a giant 3D price tag '₹399/mo' spins in, gets slashed and flips to '₹0 · 12 MONTHS'; a split-flap calendar slams to '31 DEC' with a red countdown."
+  },
+  {
+   "key": "who",
+   "tag": "KAUN LE SAKTA HAI?",
+   "pose": "explain",
+   "text": "अगर तुम अठारह साल से ऊपर के हो और कॉलेज या यूनिवर्सिटी में पढ़ते हो, तो तुम भी इसका फ़ायदा उठा सकते हो।",
+   "caps": "Agar tum *18 saal se upar ke ho | aur *college ya university | mein padhte ho, | to tum bhi iska | *faayda utha sakte ho.",
+   "visual": "A floating student ID card builds itself in 3D (photo silhouette, '18+' badge, college crest generic); a scanner beam sweeps it and a green 'ELIGIBLE' tick stamps on."
+  },
+  {
+   "key": "perks",
+   "tag": "MILEGA KYA?",
+   "pose": "point",
+   "text": "इसमें क्या-क्या मिलेगा? तुम्हें डबल लिमिट, चार-सौ जीबी स्टोरेज, और जेमिनी ओम्नी से वीडियो बनाने का मौका मिलेगा!",
+   "caps": "Isme kya-kya milega? | Tumhe *double limit, | *400 GB storage, | aur *Gemini Omni se | video banane ka mauka milega!",
+   "visual": "Three perk tiles fly out of a gift box on the beat: a usage bar doubling '2×', a cloud filling to '400 GB', and a film-strip tile playing a generated clip ('VIDEO')."
+  },
+  {
+   "key": "how",
+   "tag": "3 STEP",
+   "pose": "explain",
+   "text": "गूगल के स्टूडेंट पेज पर जाकर शीयर-आईडी से अपना स्टूडेंट स्टेटस वेरिफ़ाई करवा लो, और पेमेंट मेथड ऐड कर लो।",
+   "caps": "Google ke *student page par jaakar | *SheerID se apna | student status verify karwa lo, | aur *payment method | add kar lo.",
+   "visual": "A 3D phone shows a generic browser card 'gemini.google/in/students'; step chips 1-2-3 light up along a neon path: PAGE → VERIFY (ID card ticks) → PAYMENT (card slides in)."
+  },
+  {
+   "key": "trap",
+   "tag": "ASLI TRAP",
+   "pose": "shrug",
+   "text": "और असली पेंच तो यह है कि साल ख़त्म होते ही हर महीने तीन-सौ-निन्यानवे रुपये कटने लगेंगे।",
+   "caps": "Aur *asli pench | to yeh hai ki | saal khatam hote hi | *har mahine 399 rupaye | katne lagenge.",
+   "visual": "The '₹0' tag cracks; a calendar flips to month 13 and red '-₹399' coins start dropping out of a wallet on a loop, with a red alarm sweep.",
+   "take": "t1"
+  },
+  {
+   "key": "fix",
+   "tag": "REMINDER LAGAO",
+   "pose": "thumbs",
+   "text": "तो क्लेम करते ही कैलेंडर में रिमाइंडर लगा लो, और अगर आगे नहीं रखना है, तो साल पूरा होने से पहले कैंसिल कर देना।",
+   "caps": "To claim karte hi | *calendar mein reminder laga lo, | aur agar aage nahi rakhna hai, | to saal poora hone se pehle | *cancel kar dena.",
+   "visual": "A phone calendar with a bell reminder pinned one month before the renewal date; the falling coins freeze and a big 'CANCEL' toggle flips green, stamp 'PAISA SAFE'."
+  },
+  {
+   "key": "cta",
+   "tag": "COMMENT \"PLUS\"",
+   "pose": "wave",
+   "text": "क्या तुम्हें स्टेप-बाय-स्टेप गाइड का लिंक चाहिए? तो कमेंट में प्लस लिख दो, और बताओ कि इस साल जेमिनी से सबसे पहले क्या बनाओगे?",
+   "caps": "*Kya tumhe step-by-step | guide ka link chahiye? | To comment mein *PLUS likh do, | aur batao ki | is saal Gemini se | *sabse pehle kya banaoge?",
+   "visual": "Comment box types 'PLUS 👇' over the tapri counter; idea cards float up (notes, video, app) with a question mark."
+  },
+  {
+   "key": "outro",
+   "tag": "CODING SOUNDTRACK",
+   "pose": "chai",
+   "text": "आज का कोडिंग साउंडट्रैक है यंग डीएसए का हुड टॉक, यानी पुणे का कड़क स्ट्रीट रैप! यंग भाऊ बिग बॉस में हैं, तो उन्हें जियोहॉटस्टार पर वोट करो!",
+   "caps": "Aaj ka *coding soundtrack hai | *YUNG DSA ka Hood Talk, | yaani Pune ka kadak | street rap! | *Yung bhau Bigg Boss mein hain, | to unhe *JioHotstar par | vote karo!",
+   "visual": "Spinning record on the night chai counter with the official Hood Talk art; credit cards: YUNG DSA · prod. Starboi Beatz; then a big 'VOTE YUNG DSA · BIGG BOSS 20 · JioHotstar' ballot card with a pulsing vote button as the drop lands."
+  }
+ ],
+ "end_card": false,
+ "outro_song": {
+  "file": "audio/hood_talk_clip.wav",
+  "drop": 8.38,
+  "lead": 0.1,
+  "under_db": -12,
+  "title": "HOOD TALK",
+  "artists": "YUNG DSA",
+  "cover": "media/hood_cover.jpg",
+  "credit": "Hood Talk – YUNG DSA (prod. Starboi Beatz)",
+  "source": "song 0–20 s from the official lyric video (YUNG DSA channel, D72IGt5CYl4); beat drops at 8.38 s"
+ },
+ "tail": 9.6
+}

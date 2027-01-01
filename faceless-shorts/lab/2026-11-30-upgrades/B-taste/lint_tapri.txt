@@ -1,0 +1,11 @@
+frames/tapri: 110 s
+  violet   median 0.435 max 0.690  FLAG 107/110 at 0-88s, 90-101s, 104-109s
+  halo     median 0.006 max 0.040  FLAG  32/110 at 9-12s, 25-27s, 65-66s, 72-73s, 78-83s, 90-97s, 102-108s
+  neon     median 0.006 max 0.040  FLAG  32/110 at 9-12s, 25-27s, 65-66s, 72-73s, 78-83s, 90-97s, 102-108s
+  cream    median 0.012 max 0.119  FLAG   0/110 at -
+  band     median 0.000 max 0.097  FLAG   0/110 at -
+  centred   47/110 frames have their visual weight within 4% of the centre line at 0s, 2s, 6-12s, 22-28s, 31-35s, 39-40s, 51-59s, 63-76s, 88s; weight x spread (std) 0.032 (low = every shot composed the same way)
+  palette  median 478 colours (5-bit) for 90% of pixels; min 86 max 1008
+  chrome   0.3% of the frame never changes and carries edges (rows 59-70 of 480)
+  holds    0 runs of >= 3 near-still seconds starting at -
+  repeats  0 near-duplicate pairs (non-adjacent): []

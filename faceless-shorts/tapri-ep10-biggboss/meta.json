@@ -1,0 +1,36 @@
+{
+ "youtube": {
+  "title": "Bigg Boss itna viral kaise? 3 moments, reels aur Hotstar ka server #shorts",
+  "description": "Bigg Boss 20 ke sirf 20 second ke teaser par 6.58 crore views. 20 saal purana show itna viral kaise? Jawab: reels. Is season ke 3 moments todte hain.\n\n• Moment #1, shirtless vs trolls (Weekend Ka Vaar, 19–20 Sep): us hafte streaming viewers 1.68 crore se 2.1 crore (Ormax via Indian Express). Research (Reiss & Wiltz 2004): reality TV ka bada maza = kisi ko sabak milte dekhna. Humne gina: is ek pal ke 21 YouTube videos, 16+ channels, ~39 lakh views.\n• Moment #2, chest-pain promo: fans dar gaye, nikla Qazi ko sabak sikhane wala prank. Curiosity gap (Loewenstein 1994). Salman: 'The bigg boss promo should not have been cut like the way it was cut.'\n• Moment #3, video proof: JioHotstar ke mutabik ghar mein 100+ cameras 24/7. Phir team vs team: out-group posts ~2x share (Rathje et al., PNAS 2021). Season mein 3.5 arab vote (JioStar via Deadline).\n• Tech: JioHotstar engineering ne 5.9 crore concurrent streams sambhale; rule: 'The video must play!'\n• Formula: clip-worthy pal → reels → fan war → vote → agle hafte phir.\n\nSources:\nTeaser (JioHotstar): https://www.youtube.com/watch?v=Y4LMkcuyfVU\nIndian Express (Ormax, 23 Sep 2026): https://indianexpress.com/article/entertainment/television/bigg-boss-20-crosses-20-million-viewers-salman-khan-attack-on-body-shaming-breaks-record-10890570/\nHindustan Times (promo + Salman's apology): https://www.hindustantimes.com/entertainment/tv/salman-khan-apologises-after-bigg-boss-20-promo-of-him-faking-sickness-like-qazi-touqeer-leaves-fans-worried-101789870179371.html\nDeadline (3.5B votes, 1B hours): https://deadline.com/2026/11/jiohotstar-big-boss-season-20-1-billion-hours-watch-time-1237215358/\nJioHotstar engineering: https://blog.hotstar.com/scaling-infrastructure-for-millions-from-challenges-to-triumphs-part-1-6099141a99ef\nResearch: Reiss & Wiltz 2004 (Media Psychology) · Loewenstein 1994 (Psychological Bulletin) · Rathje et al. 2021 (PNAS)\nClips: official COLORS and JioHotstar YouTube uploads, a few seconds each, for commentary.\n\n🎧 Coding soundtrack: Bas Jhut – Seedhe Maut (prod. Hurricane) · DL91 FM. Promo jaisa katta hai, reality waisi hi dikhti hai… baaki sab bas jhut 😄",
+  "hashtags": [
+   "#techkitapri",
+   "#biggboss20",
+   "#biggboss",
+   "#jiohotstar",
+   "#psychology",
+   "#seedhemaut",
+   "#basjhut",
+   "#shorts"
+  ]
+ },
+ "instagram": {
+  "description": "20 sec teaser = 6.58 crore views 🤯 Bigg Boss itna viral kaise?\nJawab: REELS. Is season ke 3 moments todte hain 👀\nPoora breakdown chahiye? Comment karo LOOP 👇\nTumhe is season ka sabse viral pal kaunsa laga?\n🎧 Bas Jhut – Seedhe Maut (prod. Hurricane) · DL91 FM",
+  "hashtags": [
+   "#techkitapri",
+   "#biggboss20",
+   "#biggboss",
+   "#jiohotstar",
+   "#techhindi",
+   "#seedhemaut",
+   "#reels"
+  ]
+ },
+ "pinned_comment": "Poora breakdown (sources + data) chahiye? Comment karo LOOP 👇 Aur batao: is season ka sabse viral pal kaunsa laga?\n🎧 Aaj ka coding soundtrack: Bas Jhut – Seedhe Maut (prod. Hurricane) · DL91 FM. Promo jaisa katta hai, reality waisi dikhti hai, baaki sab… bas jhut 😄",
+ "manychat_dm": "Bigg Boss viral kaise hota hai: breakdown 👇\n1) 20 sec teaser = 6.58 crore views (JioHotstar YouTube)\n2) Shirtless vs trolls: weekly viewers 1.68 → 2.1 crore (Ormax); 1 moment = 21 videos, 16+ channels, ~39 lakh views (humara count)\n3) Chest-pain promo: curiosity gap; Salman: 'promo should not have been cut like the way it was cut'\n4) Video proof: 100+ cameras 24/7 → team vs team → ~2x shares → 3.5 arab vote\n5) Tech: 5.9 crore concurrent streams, rule: 'The video must play!'\nSources: indianexpress.com · hindustantimes.com · deadline.com · blog.hotstar.com",
+ "upload_settings": {
+  "time": "Tapri slot: 19:30–20:30 IST (14:00–15:00 UK), after the day's Itihas post.",
+  "youtube": "Shorts, Science & Technology, not made for kids. Altered/synthetic content: YES (AI voice). Contains 1-4 s clips from official COLORS and JioHotstar YouTube uploads (Bigg Boss S20) and ~10 s of Bas Jhut – Seedhe Maut (prod. Hurricane) · DL91 FM after the voice: upload PRIVATE first and check Checks → Copyright. A revenue claim is acceptable; if a clip is blocked, tell me and I'll swap it for a 3D reconstruction.",
+  "instagram": "Upload the INSTAGRAM file (voice + SFX only, no beat, no song), add \"Bas Jhut\" by Seedhe Maut from Instagram's music library starting at the beat hit (0:19) so it lands on the last ~10 s. AI label ON. ManyChat: keyword LOOP on this reel (DM text in manychat_dm).",
+  "files": "renders/ep10-biggboss-yt-final.mp4 (YouTube), renders/ep10-biggboss-ig-final.mp4 (Instagram)."
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "model": "gemini-4-hydrogen",
+ "mean": 4.86,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 4,
+   "problem": "Slightly clunky 'निकालकर ले गईं' and missing 'ने' before 'उनकी जान बचाई'",
+   "rewrite": "लड़ते-लड़ते दशरथ इतने घायल हुए कि बेहोश हो गए। तब कैकेयी ने उन्हें रणभूमि से बाहर निकाला और उनकी जान बचाई।"
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

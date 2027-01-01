@@ -1,0 +1,141 @@
+{
+ "duration": 61.421,
+ "cues": [
+  {
+   "type": "gate",
+   "t": 0
+  },
+  {
+   "type": "bowhook",
+   "t": 1.22
+  },
+  {
+   "type": "belly",
+   "t": 2.9
+  },
+  {
+   "type": "yard",
+   "t": 5.091
+  },
+  {
+   "type": "father",
+   "t": 7.455
+  },
+  {
+   "type": "cow",
+   "t": 9.564
+  },
+  {
+   "type": "milk",
+   "t": 10.873999999999999
+  },
+  {
+   "type": "nachi",
+   "t": 11.777000000000001
+  },
+  {
+   "type": "askf",
+   "t": 14.433
+  },
+  {
+   "type": "three",
+   "t": 16.87
+  },
+  {
+   "type": "snap",
+   "t": 18.824
+  },
+  {
+   "type": "shock",
+   "t": 20.688
+  },
+  {
+   "type": "arrive",
+   "t": 21.703
+  },
+  {
+   "type": "empty",
+   "t": 24.859
+  },
+  {
+   "type": "nights",
+   "t": 27.631
+  },
+  {
+   "type": "return",
+   "t": 30.349
+  },
+  {
+   "type": "bow",
+   "t": 31.849
+  },
+  {
+   "type": "speak",
+   "t": 32.989
+  },
+  {
+   "type": "boons",
+   "t": 35.46
+  },
+  {
+   "type": "ad",
+   "t": 37.169
+  },
+  {
+   "type": "guest",
+   "t": 41.17
+  },
+  {
+   "type": "leaf",
+   "t": 42.902
+  },
+  {
+   "type": "agree",
+   "t": 44.952
+  },
+  {
+   "type": "first",
+   "t": 47.155
+  },
+  {
+   "type": "gold",
+   "t": 49.892
+  },
+  {
+   "type": "hug",
+   "t": 51.75
+  },
+  {
+   "type": "dodge",
+   "t": 54.798
+  },
+  {
+   "type": "later",
+   "t": 57.882
+  },
+  {
+   "type": "you",
+   "t": 58.936
+  },
+  {
+   "type": "m_bow",
+   "t": 1.22
+  },
+  {
+   "type": "m_death",
+   "t": 21.298
+  },
+  {
+   "type": "m_boons",
+   "t": 35.46
+  },
+  {
+   "type": "m_gold",
+   "t": 49.942
+  },
+  {
+   "type": "m_milk",
+   "t": 10.924
+  }
+ ]
+}

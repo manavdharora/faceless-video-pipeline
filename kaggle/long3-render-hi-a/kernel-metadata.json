@@ -1,0 +1,16 @@
+{
+ "id": "YOUR_KAGGLE_USERNAME/itihas-long3-render-hi-a",
+ "title": "itihas-long3-render-hi-a",
+ "code_file": "render.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "dataset_sources": [
+  "YOUR_KAGGLE_USERNAME/itihas-long3-pkg"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "machine_shape": "NvidiaTeslaT4"
+}

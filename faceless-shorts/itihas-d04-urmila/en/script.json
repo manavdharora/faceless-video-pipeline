@@ -1,0 +1,56 @@
+{
+ "brand": "Itihas Untold",
+ "series": "VALMIKI CHECK · DAY 4",
+ "captions_script": "latin",
+ "music": "../audio/bed_a.mp3",
+ "music_level": -15,
+ "tempo": 1.05,
+ "sources": [
+  "Valmiki Ramayana, Ayodhya Kanda 2.46 (Lakshmana keeps watch at the Tamasa), 2.51 (Guha offers to keep watch; Lakshmana refuses to sleep while Rama lies on the ground), 2.56.1-3 (CE 2.50): 'When the night was over, Rama gently woke Lakshmana, who was asleep.'",
+  "Tilaka commentary on 2.56.1 (tr. Sheldon Pollock, Princeton Ayodhya Kanda): the popular belief that Lakshmana spent the fourteen years without eating or sleeping is laid to rest by this verse.",
+  "Telugu women's songs 'Urmiladevi nidra' and 'Lakshmana-devara navvu' (C. R. Sarma, The Ramayana in Telugu and Tamil, 1973, ch. IV).",
+  "Brahmavaivarta Purana, Krishna-janma-khanda 116.4-9: only one who had not slept or eaten for fourteen years could kill Meghanada.",
+  "Valmiki, Yuddha Kanda 6.85: Indrajit dies at the hands of the enemy who strikes before he reaches Nikumbhila and completes his fire offering."
+ ],
+ "title": "Valmiki Check #4: Did Lakshman sleep?",
+ "lang": "en",
+ "voice": "VoxCPM2 narrator_en (Itihas)",
+ "header": "Lakshman slept?",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Lakshman never slept for fourteen years? In Valmiki, Ram has to wake him up.",
+   "caps": "Lakshman *never *slept | for fourteen years? | In Valmiki, | Ram has to ^wake ^him ^up."
+  },
+  {
+   "key": "nights",
+   "text": "Yes, on the first night of exile he stays awake by the Tamasa. And at the Ganga, he refuses to sleep while Ram lies on the ground.",
+   "caps": "Yes, on the first night of exile | he stays *awake | by the Tamasa. | And at the *Ganga, | he refuses to sleep | while Ram lies ^on ^the ^ground."
+  },
+  {
+   "key": "woke",
+   "text": "But five chapters later, Valmiki writes: Ram gently woke Lakshman, who was asleep.",
+   "caps": "But *five *chapters later, | Valmiki writes: | Ram *gently *woke Lakshman, | who was ^asleep."
+  },
+  {
+   "key": "tika",
+   "text": "An eighteenth-century commentary stops at this exact verse. The belief that Lakshman never slept, it says, is laid to rest right here.",
+   "caps": "An eighteenth-century *commentary | stops at this exact verse. | The belief that Lakshman never slept, | it says, | is laid to rest ^right ^here."
+  },
+  {
+   "key": "urmila",
+   "text": "So where does Urmila's fourteen-year sleep come from? Telugu women's songs, about Nidra Devi, the goddess of sleep.",
+   "caps": "So where does *Urmila's | fourteen-year sleep come from? | *Telugu women's songs, | about Nidra Devi, | the ^goddess ^of ^sleep."
+  },
+  {
+   "key": "indrajit",
+   "text": "And the rule that only a sleepless man could kill Indrajit? That's a Purana. Valmiki's condition is simpler: reach him before his fire rite is done. That fight is in our new video.",
+   "caps": "And the rule that only | a *sleepless man | could kill *Indrajit? | That's a Purana. | Valmiki's condition is simpler: | reach him before | his ^fire ^rite is done. | That fight is in | our *new *video."
+  },
+  {
+   "key": "cta",
+   "text": "Did you grow up with the Urmila story? Yes or no?",
+   "caps": "Did you grow up | with the *Urmila story? | ^Yes or ^no?"
+  }
+ ]
+}

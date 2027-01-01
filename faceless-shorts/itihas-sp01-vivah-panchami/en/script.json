@@ -1,0 +1,63 @@
+{
+ "brand": "Itihas Untold",
+ "series": "Valmiki check, Vivah Panchami special",
+ "captions_script": "latin",
+ "music": "../audio/bed_a.mp3",
+ "music_level": -15,
+ "music_start": 1.183,
+ "tempo": 1.05,
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda (IIT Kanpur numbering, text from github.com/Ashutosh-Vijay/valmiki_ramayan_dataset, cross-checked in M.N. Dutt 1891): 1.66.5 Rama and Lakshmana have come to SEE the bow; 1.67.4 five thousand men haul the eight-wheeled cart with the iron chest; 1.67.17-19 the bow breaks in the middle, all faint but Janaka, Vishvamitra and the two brothers.",
+  "Bala Kanda 1.74.1-24: after the weddings and Janaka's dowry, on the road back to Ayodhya, Parashurama appears; 1.75-1.76: Dasharatha pleads, Rama answers and strings Vishnu's bow. Lakshmana is not named in sargas 74-76 (dataset search + Dutt).",
+  "Later version: Tulsidas, Ramcharitmanas, Bal Kand: Parashurama comes to Janaka's hall after the bow breaks and argues with Lakshmana; taught as 'राम-लक्ष्मण-परशुराम संवाद' in NCERT Class 10 Hindi (Kshitij, ch. 2). Ramanand Sagar's Ramayan (1987) shows the hall version.",
+  "Research: faceless-shorts/research/2026-12-13-vivah-panchami-research.md (not claimable: 'no swayamvar' (Sita says स्वयंवर, 2.118.38/54) and 'no kings present' (1.67.16))."
+ ],
+ "title": "Valmiki Check: Did Parashuram come to the bow hall? | Vivah Panchami",
+ "lang": "en",
+ "voice": "VoxCPM2 narrator_en (Itihas)",
+ "header": "Where did Parashuram come?",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "In the TV Ramayan, Parashuram storms into the hall the moment the bow breaks, and argues with Lakshman. But in Valmiki, that argument never happens!",
+   "caps": "In the TV Ramayan, | *Parashuram storms into the hall | the moment the *bow breaks, | and argues with Lakshman. | But in Valmiki, | that argument | *never happens!"
+  },
+  {
+   "key": "bow",
+   "text": "Ram came to Mithila just to see the bow. It lay in an iron chest on an eight-wheeled cart that five thousand men hauled in.",
+   "caps": "Ram came to Mithila | just to *see the bow. | It lay in an *iron chest | on an eight-wheeled cart | that *five thousand men | hauled in."
+  },
+  {
+   "key": "break",
+   "text": "Ram strung it, drew it, and it snapped in the middle, so loud that all but four people fainted.",
+   "caps": "Ram strung it, drew it, | and it *snapped in the middle, | so loud | that all but *four people | *fainted.",
+   "take": "t3"
+  },
+  {
+   "key": "road",
+   "text": "Then came the wedding and the dowry, and the party set off for Ayodhya. Only then did Parashuram appear, on the road!",
+   "caps": "Then came the wedding | and the *dowry, | and the party | set off for Ayodhya. | Only then did *Parashuram appear, | ^on ^the ^road!"
+  },
+  {
+   "key": "rama",
+   "text": "Parashuram challenged Ram, and Ram strung even the bow of Vishnu that he had brought. In this whole episode, Lakshman isn't even named.",
+   "caps": "Parashuram *challenged Ram, | and Ram strung even | the *bow of Vishnu | that he had brought. | In this whole episode, | *Lakshman isn't even named."
+  },
+  {
+   "key": "tulsi",
+   "text": "The hall argument comes from Tulsidas's Ramcharitmanas, and that's the version taught in schools today.",
+   "caps": "The *hall argument | comes from Tulsidas's | *Ramcharitmanas, | and that's the version | *taught in schools today."
+  },
+  {
+   "key": "cta",
+   "text": "Which one did you grow up with, the hall or the road? Tell us below. Happy Vivah Panchami!",
+   "caps": "Which one did you | grow up with, | the *hall or the *road? | Tell us below. | Happy *Vivah Panchami!",
+   "take": "t5"
+  }
+ ],
+ "stretch": false,
+ "ceiling": false,
+ "pitch_weight": 0.25,
+ "utmos_weight": 3.0,
+ "tail": 0.7
+}

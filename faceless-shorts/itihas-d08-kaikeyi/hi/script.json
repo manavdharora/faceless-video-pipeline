@@ -1,0 +1,79 @@
+{
+ "brand": "Itihas Untold",
+ "series": "Valmiki check, Day 8",
+ "captions_script": "latin",
+ "music": "../audio/bed_a.mp3",
+ "music_level": -15,
+ "tempo": 1.02,
+ "sources": [
+  "Valmiki Ramayana, Ayodhya Kanda (IIT Kanpur numbering, text from github.com/Ashutosh-Vijay/valmiki_ramayan_dataset, cross-checked in M.N. Dutt 1891, p.205): 2.9.11-13 the war with Shambara; 2.9.15-16 Dasharatha unconscious, Kaikeyi carries him off the field and saves him; 2.9.17 two boons kept for later; 2.9.18-19 Manthara: 'you told me this yourself'. 2.11.18-19: Kaikeyi's own retelling, no wheel either.",
+  "Later version (hand in the axle hole): Adhyatma Ramayana, Ayodhya Kanda ch. 2 (secondary: dharmasthan.in, wisdomlib Paumacariya study).",
+  "Research: faceless-shorts/research/2026-12-24-day8-kaikeyi-and-ep12-sim.md"
+ ],
+ "title": "Valmiki Check: Kaikeyi ne pahiye mein ungli lagayi thi? | Day 8",
+ "lang": "hi",
+ "header": "कैकेयी और रथ का पहिया",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "क्या कैकेयी ने सच में रथ के पहिए में उँगली लगाकर दशरथ की जान बचाई थी? वाल्मीकि रामायण में न उँगली का ज़िक्र है, न टूटे पहिए का!",
+   "caps": "Kya *Kaikeyi ne sach mein | rath ke *pahiye mein | *ungli lagaakar | Dashrath ki | jaan bachaayi thi? | Valmiki Ramayan mein | na *ungli ka zikr hai, | na *toote pahiye ka!",
+   "take": "t1"
+  },
+  {
+   "key": "war",
+   "text": "असल में दशरथ इंद्र की मदद के लिए असुरों से लड़ने गए थे, और कैकेयी को भी साथ ले गए। सामने था शंबर, जो सौ तरह की माया जानता था।",
+   "caps": "Asal mein Dashrath | Indra ki madad ke liye | *asuron se | ladne gaye the, | aur *Kaikeyi ko bhi | saath le gaye. | Saamne tha *Shambar, | jo *sau tarah ki maaya | jaanta tha.",
+   "take": "t3"
+  },
+  {
+   "key": "save",
+   "text": "लड़ते-लड़ते दशरथ इतने घायल हुए कि बेहोश हो गए। तब कैकेयी उन्हें रणभूमि से निकालकर ले गईं, और उनकी जान बचाई।",
+   "caps": "Ladte-ladte Dashrath | itne *ghaayal hue | ki *behosh ho gaye. | Tab Kaikeyi unhein | *ranbhoomi se nikaalkar | le gayin, | aur unki | *jaan bachaayi.",
+   "take": "t7"
+  },
+  {
+   "key": "boons",
+   "text": "खुश होकर दशरथ ने दो वरदान दिए। कैकेयी ने कहा, अभी नहीं, जब मन होगा तब माँग लूँगी।",
+   "caps": "Khush hokar Dashrath ne | *do vardaan diye. | Kaikeyi ne kaha, | *abhi nahi, | jab mann hoga | tab maang loongi.",
+   "take": "t5"
+  },
+  {
+   "key": "manthara",
+   "text": "सालों बाद मंथरा ने वही वरदान याद दिलाए। और मंथरा को ये बात किसने बताई थी? खुद कैकेयी ने!",
+   "caps": "Saalon baad *Manthara ne | wahi vardaan | yaad dilaaye. | Aur Manthara ko | ye baat | *kisne bataayi thi? | Khud *Kaikeyi ne!",
+   "take": "t3"
+  },
+  {
+   "key": "later",
+   "text": "पहिए में हाथ अड़ाने वाली कहानी अध्यात्म रामायण में मिलती है, जो वाल्मीकि के बहुत बाद लिखी गई थी।",
+   "caps": "Pahiye mein | *haath adaane waali kahaani | *Adhyatma Ramayan mein | milti hai, | jo Valmiki ke | *bahut baad | likhi gayi thi.",
+   "take": "t2"
+  },
+  {
+   "key": "cta",
+   "text": "तुमने कौन-सी कहानी सुनी थी, पहिए वाली या रणभूमि वाली? कमेंट में बताओ!",
+   "caps": "Tumne kaun-si kahaani | suni thi, | *pahiye waali ya | *ranbhoomi waali? | Comment mein batao!",
+   "take": "t1"
+  }
+ ],
+ "stretch": false,
+ "ceiling": false,
+ "pitch_weight": 0.25,
+ "utmos_weight": 3.0,
+ "tail": 0.5,
+ "spk_target": 0.66,
+ "spk_weight": 10.0,
+ "gap": 0.5,
+ "pause_max": 0.45,
+ "pause_keep": 0.42,
+ "voice_notes": {
+  "engine": "VoxCPM2 voice design b5_s3 (no human voice cloned)",
+  "ref": "research/voice-emulation-2026-12-10/ref_b5_s3.wav",
+  "polish": "voice_polish --denoise 0.85 --tone research/voice-target-calm-epic.json",
+  "chosen": "owner, 12 Dec 2026 (voice Q)",
+  "pauses": "owner 12 Dec 2026: Q felt sped up; svara-era caps (pause_max 0.3, gap 0.12) were cutting its natural 0.4-0.6 s pauses. Now gap 0.5 (reference sentence pause 0.51 s), pause_max 0.45 / keep 0.42."
+ },
+ "voice": "VoxCPM2 design b5_s3 (voice Q)",
+ "speaker_ref": "research/voice-emulation-2026-12-10/ref_b5_s3.wav"
+}

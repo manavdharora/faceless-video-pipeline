@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 2.85,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Telegraphic headline fragment lacking a spoken verb, and unnatural hyphenated number compound.",
+   "rewrite": "बिग बॉस बीस के इक्कीस सेकंड के टीज़र पर लगभग साढ़े-छह-करोड़ व्यूज़ आ गए! ये बीस साल पुराना शो आज भी इतना वायरल कैसे है?"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Literal translation of 'The answer is Reels' and fails to address the viewer (तुम).",
+   "rewrite": "और इसका जवाब है रील्स! ये शो ऐसे पल बनाता है जो कटकर सीधे तुम्हारे फ़ोन तक पहुँचते हैं।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'पहला पल देखो' and 'व्यूअर्स... हो गए' are awkward word-by-word translations.",
+   "rewrite": "तुम पहला पल देखो: ट्रोल्स को जवाब देते हुए सलमान ने शर्ट उतारी, और उस हफ़्ते स्ट्रीमिंग व्यूअर्स एक-करोड़-अड़सठ-लाख से बढ़कर दो-करोड़-दस-लाख पहुँच गए।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "'रिसर्च कहती है' and 'सबक मिलते देखना' are unnatural word-by-word English calques.",
+   "rewrite": "आखिर ये चला क्यों? रिसर्च बताती है कि रियलिटी टीवी का सबसे बड़ा मज़ा किसी को सबक सीखते देखने में है।"
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "Ungrammatical telegraphic fragment copied from English with missing postpositions and broken syntax.",
+   "rewrite": "बाक़ी काम रील्स ने किया: हमने गिना तो इस एक पल के इक्कीस वीडियोज़ को सोलह चैनल्स पर उनतालीस लाख व्यूज़ मिले!"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "'दूसरा पल देखो' and 'छाती में दर्द हुआ' sound like literal English translations.",
+   "rewrite": "अब तुम दूसरा पल देखो: प्रोमो में सलमान के सीने में दर्द उठा, फ़ैन्स डर गए, पर एपिसोड में वो क़ाज़ी को सबक सिखाने का प्रैंक निकला।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Unnatural word order in 'कभी दिमाग़ से निकलती नहीं' and stiff phrasing.",
+   "rewrite": "इसे कहते हैं क्यूरियोसिटी गैप: अधूरी बात तुम्हारे दिमाग़ से कभी निकलती नहीं, और ख़ुद सलमान ने माना कि प्रोमो इस तरह नहीं कटना चाहिए था।"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "'तीसरा पल देखो' is repetitive calque and 'वीकेंड का वार पर' has unnatural preposition usage.",
+   "rewrite": "तुम तीसरा पल देखो: वीकेंड का वार में वीडियो प्रूफ़ चला, क्योंकि घर में सौ से ज़्यादा कैमरे चौबीसों घंटे रिकॉर्ड करते हैं।"
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "'टीम वर्सेस टीम शुरू होती है' and 'दोगुनी शेयर होती हैं' are awkward English calques.",
+   "rewrite": "सबूत आते ही टीम वर्सेस टीम की जंग शुरू होती है, ऐसी पोस्ट्स लगभग दोगुनी शेयर होने लगती हैं, और लड़ाई ख़त्म होती है साढ़े तीन अरब वोटों पर!"
+  },
+  {
+   "i": 9,
+   "score": 3,
+   "problem": "'नियम एक ही है: वीडियो चलना चाहिए' is a stiff literal translation.",
+   "rewrite": "और ये सब संभालता है हॉटस्टार का सर्वर, जो क्रिकेट में पाँच-करोड़-नब्बे-लाख स्ट्रीम्स झेल चुका है, और नियम बस एक ही है: वीडियो चलते रहना चाहिए!"
+  },
+  {
+   "i": 10,
+   "score": 2,
+   "problem": "'क्लिप वाले पल' is a literal translation of 'clippable moments', followed by a telegraphic English list.",
+   "rewrite": "तो फ़ॉर्मूला ये है: क्लिप बनने वाले पल, रील्स, फ़ैन वॉर, वोट, और अगले हफ़्ते फिर वही!"
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 2,
+   "problem": "Telegraphic fragments copied from English and unnatural phrasing in 'प्रोमो जैसे कटता है'.",
+   "rewrite": "हरिकेन की बीट पर एनकोर और काल्म का फ़्लो, आज का कोडिंग साउंडट्रैक है सीधे मौत का बस झूठ! क्योंकि प्रोमो जैसा कटता है, रियलिटी वैसी ही दिखती है, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

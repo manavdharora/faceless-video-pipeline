@@ -1,0 +1,98 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>quarks seek test</title>
+<style>html,body{margin:0;background:#000}canvas{display:block;width:1080px;height:1920px}</style>
+<script type="importmap">{ "imports": {
+  "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/",
+  "quarks.core": "./node_modules/quarks.core/dist/quarks.core.esm.js",
+  "three.quarks": "./node_modules/three.quarks/dist/three.quarks.esm.js" } }</script>
+</head><body><canvas id="gl" width="1080" height="1920"></canvas>
+<script type="module">
+// Deterministic per-frame three.quarks in a seek(t) engine (Tapri style): every seek rebuilds the particle systems with a seeded
+// Math.random and fixed-steps the simulation from the effect's start to t. No wall-clock state survives between frames.
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { BatchedRenderer, ParticleSystem, ConstantValue, IntervalValue, SphereEmitter, ConeEmitter, RenderMode, ConstantColor, ColorRange,
+  ColorOverLife, SizeOverLife, Gradient, PiecewiseBezier, Bezier, ApplyForce, Vector4, Vector3 as QV3 } from 'three.quarks';
+
+const W = 1080, H = 1920, STEP = 1 / 120;
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: true, preserveDrawingBuffer: true });
+renderer.setSize(W, H, false); renderer.setPixelRatio(1);
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#07060f');
+const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 100); camera.position.set(0, 0, 18);
+const composer = new EffectComposer(renderer); composer.addPass(new RenderPass(scene, camera));
+composer.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), 0.9, 0.5, 0.2)); composer.addPass(new OutputPass());
+// a "views counter" card so the burst reads as a Tapri UI beat
+const card = new THREE.Mesh(new THREE.PlaneGeometry(7, 2.2), new THREE.MeshBasicMaterial({ color: '#1b2236' })); scene.add(card);
+const ring = new THREE.Mesh(new THREE.RingGeometry(1.0, 1.15, 64), new THREE.MeshBasicMaterial({ color: '#5FE3FF' })); ring.position.z = 0.01; scene.add(ring);
+
+function glowTex() {  // procedural, deterministic sprite
+  const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const r = g.createRadialGradient(32, 32, 0, 32, 32, 32); r.addColorStop(0, '#fff'); r.addColorStop(0.25, 'rgba(255,255,255,0.8)'); r.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 64, 64); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+const TEX = glowTex();
+function mulberry32(a) { return function () { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+
+// effect definitions: start time (film s), builder
+const FX = [
+  { at: 0.5, build: () => new ParticleSystem({   // spark burst: stretched streaks, gravity, white -> gold -> red
+      duration: 2, looping: false, worldSpace: true, maxParticle: 600,
+      startLife: new IntervalValue(0.5, 1.3), startSpeed: new IntervalValue(6, 16), startSize: new IntervalValue(0.06, 0.16),
+      startColor: new ConstantColor(new Vector4(1, 0.9, 0.6, 1)), emissionOverTime: new ConstantValue(0),
+      emissionBursts: [{ time: 0, count: new ConstantValue(260), cycle: 1, interval: 0.01, probability: 1 }],
+      shape: new SphereEmitter({ radius: 0.3 }), renderMode: RenderMode.StretchedBillBoard, speedFactor: 0.08,
+      material: new THREE.MeshBasicMaterial({ map: TEX, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false }) }),
+    behaviors: () => [new ApplyForce(new QV3(0, -1, 0), new ConstantValue(9)),
+      new ColorOverLife(new Gradient([[new QV3(1, 1, 1), 0], [new QV3(1, 0.7, 0.2), 0.4], [new QV3(0.9, 0.15, 0.05), 1]], [[1, 0], [1, 0.6], [0, 1]])),
+      new SizeOverLife(new PiecewiseBezier([[new Bezier(1, 0.9, 0.5, 0), 0]]))] },
+  { at: 1.3, build: () => new ParticleSystem({   // second, cyan confetti-glow pop upward
+      duration: 1, looping: false, worldSpace: true, maxParticle: 300,
+      startLife: new IntervalValue(0.8, 1.6), startSpeed: new IntervalValue(4, 9), startSize: new IntervalValue(0.2, 0.45),
+      startColor: new ColorRange(new Vector4(0.37, 0.89, 1, 1), new Vector4(0.97, 0.77, 0.19, 1)), emissionOverTime: new ConstantValue(0),
+      emissionBursts: [{ time: 0, count: new ConstantValue(120), cycle: 1, interval: 0.01, probability: 1 }],
+      shape: new ConeEmitter({ radius: 0.6, angle: 0.5 }), renderMode: RenderMode.BillBoard,
+      material: new THREE.MeshBasicMaterial({ map: TEX, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false }) }),
+    behaviors: () => [new ApplyForce(new QV3(0, -1, 0), new ConstantValue(4)),
+      new SizeOverLife(new PiecewiseBezier([[new Bezier(0.4, 1, 0.8, 0), 0]]))], rot: [-Math.PI / 2, 0, 0], pos: [0, 1, 0] },
+  { at: 0.0, build: () => new ParticleSystem({   // looping embers rising (continuous emission)
+      duration: 5, looping: true, worldSpace: true, maxParticle: 400,
+      startLife: new IntervalValue(2, 4), startSpeed: new IntervalValue(0.5, 1.5), startSize: new IntervalValue(0.05, 0.12),
+      startColor: new ConstantColor(new Vector4(1, 0.55, 0.2, 0.9)), emissionOverTime: new ConstantValue(40),
+      shape: new SphereEmitter({ radius: 4 }), renderMode: RenderMode.BillBoard,
+      material: new THREE.MeshBasicMaterial({ map: TEX, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false }) }),
+    behaviors: () => [new ApplyForce(new QV3(0, 1, 0), new ConstantValue(0.6))], pos: [0, -6, 0] },
+];
+
+let batch = null;
+function buildAndSim(t) {
+  if (batch) { scene.remove(batch); batch.traverse((o) => o.geometry?.dispose?.()); }
+  const realRandom = Math.random; Math.random = mulberry32(20261130);   // all quarks randomness is Math.random: seed it per seek
+  try {
+    batch = new BatchedRenderer(); scene.add(batch);
+    const live = [];
+    for (const fx of FX) {
+      if (t < fx.at) continue;
+      const ps = fx.build(); for (const b of fx.behaviors()) ps.addBehavior(b);
+      if (fx.pos) ps.emitter.position.set(...fx.pos); if (fx.rot) ps.emitter.rotation.set(...fx.rot);
+      batch.add(ps.emitter); batch.addSystem(ps); live.push({ ps, local: t - fx.at });
+    }
+    batch.updateMatrixWorld(true);
+    // fixed-step every system from its own start; each system gets its own seeded stream so adding an effect doesn't reshuffle others
+    for (const [i, L] of live.entries()) {
+      Math.random = mulberry32(1000 + i);
+      const n = Math.floor(L.local / STEP + 1e-6), rem = L.local - n * STEP;
+      for (let k = 0; k < n; k++) L.ps.update(STEP);
+      if (rem > 1e-9) L.ps.update(rem);
+    }
+    for (const b of batch.batches) b.update();   // push particle buffers to the batched meshes without advancing time
+  } finally { Math.random = realRandom; }
+}
+function seek(t) {
+  ring.scale.setScalar(1 + 0.25 * Math.max(0, Math.sin(Math.min(1, Math.max(0, (t - 0.5) / 0.3)) * Math.PI)));
+  buildAndSim(t); composer.render();
+}
+window.OP = { ready: true, seek, frame: (t) => { const t0 = performance.now(); seek(t); return { ms: performance.now() - t0, url: renderer.domElement.toDataURL('image/png') }; } };
+</script></body></html>

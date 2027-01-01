@@ -1,0 +1,60 @@
+{
+ "brand": "Itihas Untold",
+ "series": "VALMIKI CHECK · DAY 4",
+ "captions_script": "latin",
+ "music": "../audio/bed_a.mp3",
+ "music_level": -15,
+ "tempo": 1.05,
+ "sources": [
+  "Valmiki Ramayana, Ayodhya Kanda 2.46 (Lakshmana keeps watch at the Tamasa), 2.51 (Guha offers to keep watch; Lakshmana refuses to sleep while Rama lies on the ground), 2.56.1-3 (CE 2.50): 'When the night was over, Rama gently woke Lakshmana, who was asleep.'",
+  "Tilaka commentary on 2.56.1 (tr. Sheldon Pollock, Princeton Ayodhya Kanda): the popular belief that Lakshmana spent the fourteen years without eating or sleeping is laid to rest by this verse.",
+  "Telugu women's songs 'Urmiladevi nidra' and 'Lakshmana-devara navvu' (C. R. Sarma, The Ramayana in Telugu and Tamil, 1973, ch. IV).",
+  "Brahmavaivarta Purana, Krishna-janma-khanda 116.4-9: only one who had not slept or eaten for fourteen years could kill Meghanada.",
+  "Valmiki, Yuddha Kanda 6.85: Indrajit dies at the hands of the enemy who strikes before he reaches Nikumbhila and completes his fire offering."
+ ],
+ "title": "Valmiki Check #4: Did Lakshman sleep?",
+ "lang": "hi",
+ "voice": "svara-tts voiceclone (narrator_hi ref)",
+ "header": "लक्ष्मण सोए थे?",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "क्या लक्ष्मण सच में चौदह साल नहीं सोए थे? वाल्मीकि रामायण में तो राम को उन्हें जगाना पड़ता है।",
+   "caps": "Kya Lakshman sach mein | *chaudah saal nahi soye the? | Valmiki Ramayan mein toh | Ram ko unhe ^jagaana ^padta hai."
+  },
+  {
+   "key": "nights",
+   "text": "हाँ, वनवास की पहली रात वो तमसा के किनारे जागते हैं। और गंगा पर, जब राम ज़मीन पर सो रहे होते हैं, तो वो सोने से मना कर देते हैं।",
+   "caps": "Haan, vanvaas ki pehli raat | wo Tamasa ke kinaare | *jaagte hain. | Aur *Ganga par, | jab Ram zameen par so rahe hote hain, | toh wo sone se ^mana kar dete hain."
+  },
+  {
+   "key": "woke",
+   "text": "लेकिन पाँच सर्ग बाद वाल्मीकि लिखते हैं कि राम ने सोए हुए लक्ष्मण को धीरे से जगाया।",
+   "caps": "Lekin *paanch sarg baad | Valmiki likhte hain ki | Ram ne *soye hue Lakshman ko | ^dheere ^se jagaaya."
+  },
+  {
+   "key": "tika",
+   "text": "अठारहवीं सदी की एक टीका ठीक इसी श्लोक पर रुकती है। उसमें लिखा है कि लक्ष्मण के न सोने वाली मान्यता यहीं ख़ारिज हो जाती है।",
+   "caps": "Athaarahvi sadi ki ek *teeka | theek isi shlok par rukti hai. | Usmein likha hai ki | Lakshman ke na sone waali maanyata | ^yahin ^khaarij ho jaati hai."
+  },
+  {
+   "key": "urmila",
+   "text": "तो उर्मिला की चौदह साल की नींद वाली कहानी कहाँ से आई? तेलुगु स्त्रियों के लोकगीतों से, जिनमें निद्रा देवी की कथा आती है।",
+   "caps": "Toh *Urmila ki | chaudah saal ki neend waali kahani | kahan se aayi? | *Telugu striyon ke lokgeeton se, | jinmein ^Nidra ^Devi ki | katha aati hai."
+  },
+  {
+   "key": "indrajit",
+   "text": "और क्या इंद्रजित को सच में सिर्फ़ वही मार सकता था जो चौदह साल न सोया हो? ये बात एक पुराण से आई है। वाल्मीकि की शर्त सीधी है: यज्ञ पूरा होने से पहले उस तक पहुँचो। वो लड़ाई हमारे नए वीडियो में है।",
+   "caps": "Aur kya *Indrajit ko sach mein | sirf wahi maar sakta tha | jo chaudah saal na soya ho? | Ye baat ek *Puraan se aayi hai. | Valmiki ki shart seedhi hai: | yagya poora hone se pehle | ^us ^tak pahuncho. | Wo ladaai humare | *naye *video mein hai."
+  },
+  {
+   "key": "cta",
+   "text": "क्या तुमने उर्मिला वाली कहानी सुनी थी? हाँ या ना, कमेंट में बताओ।",
+   "caps": "Kya tumne *Urmila waali | kahani suni thi? | ^Haan ya ^na, | comment mein batao."
+  }
+ ],
+ "stretch": false,
+ "ceiling": false,
+ "pitch_weight": 0.25,
+ "utmos_weight": 3.0
+}

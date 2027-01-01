@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.0,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Unnatural phrasing in \"पूरे एक साल फ़्री है\" (missing postposition \"के लिए\"), sounding like a direct translation of English \"free a whole year\".",
+   "rewrite": "क्या तुम स्टूडेंट हो? तो तीन-सौ-निन्यानवे रुपये महीने वाला गूगल एआई प्लस पूरे एक साल के लिए फ़्री है, लेकिन सिर्फ़ इकतीस दिसंबर तक।"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Telegraphic fragment lacking conditional \"अगर\" and postposition \"के\"; \"तुम एलिजिबल हो\" sounds stiff and translated.",
+   "rewrite": "अगर अठारह साल से ऊपर के हो और कॉलेज या यूनिवर्सिटी में पढ़ते हो, तो तुम एलिजिबल हो।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Unnatural word order in question (\"मिलेगा क्या?\" instead of \"क्या-क्या मिलेगा?\") translated from English.",
+   "rewrite": "क्या-क्या मिलेगा? डबल लिमिट, चार-सौ जीबी स्टोरेज, और जेमिनी ओम्नी से वीडियो बनाना।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "\"स्टूडेंट वेरिफ़ाई करो\" is an unnatural literal translation of \"verify student\"; in Hindi it should specify status/ID.",
+   "rewrite": "गूगल के स्टूडेंट पेज पर जाओ, शीयर-आईडी से स्टूडेंट स्टेटस वेरिफ़ाई करो, और पेमेंट मेथड ऐड करो।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Unnatural English word order (\"यहीं है असली ट्रैप\"), written colon syntax, and missing emphatic particle \"तो\".",
+   "rewrite": "और असली ट्रैप तो यहीं है, साल ख़त्म होते ही हर महीने तीन-सौ-निन्यानवे रुपये कटने लगेंगे।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Missing conditional \"अगर\" in \"नहीं चाहिए तो\", and stiff imperative \"लगाओ\" instead of natural conversational \"लगा लो\".",
+   "rewrite": "तो क्लेम करते ही कैलेंडर में रिमाइंडर लगा लो, और अगर नहीं चाहिए तो साल पूरा होने से पहले कैंसिल कर दो।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Missing dative pronoun \"तुम्हें\" before \"चाहिए\", and \"कमेंट करो प्लस\" is a direct calque of English \"comment PLUS\".",
+   "rewrite": "क्या तुम्हें स्टेप-बाय-स्टेप लिंक चाहिए? कमेंट में लिखो प्लस, और बताओ, इस साल तुम जेमिनी से सबसे पहले क्या बनाओगे?"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Written social-media caption format with a colon; spoken narration needs the linking verb \"है\".",
+   "rewrite": "आज का कोडिंग साउंडट्रैक है यंग डीएसए का हुड टॉक, पुणे का कड़क स्ट्रीट रैप! यंग भाऊ बिग बॉस में है, तो जियोहॉटस्टार पर उसे वोट करो!"
+  }
+ ]
+}

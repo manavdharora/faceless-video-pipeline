@@ -1,0 +1,35 @@
+{
+  "pillars": {
+    "untold": { "label": "Untold characters", "share": 40 },
+    "feats": { "label": "Feats and duels", "share": 25 },
+    "myth": { "label": "Valmiki vs popular", "share": 20 },
+    "maps": { "label": "Maps of the epic", "share": 10 },
+    "whatif": { "label": "Human-character what-ifs", "share": 5 },
+    "long": { "label": "Long-form audio story", "share": 0 }
+  },
+  "weeks": [
+    { "week": 1, "theme": "Launch", "episodes": [
+      { "id": "bali-ravan", "title": "The Day Bali Carried Ravan Across the Oceans", "pillar": "feats", "source": "Uttara Kanda, Sarga 34", "format": "short" },
+      { "id": "kumbhakarna", "title": "Kumbhakarna: the brother who said no", "pillar": "untold", "source": "Yuddha Kanda, Sargas 60-63", "format": "short" },
+      { "id": "jatayu", "title": "Jatayu's last flight", "pillar": "untold", "source": "Aranya Kanda, Sargas 50-51, 67-68", "format": "short" }
+    ]},
+    { "week": 2, "theme": "First map", "episodes": [
+      { "id": "shabari", "title": "Shabari's long wait", "pillar": "untold", "source": "Aranya Kanda, Sargas 73-74", "format": "short" },
+      { "id": "kartavirya", "title": "The king who caught Ravan", "pillar": "feats", "source": "Uttara Kanda, Sargas 31-33", "format": "short" },
+      { "id": "exile-map", "title": "The exile route on a map", "pillar": "maps", "source": "Ayodhya and Aranya Kandas", "format": "short" }
+    ]},
+    { "week": 3, "theme": "Long-form begins", "episodes": [
+      { "id": "mandodari", "title": "Mandodari's warning", "pillar": "untold", "source": "Yuddha Kanda (verify sargas)", "format": "short" },
+      { "id": "sampati", "title": "Sampati, the vulture with burnt wings", "pillar": "untold", "source": "Kishkindha Kanda, Sargas 56-63", "format": "short" },
+      { "id": "myth-check-1", "title": "Myth-check: what Valmiki actually says", "pillar": "myth", "source": "Topic TBD, two sources", "format": "short" },
+      { "id": "lf-kumbhakarna", "title": "Kumbhakarna: the giant who was right (10-12 min)", "pillar": "long", "source": "Yuddha Kanda, Sargas 60-67", "format": "long" }
+    ]},
+    { "week": 4, "theme": "Ravan's circle", "episodes": [
+      { "id": "vibhishana", "title": "Vibhishana's choice", "pillar": "untold", "source": "Yuddha Kanda, Sargas 9-17", "format": "short" },
+      { "id": "indrajit", "title": "Indrajit, the son who beat the gods", "pillar": "feats", "source": "Uttara Kanda 30; Yuddha Kanda", "format": "short" },
+      { "id": "kaikeyi-whatif", "title": "What if Kaikeyi never claimed her boons?", "pillar": "whatif", "source": "Ayodhya Kanda, Sargas 9-12", "format": "short" },
+      { "id": "lf-untold-ravan", "title": "The untold Ravan (long-form #2)", "pillar": "long", "source": "Uttara Kanda; Yuddha Kanda", "format": "long" }
+    ]}
+  ],
+  "reviews": [ { "day": 28, "rule": "Double the best pillar; drop anything under half the median." } ]
+}

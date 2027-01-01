@@ -1,0 +1,11 @@
+frames/en: 47 s
+  violet   median 0.000 max 0.000  FLAG   0/47 at -
+  halo     median 0.007 max 0.038  FLAG  10/47 at 7-8s, 19s, 23s, 25s, 29s, 32-33s, 45-46s
+  neon     median 0.000 max 0.008  FLAG   0/47 at -
+  cream    median 0.440 max 0.637  FLAG  29/47 at 7-23s, 28-33s, 41-46s
+  band     median 0.198 max 0.466  FLAG   8/47 at 13s, 20-21s, 36-40s
+  centred   34/47 frames have their visual weight within 4% of the centre line at 0-9s, 11s, 16s, 19-21s, 28-46s; weight x spread (std) 0.039 (low = every shot composed the same way)
+  palette  median 197 colours (5-bit) for 90% of pixels; min 87 max 431
+  chrome   2.2% of the frame never changes and carries edges (rows 35-59 of 480)
+  holds    0 runs of >= 3 near-still seconds starting at -
+  repeats  0 near-duplicate pairs (non-adjacent): []

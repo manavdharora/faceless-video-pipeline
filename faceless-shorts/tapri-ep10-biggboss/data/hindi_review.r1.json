@@ -1,0 +1,74 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 2.55,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Unnatural word order in the closing question and missing connective narrative particles.",
+   "rewrite": "साठ दिन में सौ करोड़ घंटे और साढ़े तीन अरब वोट! आखिर बिग बॉस ये सब कैसे करता है?"
+  },
+  {
+   "i": 1,
+   "score": 2,
+   "problem": "Telegraphic fragments copied from English notes with missing verbs.",
+   "rewrite": "फ़ॉर्मैट नीदरलैंड्स के बिग ब्रदर का है, भारत में आया दो-हज़ार-छह में, और सलमान जुड़े दो-हज़ार-दस से।"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Telegraphic colon heading and unidiomatic literal translation of \"the fun is, I am better\".",
+   "rewrite": "पहला राज़ सुनो: रिसर्च कहती है, रियलिटी टीवी का असली मज़ा इसमें है कि मैं इनसे बेहतर हूँ।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "Translated metaphor (\"दिमाग़ जगता है\" for neural activity) and telegraphic colon structure.",
+   "rewrite": "दूसरा सुनो: किसी की बेइज़्ज़ती देखकर दिमाग़ वैसे ही रिएक्ट करता है, जैसे किसी को चोट लगते देखकर।"
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "Bookish word \"बनाम\" in casual speech and awkward calque phrasing \"दोगुनी शेयर होती है\".",
+   "rewrite": "तीसरा: \"हमारी टीम वर्सेस उनकी टीम\" वाली पोस्ट्स लगभग दोगुनी ज़्यादा शेयर होती हैं।"
+  },
+  {
+   "i": 5,
+   "score": 2,
+   "problem": "Telegraphic heading and redundant literal translation (\"डिफ़र्ड है, थोड़ी देरी से\").",
+   "rewrite": "अब टेक समझो: चौबीस घंटे वाला चैनल असल में थोड़ा डिलेड चलता है, ताकि कट लगाए जा सकें।"
+  },
+  {
+   "i": 6,
+   "score": 2,
+   "problem": "Telegraphic technical list copied from English without spoken narrative flow.",
+   "rewrite": "अरबों टैप्स ऐसे गिने जाते हैं: पहले बैच, फिर क्यू, फिर काउंटिंग—हॉटस्टार ने ऐसे ही पाँच अरब इमोजी गिने थे।"
+  },
+  {
+   "i": 7,
+   "score": 2,
+   "problem": "Telegraphic fragment missing a finite verb and the conditional correlative \"तो\".",
+   "rewrite": "क्रिकेट में पाँच-करोड़-नब्बे-लाख लोग एक साथ हों, तो नियम एक: वीडियो चलना चाहिए!"
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "Calqued metaphor (\"भीड़ लाती है\") and missing coordinating conjunction.",
+   "rewrite": "साइकोलॉजी भीड़ खींचती है और टेक उसे संभालता है।"
+  },
+  {
+   "i": 9,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 10,
+   "score": 2,
+   "problem": "Telegraphic heading, awkward word order (\"से सीधा\"), and missing contrastive particles.",
+   "rewrite": "आज का कोडिंग साउंडट्रैक सुनो: सीधे मौत का बस झूठ! हरिकेन की बीट, एनकोर और काम का फ़्लो, सीधे डीएल-नाइंटी-वन एफ़एम से! बिग बॉस इसे कहता है रियलिटी, पर हम कहते हैं—बस झूठ!"
+  }
+ ]
+}

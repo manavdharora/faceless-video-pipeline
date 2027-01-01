@@ -1,0 +1,188 @@
+{
+ "duration": 48.512,
+ "voice": "VoxCPM2 narrator_en (Itihas) + post chain",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Did Kaikeyi really save King Dasharatha by putting her finger in his chariot wheel? Valmiki's Ramayana has no finger, and no broken wheel.",
+   "start": 0.1,
+   "end": 8.769
+  },
+  {
+   "i": 1,
+   "text": "Dasharatha had gone to help Indra fight the asuras, and he took Kaikeyi along. Their enemy was Shambara, master of a hundred illusions.",
+   "start": 8.949,
+   "end": 17.51
+  },
+  {
+   "i": 2,
+   "text": "In the fighting, Dasharatha was wounded so badly that he passed out. Kaikeyi carried him off the battlefield, and saved his life.",
+   "start": 17.69,
+   "end": 25.306
+  },
+  {
+   "i": 3,
+   "text": "Grateful, he gave her two boons. Not now, she said. I'll ask when I want them.",
+   "start": 25.486,
+   "end": 30.074
+  },
+  {
+   "i": 4,
+   "text": "Years later, it was Manthara who reminded her of them. And who had told Manthara about the boons? Kaikeyi herself.",
+   "start": 30.254,
+   "end": 37.542
+  },
+  {
+   "i": 5,
+   "text": "The story of her hand in the wheel is found in the Adhyatma Ramayana, written long after Valmiki.",
+   "start": 37.722,
+   "end": 43.086
+  },
+  {
+   "i": 6,
+   "text": "Which story did you grow up with, the wheel or the battlefield? Tell me in the comments.",
+   "start": 43.266,
+   "end": 47.632
+  }
+ ],
+ "picks": [
+  {
+   "take": "en_L0_t0.wav",
+   "cer": 0.018,
+   "pitch": 0.804,
+   "p95_st": 5.4,
+   "sec": 9.73,
+   "fast": 0.0,
+   "pauses": 0.26,
+   "utmos": 4.386,
+   "score": 0.709,
+   "spk": 0.673,
+   "pinned": true,
+   "slowed": [
+    [
+     "line",
+     12.7,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.19
+  },
+  {
+   "take": "en_L1_t1.wav",
+   "cer": 0.009,
+   "pitch": 2.282,
+   "p95_st": 7.8,
+   "sec": 9.98,
+   "fast": 0.0,
+   "pauses": 0.08,
+   "utmos": 4.483,
+   "score": 0.68,
+   "spk": 0.708,
+   "pinned": true,
+   "slowed": [
+    [
+     "line",
+     11.8,
+     1.103
+    ]
+   ]
+  },
+  {
+   "take": "en_L2_t1.wav",
+   "cer": 0.01,
+   "pitch": 0.381,
+   "p95_st": 4.3,
+   "sec": 8.56,
+   "fast": 0.0,
+   "pauses": 0.51,
+   "utmos": 4.382,
+   "score": 0.724,
+   "spk": 0.7649,
+   "pinned": true,
+   "slowed": [
+    [
+     "line",
+     14.8,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.41
+  },
+  {
+   "take": "en_L3_t1.wav",
+   "cer": 0.0,
+   "pitch": 3.326,
+   "p95_st": 8.6,
+   "sec": 5.38,
+   "fast": 0.0,
+   "pauses": 0.14,
+   "utmos": 3.962,
+   "score": 2.79,
+   "spk": 0.5656,
+   "pinned": true,
+   "slowed": [
+    [
+     "line",
+     14.2,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.08
+  },
+  {
+   "take": "en_L4_t0.wav",
+   "cer": 0.011,
+   "pitch": 1.58,
+   "p95_st": 6.9,
+   "sec": 8.69,
+   "fast": 0.0,
+   "pauses": 0.66,
+   "utmos": 4.41,
+   "score": 1.017,
+   "spk": 0.7515,
+   "pinned": true,
+   "slowed": [
+    [
+     "line",
+     12.4,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.5
+  },
+  {
+   "take": "en_L5_t1.wav",
+   "cer": 0.0,
+   "pitch": 1.618,
+   "p95_st": 6.9,
+   "sec": 5.63,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.45,
+   "score": 0.554,
+   "spk": 0.7268,
+   "pinned": true,
+   "slowed": [
+    [
+     "line",
+     14.6,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L6_t0.wav",
+   "cer": 0.0,
+   "pitch": 1.325,
+   "p95_st": 6.6,
+   "sec": 5.35,
+   "fast": 0.0,
+   "pauses": 0.25,
+   "utmos": 4.357,
+   "score": 0.885,
+   "spk": 0.6158,
+   "pinned": true,
+   "pause_cut_s": 0.22
+  }
+ ]
+}

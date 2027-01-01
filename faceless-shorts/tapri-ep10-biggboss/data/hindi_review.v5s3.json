@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.23,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Subject-verb agreement error with plural 'रील्स', literal calque of 'the secret is reels', and unnatural preposition 'फ़ोन पर'.",
+   "rewrite": "तो इसका असली राज़ छुपा है रील्स में! ये शो ऐसे मोमेंट्स बनाता है, जिनकी क्लिप्स सीधे तुम्हारे फ़ोन तक पहुँचती हैं।"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Missing क्या in yes/no question, unnatural word order copied from English, and literal translation 'स्ट्रीमिंग पर देखने वाले'.",
+   "rewrite": "क्या तुम्हें याद है, जब सलमान ने ट्रोल्स को जवाब देते हुए अपनी शर्ट उतार दी थी? उस हफ़्ते स्ट्रीमिंग व्यूअर्स एक-करोड़-अड़सठ-लाख से बढ़कर दो-करोड़-दस-लाख हो गए!"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Literal translation of 'according to studies' (स्टडीज़ के मुताबिक़) and unnatural phrasing 'सबक मिलता है' instead of 'सबक सिखाया जाता है'.",
+   "rewrite": "आख़िर ये पैंतरा चला क्यों? स्टडीज़ की मानें तो रियलिटी टीवी में लोगों को सबसे ज़्यादा मज़ा तब आता है, जब किसी को सबक सिखाया जाता है।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Literal translation of 'we counted, then' (हमने गिना, तो) and unnatural clause structure.",
+   "rewrite": "तो बाक़ी कसर रील्स ने पूरी कर दी। हमने जब चेक किया, तो सोलह चैनलों पर सिर्फ़ इसी मोमेंट के इक्कीस वीडियो मिले, और उन पर करीब चालीस लाख व्यूज़ आए!"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Clunky clause chaining (दर्द उठा तो... पर...) weakening spoken storytelling rhythm.",
+   "rewrite": "फिर आया वो प्रोमो, जिसमें सलमान के सीने में दर्द उठते ही फ़ैन्स सहम गए, लेकिन एपिसोड में पता चला कि ये तो क़ाज़ी को सबक सिखाने के लिए सिर्फ़ एक प्रैंक था।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Unnatural passive phrasing 'कटना चाहिए था' copied from English and stiff delivery.",
+   "rewrite": "इसे कहते हैं क्यूरियोसिटी गैप! अधूरी बात तुम्हारे दिमाग़ से निकलती ही नहीं, और ख़ुद सलमान ने भी माना कि प्रोमो ऐसे नहीं काटना चाहिए था।"
+  },
+  {
+   "i": 7,
+   "score": 2,
+   "problem": "English calque treating an inanimate show as an active agent with ने ('शो ने चला दिया').",
+   "rewrite": "और फिर वीकेंड के वार में मेकर्स ने वीडियो प्रूफ़ ही चला दिया, आख़िर घर में सौ से ज़्यादा कैमरे चौबीसों घंटे सब कुछ रिकॉर्ड जो करते रहते हैं!"
+  },
+  {
+   "i": 8,
+   "score": 4,
+   "problem": "Awkward translated phrasing 'दोगुने शेयर आते हैं' instead of natural 'दोगुने शेयर्स मिलते हैं'.",
+   "rewrite": "सबूत आते ही दोनों टीमों के फ़ैन्स में घमासान छिड़ जाता है, ऐसी पोस्ट्स को करीब दोगुने शेयर्स मिलते हैं, और ये पूरी लड़ाई साढ़े तीन अरब वोटों पर जाकर ख़त्म होती है!"
+  },
+  {
+   "i": 9,
+   "score": 3,
+   "problem": "Literal translation of 'video should never stop' (वीडियो कभी नहीं रुकना चाहिए) lacking spoken punch.",
+   "rewrite": "और ये सब संभालता है हॉटस्टार का सर्वर, जो क्रिकेट में पाँच-करोड़-नब्बे-लाख स्ट्रीम्स झेल चुका है, और फंडा बस एक है: वीडियो किसी भी हाल में रुकना नहीं चाहिए!"
+  },
+  {
+   "i": 10,
+   "score": 2,
+   "problem": "Telegraphic fragments copied from English lacking verbs, sounding like bullet points.",
+   "rewrite": "तो फ़ॉर्मूला एकदम सीधा है: पहले क्लिप बनने लायक मोमेंट्स बनाओ, फिर रील्स चलेंगी, फ़ैन वॉर छिड़ेगी, वोट्स आएँगे, और अगले हफ़्ते फिर वही सब!"
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 4,
+   "problem": "Slightly awkward phrasing 'वैसी ही रियलिटी दिखती है' sounding translated rather than natural conversational Hindi.",
+   "rewrite": "हरिकेन की बीट पर एनकोर और काल्म का फ़्लो, यानी आज का कोडिंग साउंडट्रैक है सीधे मौत का बस झूठ! क्योंकि जैसा प्रोमो काटा जाता है, वैसी ही रियलिटी दिखती है, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

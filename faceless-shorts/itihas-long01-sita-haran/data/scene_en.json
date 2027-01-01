@@ -1,0 +1,496 @@
+{
+ "title": "Itihas Untold long-form #1 (en): Did Ravana Touch Sita?",
+ "lang": "en",
+ "space": "hall",
+ "speakers": {
+  "narrator": "narrator_en",
+  "ravan": "ravan"
+ },
+ "segments": [
+  {
+   "spk": "narrator",
+   "text": "One Ramayana says Ravana grabbed her by the hair.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "Another says he never touched her at all.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "A third says the woman he carried away wasn't Sita.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "And a fourth draws not one line around her hut, but seven.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "It's the same moment, the moment that sets the whole war in motion, and India has told it in at least five different ways.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "The new film had to choose between them. And, as we'll see at the end, it made a choice none of the old poets ever made.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "text": "There was never just one Ramayana. Father Camille Bulcke, who spent his life cataloguing them, found hundreds of tellings: in Sanskrit, Tamil, Telugu, Bengali, Awadhi, and far beyond India.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Today we follow one scene through five of them, starting where everything starts: with Valmiki.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "text": "Most of us grew up hearing that Ravana took Sita to avenge his sister.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Shurpanakha arrives in Lanka, disfigured, and demands revenge. But in Valmiki, she isn't the first to bring up Sita.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "After Rama destroys Khara's army, a spy named Akampana escapes to Lanka.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Rama cannot be beaten in battle, he tells Ravana. But there is another way.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Rama has a wife, the most beautiful woman in the world. Take her while she is alone, and without her, Rama will not survive.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "Ravana likes the plan. He goes to his uncle Maricha, who talks him out of it, and Ravana goes home.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Only after this does Shurpanakha arrive, shame him in his own court, and describe Sita's beauty.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "So the idea wasn't hers. It began as a strategy, and the desire came second.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "text": "Then comes the golden deer. In the film, Maricha casts a spell that makes Sita want it.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "In Valmiki there is no spell. Sita sees the deer and wants it, simply because it is beautiful.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "Rama goes after it, and from deep in the forest comes a cry in Rama's own voice: \"Ha Sita! Ha Lakshmana!\"",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "What happens next is the scene most retellings soften. Lakshmana refuses to leave.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "He knows no one in the three worlds can harm his brother.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "And Sita, terrified, turns on him. In Valmiki she accuses him of wanting her for himself, of being sent by Bharata to get Rama out of the way.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "She swears she will throw herself into the Godavari, take poison, walk into fire.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Lakshmana says her words pierce his ears like red-hot iron arrows. And he goes.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "That's it. He doesn't draw anything. In Valmiki's Ramayana, there is no Lakshman Rekha.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "So where did the line come from?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "The earliest trace scholars have found isn't even in India. It's in a Ramayana from Khotan, on the Silk Road, from around the ninth century.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "In India it first appears in a Sanskrit play, the Mahanataka, where Lakshmana draws a line before he leaves.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "And in one version of that play, it's Rama himself who draws it.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "Then, around the year thirteen hundred, the Telugu poet Ranganatha retells the scene, and his Lakshmana doesn't draw one line. He draws seven.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "And Tulsidas? In the Ramcharitmanas, the line never appears in the scene at all.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "It's mentioned exactly once, much later, when Mandodari taunts her husband: Lakshmana drew a little line, and you couldn't even cross that.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "From there it spreads through Krittivasa's Bengali Ramayana, the Ananda Ramayana, Keshavdas, the Radheshyam Ramayana of the village stage, and finally television, until most of us believe it was always there.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "The scholar Danuta Stasik, who traced this history, noticed something. The line changes who is to blame.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "In the later versions, Sita crosses a boundary, and she is taken.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "In Valmiki she crosses nothing. She is seized inside her own home.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "text": "In Valmiki, Ravana arrives dressed as a wandering Brahmin, and Sita does what every householder should.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "She offers him a seat, water and food, and answers his questions about who she is.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Here her hospitality is her virtue, not her mistake.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "The film keeps the guest, but adds a test. Its Sita asks the sage to recite from the Rig Veda.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "He is insulted, but he recites it, and turns to leave. She calls him back, and steps over the line herself, the alms in her hands.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "In the telling many of us grew up with on television, the sage refuses alms offered from behind a line, and Sita steps out so that no holy man leaves her door empty-handed.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "text": "And then, the touch. This is where the tellings split hardest.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "Valmiki does not look away. He writes that Ravana seized Sita by the hair with one hand, lifted her with the other, and set her in his chariot.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Not the Pushpaka Vimana, but a magical golden chariot drawn by mules.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "For many devotees, this is hard to read. And it seems the poets felt the same way.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Because in Kamban's Tamil Ramayana, Ravana does not touch her at all.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Kamban says it plainly: he did not touch her. He tore up the earth beneath her, a yojana deep, and carried away the very ground she stood on.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "Why? Kamban gives the reason in the same verse: Brahma's word. And it isn't Kamban's invention.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "In Valmiki's own Yuddha Kanda, Ravana admits it to his commander, Mahaparshva.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Long ago he forced himself on an apsara named Punjikasthala, and Brahma cursed him: if he ever forced a woman again, his head would burst into a hundred pieces.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "A later book, the Uttara Kanda, adds a second curse, from Nalakubara, after Ravana's assault on Rambha.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "Even in Valmiki's Sundara Kanda, Ravana tells Sita in the Ashoka grove: I will not touch you against your will.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "The seeds of Kamban's version were always there. He simply let them grow.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "text": "But for millions of people, the most important answer is a different one.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "In the Ramayana that much of North India reads every day, Tulsidas's Ramcharitmanas, something happens before the golden deer ever appears.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "Rama speaks to Sita alone. He tells her he is about to play a human part, and asks her to dwell inside the fire until the demons are destroyed.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "She enters the flames, and in her place she leaves her reflection.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "The Adhyatma Ramayana tells it the same way: Ravana will come as a mendicant, Rama says, so leave your shadow and stay within Agni for a year.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "And the idea is older still. In the Kurma Purana, Agni himself hides Sita and leaves a likeness in her place.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "In this telling, Ravana never touches Sita, because Sita was never there.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "He carries away a shadow. And that changes the ending of the whole epic.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "When Sita walks into the fire in Lanka, it isn't a test of the real Sita.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "It's the moment the fire gives her back.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "For those who read the Manas, this isn't a later addition. It's simply what happened.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "text": "Beyond India the answers change again. In the Jain Paumacariya, Ravana is a noble Vidyadhara king who once took a vow before a sage never to take a woman against her will.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "He carries Sita off, but he keeps his vow. In the Buddhist Dasaratha Jataka, there is no abduction at all.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "And in Thailand's Ramakien, the woman Thotsakan carries away was born his own daughter, set adrift as a baby and raised far away. He never knows.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "text": "So what did the film choose? Its Ravana acts mostly to avenge his sister.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "The deer comes from a spell. Sita's accusation is gone. The line comes from a power Agastya gave Lakshmana, and the Rig Veda test is the film's own.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "And the abduction itself? The film cuts away. Sita steps over the line, and suddenly we're with Rama.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "For two thousand years, every poet who told this story answered one question: did he touch her?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "This film is the first telling we've found that refuses to show us.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "But it doesn't leave us empty-handed. Remember the scene everyone's talking about, Ravana's ten heads arguing inside his own mind after Shurpanakha tells him of Sita?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "His desire speaks first. And then the sage in him answers:",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "ravan",
+   "text": "और कितने शाप लेगा?",
+   "style": "low, weary inner voice, a quiet warning",
+   "pause": 0.6
+  },
+  {
+   "spk": "narrator",
+   "text": "How many more curses will you take?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "So the film's answer is there, hidden in a single line. The curses Valmiki and Kamban wrote about are real in this world too.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "It sits closest to Kamban's answer. It just never says it out loud.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "text": "Valmiki, Kamban, Ranganatha, Tulsidas, the Jains. Which telling do you believe? Tell us in the comments.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "text": "And next time: Ahalya. Was she really turned to stone? Valmiki says no.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction"
+  }
+ ]
+}

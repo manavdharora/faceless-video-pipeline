@@ -1,0 +1,165 @@
+{
+ "duration": 53.481,
+ "cues": [
+  {
+   "t": 0,
+   "type": "swell"
+  },
+  {
+   "t": 0,
+   "type": "media",
+   "file": "media/tv_stone.mp4",
+   "from": 0,
+   "len": 5.5,
+   "db": -12
+  },
+  {
+   "t": 5.65,
+   "type": "slam"
+  },
+  {
+   "t": 6.74,
+   "type": "pop"
+  },
+  {
+   "t": 7.98,
+   "type": "slam"
+  },
+  {
+   "t": 10.1,
+   "type": "whoosh"
+  },
+  {
+   "t": 11.24,
+   "type": "sparkle"
+  },
+  {
+   "t": 12.341,
+   "type": "whoosh"
+  },
+  {
+   "t": 15.771,
+   "type": "thud"
+  },
+  {
+   "t": 18.511,
+   "type": "waves",
+   "dur": 3.2,
+   "gain": 0.6
+  },
+  {
+   "t": 19.791,
+   "type": "riser",
+   "dur": 1.2
+  },
+  {
+   "t": 22.491,
+   "type": "sparkle"
+  },
+  {
+   "t": 24.168,
+   "type": "slide"
+  },
+  {
+   "t": 25.628,
+   "type": "sparkle"
+  },
+  {
+   "t": 26.928,
+   "type": "whoosh"
+  },
+  {
+   "t": 29.448,
+   "type": "riser",
+   "dur": 1.3800000000000026
+  },
+  {
+   "t": 30.828,
+   "type": "whoosh"
+  },
+  {
+   "t": 32.068,
+   "type": "swell"
+  },
+  {
+   "t": 32.168,
+   "type": "sparkle"
+  },
+  {
+   "t": 33.623,
+   "type": "whoosh"
+  },
+  {
+   "t": 34.683,
+   "type": "sparkle"
+  },
+  {
+   "t": 34.733,
+   "type": "swell"
+  },
+  {
+   "t": 35.033,
+   "type": "pop"
+  },
+  {
+   "t": 37.283,
+   "type": "slam"
+  },
+  {
+   "t": 39.297,
+   "type": "whoosh"
+  },
+  {
+   "t": 40.297,
+   "type": "thud"
+  },
+  {
+   "t": 40.847,
+   "type": "slam"
+  },
+  {
+   "t": 42.047,
+   "type": "tock"
+  },
+  {
+   "t": 44.657,
+   "type": "tock"
+  },
+  {
+   "t": 45.057,
+   "type": "tock"
+  },
+  {
+   "t": 45.457,
+   "type": "tock"
+  },
+  {
+   "t": 45.857,
+   "type": "tock"
+  },
+  {
+   "t": 42.547,
+   "type": "pop"
+  },
+  {
+   "t": 45.357,
+   "type": "pop"
+  },
+  {
+   "t": 46.947,
+   "type": "pop"
+  },
+  {
+   "t": 47.467,
+   "type": "pop"
+  },
+  {
+   "t": 50.807,
+   "type": "slam"
+  },
+  {
+   "t": 52.601,
+   "type": "whoosh"
+  }
+ ]
+}

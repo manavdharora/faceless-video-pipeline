@@ -1,0 +1,13 @@
+target: {"name": "reference", "f0_med": 163.9, "f0_med_st": 8.56, "f0_range": 10.0, "f0_sd": 3.2, "tilt": -22.2, "bw": 15628, "rate": 5.39, "note": "f0 level/rate/tilt measured on the video + clean preview; range/sd uncertain under the music bed"}
+{"name": "d4_s2", "f0_med": 164.9, "f0_med_st": 8.66, "f0_range": 10.31, "f0_sd": 3.66, "tilt": -26.1, "bw": 18465, "rate": 6.56, "dist": 3.8}
+{"name": "d5_s1", "f0_med": 177.2, "f0_med_st": 9.91, "f0_range": 9.59, "f0_sd": 3.71, "tilt": -22.3, "bw": 19498, "rate": 6.89, "dist": 4.82}
+{"name": "d1_s1", "f0_med": 163.0, "f0_med_st": 8.46, "f0_range": 12.95, "f0_sd": 4.83, "tilt": -28.1, "bw": 18174, "rate": 6.47, "dist": 5.75}
+{"name": "d5_s2", "f0_med": 158.3, "f0_med_st": 7.96, "f0_range": 10.3, "f0_sd": 3.86, "tilt": -25.9, "bw": 17808, "rate": 7.46, "dist": 6.17}
+{"name": "d4_s1", "f0_med": 173.7, "f0_med_st": 9.56, "f0_range": 8.79, "f0_sd": 2.78, "tilt": -26.1, "bw": 19444, "rate": 7.22, "dist": 6.31}
+{"name": "d2_s1", "f0_med": 226.5, "f0_med_st": 14.16, "f0_range": 11.25, "f0_sd": 3.27, "tilt": -29.5, "bw": 18594, "rate": 5.91, "dist": 8.94}
+{"name": "d3_s2", "f0_med": 151.2, "f0_med_st": 7.16, "f0_range": 12.75, "f0_sd": 4.51, "tilt": -29.6, "bw": 17797, "rate": 7.4, "dist": 9.02}
+{"name": "d1_s2", "f0_med": 120.3, "f0_med_st": 3.21, "f0_range": 9.08, "f0_sd": 2.7, "tilt": -25.8, "bw": 16064, "rate": 6.58, "dist": 9.25}
+{"name": "d2_s2", "f0_med": 139.4, "f0_med_st": 5.76, "f0_range": 11.5, "f0_sd": 3.63, "tilt": -32.1, "bw": 18755, "rate": 7.33, "dist": 9.94}
+{"name": "d6_s1", "f0_med": 222.0, "f0_med_st": 13.81, "f0_range": 5.87, "f0_sd": 2.26, "tilt": -20.9, "bw": 19455, "rate": 6.82, "dist": 10.44}
+{"name": "d6_s2", "f0_med": 124.2, "f0_med_st": 3.76, "f0_range": 13.31, "f0_sd": 3.78, "tilt": -22.8, "bw": 19703, "rate": 7.73, "dist": 11.14}
+{"name": "d3_s1", "f0_med": 208.9, "f0_med_st": 12.76, "f0_range": 7.1, "f0_sd": 2.04, "tilt": -29.0, "bw": 18249, "rate": 7.39, "dist": 11.61}

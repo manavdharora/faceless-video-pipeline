@@ -1,0 +1,129 @@
+{
+ "title": "GTA 6 aaj raat: story se pehle ye 5 cheezein karo",
+ "brand": "Tech ki Tapri",
+ "lang": "hi",
+ "pillar": "gaming",
+ "captions_script": "latin-hinglish",
+ "voice": "VoxCPM2 voice D (design_3) + post chain",
+ "music": "audio/hype_mumbai.mp3",
+ "jingle": "",
+ "jingle_start": 5.4,
+ "music_start": 0.0,
+ "music_level": -13,
+ "tempo": 1.07,
+ "sources": [
+  "GTA VI unlocks 12 AM IST 19 Nov 2026; PS5, Xbox Series X/S (Wikipedia).",
+  "Robberies of establishments; can start on their own while exploring, not only in missions (Wikipedia; GTA Wiki).",
+  "Up to six wanted stars; police note clothes, masks and getaway car; changing car or clothes out of sight lets the manhunt fizzle (Red Bull).",
+  "Two leads Jason and Lucia; swap to Lucia in the passenger seat to scroll the phone; social media app in the phone (Wikipedia; Dazed).",
+  "Grassrivers region (Wikipedia); RDR2-style wildlife checklist (Red Bull).",
+  "Car races and dirt-bike races (Red Bull).",
+  "Footage: official Rockstar trailers (Trailer 1, Trailer 2, Launch Trailer), cut to 9:16 in media/.",
+  "Song not in the render: 'NORTHSIDE' by vichaar, Eyepatch & Abhin Pandita, credited in the description and pinned comment."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "tag": "GTA 6 TONIGHT",
+   "pose": "point",
+   "text": "जीटीए सिक्स आज रात रिलीज़ हो रहा है, पर स्टोरी बाद में खेलना। पहले ये पाँच चीज़ें करो।",
+   "caps": "*GTA 6 aaj raat | release ho raha hai, | par *story baad mein khelna. | Pehle ye 5 cheezein karo.",
+   "clips": [
+    "neon.mp4",
+    "club.mp4"
+   ]
+  },
+  {
+   "key": "rob",
+   "tag": "#1 · ROBBERY",
+   "pose": "thumbs",
+   "text": "एक: लूसिया के साथ कोई दुकान लूट लो। मिशन का इंतज़ार मत करना, रॉबरी तो घूमते घूमते भी शुरू हो जाती है।",
+   "caps": "1: Lucia ke saath | koi *dukaan loot lo. | Mission ka intezaar mat karna, | *robbery to ghoomte ghoomte bhi | shuru ho jaati hai.",
+   "clips": [
+    "rob.mp4",
+    "robguns.mp4"
+   ]
+  },
+  {
+   "key": "stars",
+   "tag": "#2 · 6 STARS",
+   "pose": "explain",
+   "text": "दो: वांटेड लेवल छह स्टार तक पहुँचाओ। पुलिस को मास्क और गाड़ी याद रहेगी, तो छुपकर दोनों बदल लो।",
+   "caps": "2: wanted level | *6 star tak pahunchao. | Police ko mask aur gaadi | yaad rahegi, | to chhupkar | dono *badal lo.",
+   "clips": [
+    "chase.mp4",
+    "robguns.mp4"
+   ]
+  },
+  {
+   "key": "switch",
+   "tag": "#3 · SWITCH TO LUCIA",
+   "pose": "shrug",
+   "text": "तीन: जेसन गाड़ी चला रहा हो, तो बगल में बैठी लूसिया पे स्विच करो और उसकी फ़ीड स्क्रॉल करो।",
+   "caps": "3: Jason gaadi | chala raha ho, | to bagal mein baithi | *Lucia pe switch karo | aur uski *feed scroll karo.",
+   "clips": [
+    "drive.mp4",
+    "feed.mp4"
+   ]
+  },
+  {
+   "key": "wildlife",
+   "tag": "#4 · WILDLIFE",
+   "pose": "chai",
+   "text": "चार: ग्रासरिवर्स के दलदल की तरफ़ निकलो। गेम में आरडीआर टू जैसी वाइल्डलाइफ़ चेकलिस्ट है, फ़्लेमिंगो से शुरू करो।",
+   "caps": "4: *Grassrivers ke | daldal ki taraf niklo. | Game mein RDR 2 jaisi | wildlife checklist hai, | *flamingo se shuru karo.",
+   "clips": [
+    "flamingo.mp4"
+   ]
+  },
+  {
+   "key": "dirtbike",
+   "tag": "#5 · DIRT BIKE RACE",
+   "pose": "thumbs",
+   "text": "पाँच: डर्ट बाइक उठाओ और रेस में उतरो। व्हीली मारते हुए पूरी गैंग को पीछे छोड़ दो।",
+   "caps": "5: *dirt bike uthao | aur race mein utro. | *Wheelie maarte hue | poori gang ko | peeche chhod do.",
+   "clips": [
+    "bikes.mp4",
+    "bike.mp4"
+   ]
+  },
+  {
+   "key": "cta",
+   "tag": "TUM KYA KAROGE?",
+   "pose": "wave",
+   "text": "तुम सबसे पहले क्या करोगे? कमेंट में नंबर लिखकर बताओ।",
+   "caps": "Tum *sabse pehle | kya karoge? | Comment mein *number | likhkar batao.",
+   "clips": [
+    "couple.mp4"
+   ]
+  },
+  {
+   "key": "outro",
+   "text": "और जाते जाते, आज का कोडिंग साउंडट्रैक है मेरे फ़ेवरेट विचार का नॉर्थसाइड, साथ में आईपैच और अभिन पंडिता। विचार की कलम और आईपैच की जैज़ वाली बीट, दोनों कमाल हैं। लूप पे लगाओ और गेम डाउनलोड होने तक कोड करो।",
+   "caps": "Aur jaate jaate, | aaj ka coding *soundtrack hai | mere favourite *vichaar ka | *NORTHSIDE, | saath mein Eyepatch | aur Abhin Pandita. | vichaar ki kalam | aur Eyepatch ki | *jazz waali beat, | dono kamaal hain. | Loop pe lagao | aur game download hone tak | code karo.",
+   "tag": "CODING SOUNDTRACK",
+   "pose": "chai",
+   "clips": [
+    "neon"
+   ]
+  }
+ ],
+ "meta_draft": {
+  "yt_title": "GTA 6 aaj raat: story se pehle ye 5 cheezein karo 🎮 #shorts",
+  "pinned_comment": "Tum sabse pehle kya karoge? 1 se 5 tak number likho 👇\nAaj ka coding soundtrack: NORTHSIDE by vichaar, Eyepatch & Abhin Pandita 🎧",
+  "ig_caption": "GTA 6 aaj raat 12 baje khul raha hai 🎮\nStory baad mein, pehle ye 5 kaam.\nTum sabse pehle kya karoge? Number comment karo 👇\n🎧 NORTHSIDE by vichaar, Eyepatch & Abhin Pandita\n#gta6 #gaming #techkitapri",
+  "song_line": "omitted from the voice track (would delay the closing question); credited in pinned comment and description"
+ },
+ "end_card": false,
+ "outro_song": {
+  "file": "audio/northside_0-40.wav",
+  "drop": 26.4,
+  "lead": 0.6,
+  "under_db": -12,
+  "after": 4.2,
+  "title": "NORTHSIDE",
+  "artists": "vichaar · EYEPATCH · Abhin Pandita",
+  "credit": "NORTHSIDE – vichaar, EYEPATCH, Abhin Pandita (VVVV Vol. 2, Mass Appeal India)"
+ },
+ "tail": 4.6
+}

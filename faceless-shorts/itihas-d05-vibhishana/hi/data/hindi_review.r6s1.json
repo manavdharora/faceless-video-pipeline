@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.43,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Missing 'कि' after 'कहा' makes the direct speech transition sound like a comma-spliced English script rather than spoken narration.",
+   "rewrite": "विभीषण ने रावण से कहा कि सीता जी को लौटा दीजिए। इस पर रावण बोला, धिक्कार है तुझ पर, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'कड़वी बातें सुनाता है' is an unnatural literal calque of 'harsh words' (better: 'खरी-खोटी सुनाता है'), and 'आकाश में उड़ जाते हैं' sounds awkward for an epic flight.",
+   "rewrite": "वाल्मीकि रामायण में रावण सिर्फ़ खरी-खोटी सुनाता है, लात मारने का तो कोई ज़िक्र ही नहीं है। फिर विभीषण गदा उठाकर अपने चार साथियों के साथ आकाश में उड़ चलते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "Clumsy repetitive translation of 'come from' ('बात आई... बात आई') and a severe pronoun/honorific clash using 'उनके' for Ravan right after the non-honorific 'मारता है'.",
+   "rewrite": "तो फिर ये लात वाली बात आई कहाँ से? यह प्रसंग सोलहवीं सदी के रामचरितमानस से आता है। उसमें रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उसके चरण छूते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Stiff, academic translation of 'standard Valmiki' as 'प्रचलित वाल्मीकि रामायण' (storytellers say 'मूल वाल्मीकि रामायण').",
+   "rewrite": "वैसे अनुवादक ग्रिफ़िथ के मुताबिक वाल्मीकि रामायण के एक पुराने बांग्ला संस्करण में लात का ज़िक्र मिलता है। लेकिन मूल वाल्मीकि रामायण में विभीषण अपनी मर्ज़ी से लंका छोड़ते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "'राजा बना दिया था' is a simplistic translation of 'crowned him'; in storytelling and epic context, 'राजा घोषित कर दिया था' sounds far more natural.",
+   "rewrite": "और सबसे दिलचस्प बात तो ये है कि श्रीराम ने उन्हें युद्ध से पहले ही लंका का राजा घोषित कर दिया था।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

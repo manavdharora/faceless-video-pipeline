@@ -1,0 +1,22 @@
+{
+ "brand": "My Channel",
+ "tagline": "What the channel is about, in one line.",
+ "channels": [
+  { "id": "yt-hi", "platform": "youtube", "lang": "hi", "name": "My Channel Hindi", "handle": "@yourhandle", "url": "https://www.youtube.com/@yourhandle", "status": "live", "upload": "https://studio.youtube.com", "checklist": ["Phone verified", "2-step verification on", "Upload defaults set", "Profile picture, banner, watermark"] },
+  { "id": "ig", "platform": "instagram", "lang": "hi", "name": "My Channel (Instagram)", "handle": "yourhandle", "url": "https://www.instagram.com/yourhandle/", "status": "live", "upload": "https://business.facebook.com/latest/content_calendar", "checklist": ["Creator account", "2-factor on", "Bio and YouTube link"] }
+ ],
+ "utilities": [
+  { "name": "Kaggle GPU quota", "url": "https://www.kaggle.com/settings" },
+  { "name": "YouTube Studio", "url": "https://studio.youtube.com" }
+ ],
+ "audioRoots": [],
+ "publish": {
+  "aiLine": { "en": "Narrated with an AI voice. Original animation.", "hi": "AI आवाज़ में वर्णन। मौलिक एनिमेशन।" },
+  "filmLine": { "en": "Fan-made; not affiliated with any film.", "hi": "प्रशंसकों द्वारा निर्मित; किसी फ़िल्म से संबद्ध नहीं।" },
+  "hashtags": { "en": ["#shorts"], "hi": ["#shorts"] },
+  "checklist": {
+   "youtube": ["Audience: not made for kids", "Altered or synthetic content: Yes (AI narrator)", "Category and language set"],
+   "instagram": ["Same MP4, no watermark", "Pick a cover frame", "AI info label ON"]
+  }
+ }
+}

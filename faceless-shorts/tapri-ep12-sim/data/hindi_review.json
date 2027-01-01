@@ -1,0 +1,56 @@
+{
+ "model": "gemini-4-hydrogen",
+ "mean": 4.38,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Slightly clipped hook ('बंद?' instead of 'बंद हो जाएगा?') and unnecessary hyphen in 'एक-जनवरी'.",
+   "rewrite": "फ़ोन से सिम निकाली, तो क्या व्हाट्सऐप भी बंद हो जाएगा? एक जनवरी से सरकार का नया नियम आ रहा है, और ये सिर्फ़ व्हाट्सऐप के लिए नहीं है।"
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 4,
+   "problem": "Slightly telegraphic opening ('वजह है फ्रॉड').",
+   "rewrite": "इसकी वजह है फ्रॉड। ठग सिम से अकाउंट बनाते हैं, फिर सिम निकालकर लोगों को लूटते हैं, और पकड़ में नहीं आते।"
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "'थोड़ी पाबंदी' sounds slightly unnatural in singular; plural 'कुछ पाबंदियाँ' sounds more natural in speech.",
+   "rewrite": "पर घबराओ मत, पुराना अकाउंट एकदम से बंद नहीं होगा। सिम नहीं मिली तो पहले नोटिफ़िकेशन आएगा, फिर कुछ पाबंदियाँ लग सकती हैं, और आख़िर में लॉगआउट हो सकता है।"
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "Unnatural hyphen in 'एक-जनवरी' and slightly stiff word order.",
+   "rewrite": "हाँ, एक जनवरी से नया अकाउंट बिना सिम के नहीं बनेगा। और लैपटॉप पर व्हाट्सऐप वेब चलता रहेगा।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 4,
+   "problem": "'सिम अपने फ़ोन में' feels slightly off without a subject; 'सिम तुम्हारे फ़ोन में' fits the तुम register better.",
+   "rewrite": "और आज का कोडिंग साउंडट्रैक है, वासु-कैंठ और अंश-फ़ॉर-श्योर का आई-मस्ट-नो। सिम तुम्हारे फ़ोन में है या नहीं? आई-मस्ट-नो!"
+  }
+ ]
+}

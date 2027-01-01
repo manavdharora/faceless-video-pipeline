@@ -1,0 +1,63 @@
+{
+ "brand": "Itihas Untold",
+ "series": "VALMIKI CHECK · DAY 6",
+ "captions_script": "latin",
+ "music": "../audio/bed_a.mp3",
+ "music_level": -15,
+ "tempo": 1.0,
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda 1.48.29-32 (Gita Press; Critical Edition 1.47.29-30): Gautama curses Ahalya to live many thousands of years in the hermitage, unseen by all beings, living on air, without food, lying on ash, until Rama comes. No word for stone.",
+  "Bala Kanda 1.49.14: she appears 'like a blazing flame veiled by smoke' (धूमेनाभिपरीताङ्गीं दीप्तामग्निशिखामिव). 1.49.17: 'राघवौ तु ततस्तस्याः पादौ जगृहतुर्मुदा' (the two Raghavas gladly took hold of her feet).",
+  "Kalidasa, Raghuvamsha 11.34 (c. 4th-5th c. CE): 'गौतमवधूः शिलामयी', freed by the dust of Rama's feet. Earliest datable stone. Then Kamban (12th c.), Adhyatma Ramayana (c. 14th-15th c.), Tulsidas Ramcharitmanas Bal Kand Doha 210 ('गौतम नारि श्राप बस उपल देह धरि धीर').",
+  "Ramanand Sagar's Ramayan (1987), Episode 5 (Tilak official synopsis): Ahalya as a stone, freed by the touch of Rama's feet.",
+  "Research: faceless-shorts/research/2026-11-28-itihas-d06-ahalya-research.md (two sources per claim; verse numbers to re-check on IIT Kanpur)."
+ ],
+ "title": "Valmiki Check #6: Ahalya ke charan kisne chhue?",
+ "lang": "hi",
+ "voice": "svara-tts voiceclone (narrator_hi ref)",
+ "header": "चरण किसने छुए?",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "टीवी वाली रामायण में श्रीराम का पैर लगते ही पत्थर अहिल्या बन जाता है। पर वाल्मीकि रामायण में तो बिल्कुल उल्टा है, श्रीराम और लक्ष्मण ख़ुद अहिल्या के चरण छूते हैं!",
+   "caps": "TV waali Ramayan mein | Shriram ka pair lagte hi | *patthar *Ahilya ban jaata hai. | Par Valmiki Ramayan mein toh | ^bilkul ^ulta hai, | Shriram aur Lakshman | khud Ahilya ke | ^charan chhoote hain!"
+  },
+  {
+   "key": "curse",
+   "text": "वाल्मीकि रामायण में गौतम ऋषि अहिल्या को शाप देते हैं कि तुम हज़ारों साल यहीं हवा के सहारे, राख में पड़ी रहोगी और किसी को दिखाई नहीं दोगी।",
+   "caps": "Valmiki Ramayan mein | *Gautam rishi Ahilya ko | *shaap dete hain ki | tum hazaaron saal yahin | *hawa ke sahaare, | raakh mein padi rahogi | aur kisi ko | ^dikhaai nahi dogi."
+  },
+  {
+   "key": "unseen",
+   "text": "यानी शाप पत्थर बनने का नहीं, अदृश्य होने का था।",
+   "caps": "Yaani shaap | *patthar banne ka nahi, | ^adrishya hone ka tha."
+  },
+  {
+   "key": "arrive",
+   "text": "फिर श्रीराम आश्रम पहुँचते हैं, तो अहिल्या धुएँ से घिरी आग की लौ जैसी नज़र आती हैं।",
+   "caps": "Phir Shriram | aashram pahunchte hain, | toh Ahilya | *dhuen se ghiri | aag ki *lau jaisi | nazar aati hain."
+  },
+  {
+   "key": "feet",
+   "text": "दोनों भाई आगे बढ़कर उनके चरण छूते हैं। पैर लगने वाली बात तो वाल्मीकि रामायण में है ही नहीं।",
+   "caps": "Dono bhai aage badhkar | unke *charan chhoote hain. | Pair lagne waali baat toh | Valmiki Ramayan mein | ^hai ^hi ^nahi."
+  },
+  {
+   "key": "stone",
+   "text": "तो पत्थर आया कहाँ से? इसका सबसे पुराना ज़िक्र हमें क़रीब पंद्रह सौ साल पहले, कालिदास के रघुवंश में मिलता है।",
+   "caps": "Toh patthar aaya kahan se? | Iska sabse purana zikr | humein kareeb pandrah sau saal pehle, | *Kalidas ke *Raghuvansh mein | milta hai."
+  },
+  {
+   "key": "cta",
+   "text": "तुमने कौन-सी कहानी सुनी है? कमेंट करके बताओ, फिर मिलते हैं कल, अगले वाल्मीकि चेक में!",
+   "caps": "Tumne kaun-si | kahani suni hai? | Comment karke batao, | phir milte hain kal, | agle ^Valmiki ^Check mein!"
+  }
+ ],
+ "stretch": false,
+ "ceiling": false,
+ "pitch_weight": 0.25,
+ "utmos_weight": 3.0,
+ "tail": 1.0,
+ "spk_target": 0.66,
+ "spk_weight": 10.0
+}

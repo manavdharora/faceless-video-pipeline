@@ -1,0 +1,548 @@
+{
+ "title": "Itihas Untold long-form #4 (en): Markandeya",
+ "lang": "en",
+ "space": "forest",
+ "speakers": {
+  "narrator": "narrator_en"
+ },
+ "segments": [
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "The universe has ended. No earth. No sky. No gods. Only black water, in every direction.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "And one old man is still alive in it.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "He has been drifting so long that he has stopped looking for land.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "Then he sees a tree. And on its branch, a child, who looks at him and says: you must be tired. Come, rest inside me.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "hook",
+   "text": "This is in the Mahabharata. And what he finds inside that child is the strangest picture of the universe I have ever read.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "The old man is the sage Markandeya. He is telling this to Yudhishthira, in the forest, during the exile.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "And he tells it like a witness.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "First, he says, the rain stops. For years. The weak die in their thousands.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "Then seven suns appear in the sky. They drink the rivers.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "They drink the sea. Whatever is left, wet or dry, turns to ash.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "Then comes the fire. It burns through the ground, and keeps going down, until even the gods are afraid.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "And then, clouds. Like herds of elephants, he says, wearing garlands of lightning.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "Blue ones, yellow ones, some the colour of a crow's egg.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "It rains for twelve years. The mountains break. The earth sinks.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "Now, a careful word. NASA also says our Sun is slowly getting brighter, and that in about two billion years, Earth's oceans will start to evaporate.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "That doesn't mean the Mahabharata had a telescope. One is a story, the other is a measurement.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "one_how_it_ends",
+   "text": "But both of them looked at the thing that gives us life, and saw what ends it.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "So everything is gone. And Markandeya is not.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "He wanders over the water, and says the thing nobody else in this story gets to say. I alone was left.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "He finds no shore. No place to rest. And then, that enormous banyan tree, standing in the middle of nothing.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "On a branch, on a small bed, sits a boy, glowing.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "And here is what I love. Markandeya knows the past, the present and the future.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "He says so himself. And he still can't work out who this child is.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "The boy speaks first.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.45
+  },
+  {
+   "spk": "child",
+   "sec": "two_the_child_on_the_tree",
+   "text": "I know you're tired. Rest inside my body, for as long as you like.",
+   "style": "child",
+   "pause": 0.9
+  },
+  {
+   "spk": "narrator",
+   "sec": "two_the_child_on_the_tree",
+   "text": "Then he opens his mouth. And Markandeya can't stop himself from going in.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "He expects darkness. He finds the Ganga.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "And the Yamuna. And the Godavari, and the Kaveri. He names river after river, like a man reading out the names of people he thought were dead.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "There is the ocean, with its sharks. There are the Himalayas.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "Cities. Forests. Lions. Farmers in their fields. The Sun and the Moon, both shining.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "Everything that was destroyed outside is safe in here.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "So he walks. He eats fruit, and he walks. For centuries, he says.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "And he never finds the end of the child's body.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "If this feels familiar, there's a reason. In the Bhagavata Purana, Yashoda asks little Krishna to open his mouth, to check if he's been eating mud.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "She sees the same thing. Mountains, oceans, the Moon and the stars.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "three_the_world_inside",
+   "text": "Finally Markandeya gives up, and asks for shelter. And a gust of wind throws him out, back onto the dark water, in front of the smiling boy.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "Who are you, he asks. And why are you sitting here, with the universe inside you?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "The boy says,",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.45
+  },
+  {
+   "spk": "child",
+   "sec": "four_how_long_is_a_night",
+   "text": "I am Narayana. While Brahma sleeps, I stay here, as a child, though I am old. When he wakes, I will make it all again.",
+   "style": "child",
+   "pause": 0.9
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "So how long does Brahma sleep?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "The Gita gives the measure. A thousand ages make his day, and a thousand make his night.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "By the Puranas' count, that's four point three two billion years. Each.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "You may have heard that this is almost the age of the Earth, about four and a half billion.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "That's true, and it's a lovely coincidence. But the Puranas got there by multiplying ages, not by studying rocks.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "Still, think about that. Someone was comfortable counting in billions.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "And there's a king in the Puranas who learned this the hard way.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "Kakudmi went to Brahma's court to ask who his daughter should marry.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "A song was playing, so he waited for it to finish.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "Brahma laughed. While you were listening, he said, twenty-seven cycles of ages have gone by.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "four_how_long_is_a_night",
+   "text": "Everyone on your list is dead. So are their grandchildren.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "Now, a part you may not have heard. There is a second version of Markandeya's story, and it ends differently.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "In the Bhagavata Purana, he drifts for millions of years. He finds the child.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "The child breathes in, and pulls him inside, like a mosquito.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "The child breathes out, and he's back in the water.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "He rushes forward to hold him. And the child disappears.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "So does the tree. So does the water.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "Markandeya is sitting in his own ashram, by his own river.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "No time has passed at all.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "So which is it? In one book, he survived the end of the world.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "In the other, he was shown it, in an instant.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "five_the_other_ending",
+   "text": "Two books. One child. Two very different endings.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "And that same Bhagavata goes one step further. It says our universe isn't the only one.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "There are countless universes, it says, each inside its own shell, drifting through the infinite like specks of dust in the sky.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "Is that the multiverse of modern physics? No. That's a different idea, and even physicists don't agree on it.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "But someone, centuries ago, looked at everything there is, and thought: maybe this is just one speck.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "So who made it all? One of the oldest answers is my favourite.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "A hymn in the Rigveda asks where creation came from. And it ends like this.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "six_one_of_many",
+   "text": "The one who watches over it from the highest heaven, he knows. Or perhaps, he doesn't.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 1.3
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "Now come back to the forest. Markandeya has finished his story.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "Yudhishthira is listening. So are his brothers. And so is a relative, who has come to visit.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "And Markandeya turns to him.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "That boy on the tree, he says. The one who had the universe inside him.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "That was him. Sitting right there.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "It was Krishna.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "So I'll leave you with the question the two books leave us with.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.35
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "Did Markandeya really live through the end of the universe? Or was he shown it, in a single breath?",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction",
+   "pause": 0.7
+  },
+  {
+   "spk": "narrator",
+   "sec": "the_last_line",
+   "text": "Tell me in the comments. One, he lived it. Two, he was shown it.",
+   "style": "warm, curious documentary storyteller, measured pace, clear diction"
+  }
+ ]
+}

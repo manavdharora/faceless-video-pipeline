@@ -1,0 +1,300 @@
+{
+ "duration": 60.201,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "tap",
+   "gain": 0.3,
+   "start": 0.0879,
+   "peak": 0.0121,
+   "peak_at": 0.1
+  },
+  {
+   "t": 0.62,
+   "type": "pop",
+   "gain": 0.35,
+   "start": 0.6093,
+   "peak": 0.0107,
+   "peak_at": 0.62
+  },
+  {
+   "t": 1.56,
+   "type": "swipe",
+   "gain": 0.35,
+   "start": 1.3796,
+   "peak": 0.097,
+   "peak_at": 1.4767
+  },
+  {
+   "t": 2.88,
+   "type": "tock",
+   "gain": 0.3,
+   "start": 2.8698,
+   "peak": 0.0102,
+   "peak_at": 2.88
+  },
+  {
+   "t": 4,
+   "type": "thud",
+   "gain": 0.5,
+   "start": 3.9831,
+   "peak": 0.0169,
+   "peak_at": 4.0
+  },
+  {
+   "t": 6.52,
+   "type": "tock",
+   "gain": 0.35,
+   "start": 6.5098,
+   "peak": 0.0102,
+   "peak_at": 6.52
+  },
+  {
+   "t": 6.69,
+   "type": "ding",
+   "gain": 0.4,
+   "start": 6.6658,
+   "peak": 0.0242,
+   "peak_at": 6.69
+  },
+  {
+   "t": 8.596,
+   "type": "whoosh",
+   "gain": 0.45,
+   "ev": "cut",
+   "start": 8.4703,
+   "peak": 0.0424,
+   "peak_at": 8.5127
+  },
+  {
+   "t": 10.876,
+   "type": "tap",
+   "gain": 0.35,
+   "start": 10.8639,
+   "peak": 0.0121,
+   "peak_at": 10.876
+  },
+  {
+   "t": 12.396,
+   "type": "pop",
+   "gain": 0.45,
+   "start": 12.3853,
+   "peak": 0.0107,
+   "peak_at": 12.396
+  },
+  {
+   "t": 15.436,
+   "type": "slam",
+   "gain": 0.4,
+   "start": 15.2414,
+   "peak": 0.1946,
+   "peak_at": 15.436
+  },
+  {
+   "t": 16.394,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut",
+   "start": 16.3838,
+   "peak": 0.0102,
+   "peak_at": 16.394
+  },
+  {
+   "t": 19.014,
+   "type": "pop",
+   "gain": 0.4,
+   "start": 19.0033,
+   "peak": 0.0107,
+   "peak_at": 19.014
+  },
+  {
+   "t": 20.694,
+   "type": "tap",
+   "gain": 0.35,
+   "start": 20.6819,
+   "peak": 0.0121,
+   "peak_at": 20.694
+  },
+  {
+   "t": 21.454,
+   "type": "tock",
+   "gain": 0.3,
+   "start": 21.4438,
+   "peak": 0.0102,
+   "peak_at": 21.454
+  },
+  {
+   "t": 22.414,
+   "type": "ding",
+   "gain": 0.35,
+   "start": 22.3898,
+   "peak": 0.0242,
+   "peak_at": 22.414
+  },
+  {
+   "t": 23.8,
+   "type": "slam",
+   "gain": 0.45,
+   "start": 23.6054,
+   "peak": 0.1946,
+   "peak_at": 23.8
+  },
+  {
+   "t": 27.58,
+   "type": "tap",
+   "gain": 0.35,
+   "start": 27.5679,
+   "peak": 0.0121,
+   "peak_at": 27.58
+  },
+  {
+   "t": 28.82,
+   "type": "ding",
+   "gain": 0.35,
+   "start": 28.7958,
+   "peak": 0.0242,
+   "peak_at": 28.82
+  },
+  {
+   "t": 29.188,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut",
+   "start": 29.1778,
+   "peak": 0.0102,
+   "peak_at": 29.188
+  },
+  {
+   "t": 31.208,
+   "type": "coin",
+   "gain": 0.4,
+   "start": 31.1272,
+   "peak": 0.0808,
+   "peak_at": 31.208
+  },
+  {
+   "t": 34.188,
+   "type": "tap",
+   "gain": 0.35,
+   "start": 34.1759,
+   "peak": 0.0121,
+   "peak_at": 34.188
+  },
+  {
+   "t": 34.523,
+   "type": "whoosh",
+   "gain": 0.45,
+   "ev": "cut",
+   "start": 34.3973,
+   "peak": 0.0424,
+   "peak_at": 34.4397
+  },
+  {
+   "t": 36.123,
+   "type": "pop",
+   "gain": 0.4,
+   "start": 36.1123,
+   "peak": 0.0107,
+   "peak_at": 36.123
+  },
+  {
+   "t": 36.833,
+   "type": "plop",
+   "gain": 0.35,
+   "start": 36.8161,
+   "peak": 0.0169,
+   "peak_at": 36.833
+  },
+  {
+   "t": 38.196,
+   "type": "tap",
+   "gain": 0.3,
+   "start": 38.1839,
+   "peak": 0.0121,
+   "peak_at": 38.196
+  },
+  {
+   "t": 38.887,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut",
+   "start": 38.8768,
+   "peak": 0.0102,
+   "peak_at": 38.887
+  },
+  {
+   "t": 42.187,
+   "type": "pop",
+   "gain": 0.4,
+   "start": 42.1763,
+   "peak": 0.0107,
+   "peak_at": 42.187
+  },
+  {
+   "t": 42.687,
+   "type": "tap",
+   "gain": 0.35,
+   "start": 42.6749,
+   "peak": 0.0121,
+   "peak_at": 42.687
+  },
+  {
+   "t": 44.507,
+   "type": "ding",
+   "gain": 0.35,
+   "start": 44.4828,
+   "peak": 0.0242,
+   "peak_at": 44.507
+  },
+  {
+   "t": 45.521,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut",
+   "start": 45.5108,
+   "peak": 0.0102,
+   "peak_at": 45.521
+  },
+  {
+   "t": 46.501,
+   "type": "swipe",
+   "gain": 0.35,
+   "start": 46.3206,
+   "peak": 0.097,
+   "peak_at": 46.4177
+  },
+  {
+   "t": 48.601,
+   "type": "pop",
+   "gain": 0.35,
+   "start": 48.5903,
+   "peak": 0.0107,
+   "peak_at": 48.601
+  },
+  {
+   "t": 49.571,
+   "type": "tock",
+   "gain": 0.3,
+   "start": 49.5608,
+   "peak": 0.0102,
+   "peak_at": 49.571
+  }
+ ],
+ "dropped": [
+  [
+   22.48,
+   "whoosh",
+   "> 2 whoosh-like in 30 s"
+  ],
+  [
+   35.623,
+   "tap",
+   "same SFX within 1.5 s"
+  ],
+  [
+   37.514,
+   "pop",
+   "same SFX within 1.5 s"
+  ]
+ ]
+}

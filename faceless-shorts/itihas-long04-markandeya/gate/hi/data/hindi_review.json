@@ -1,0 +1,542 @@
+{
+ "model": "gemini-4-hydrogen",
+ "mean": 4.87,
+ "min": 3,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "English-style relative clause ('जो उसे देखकर कहता है') feels slightly stiff when spoken",
+   "rewrite": "तभी उसे एक पेड़ दिखता है, और उसकी डाल पर एक बच्चा बैठा होता है। वो उसे देखकर कहता है— तुम थक गए होगे, आओ, मेरे भीतर आराम कर लो।"
+  },
+  {
+   "i": 5,
+   "score": 4,
+   "problem": "Slightly clunky phrasing ('ब्रह्मांड के बारे में उससे अनोखी बात') translated from English",
+   "rewrite": "ये कहानी महाभारत की है। और उस बच्चे के भीतर जो उसे दिखा, ब्रह्मांड की उससे अनोखी तस्वीर मैंने आज तक नहीं पढ़ी।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 8,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 9,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 10,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 13,
+   "score": 4,
+   "problem": "Relative clause 'जिन्होंने' sounds slightly unnatural after 'लगते थे'; 'मानो उन्होंने' flows better",
+   "rewrite": "और फिर बादल घिरते हैं। मार्कण्डेय कहते हैं कि वो हाथियों के झुंड जैसे लगते थे, मानो उन्होंने बिजली की मालाएँ पहन रखी हों।"
+  },
+  {
+   "i": 14,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 15,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 16,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 17,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 18,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 19,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 20,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 21,
+   "score": 4,
+   "problem": "'पानी पर भटकते' sounds translated from 'wanders over the water'; 'पानी में' is natural Hindi",
+   "rewrite": "वो उस पानी में भटकते रहते हैं। और कहते हैं कि बस मैं अकेला बचा था।"
+  },
+  {
+   "i": 22,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 23,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 24,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 25,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 26,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 27,
+   "score": 4,
+   "problem": "'शरीर के भीतर' sounds slightly clinical/bookish in spoken dialogue",
+   "rewrite": "«मैं जानता हूँ कि आप थक गए हैं। मेरे शरीर में आ जाइए, और जब तक मन करे, आराम कीजिए।»"
+  },
+  {
+   "i": 28,
+   "score": 4,
+   "problem": "Unnecessary 'अपना' copied from English 'opens his mouth'",
+   "rewrite": "फिर वो मुँह खोलता है। और मार्कण्डेय चाहकर भी ख़ुद को रोक नहीं पाते।"
+  },
+  {
+   "i": 29,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 30,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 31,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 32,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 33,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 34,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 35,
+   "score": 4,
+   "problem": "Awkward tense/aspect shift between 'चलते गए' and 'खाते जाते, चलते जाते'",
+   "rewrite": "तो वो चलते रहे। फल खाते जाते, और आगे बढ़ते जाते। कई सदियाँ बीत गईं।"
+  },
+  {
+   "i": 36,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 37,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 38,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 39,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 40,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 41,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 42,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 43,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 44,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 45,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 46,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 47,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 48,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 49,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 50,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 51,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 52,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 53,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 54,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 55,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 56,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 57,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 58,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 59,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 60,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 61,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 62,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 63,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 64,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 65,
+   "score": 3,
+   "problem": "'प्रलय को जिया' is an unnatural literal translation of 'lived through the end of the world'",
+   "rewrite": "तो सच क्या है? एक ग्रंथ में उन्होंने प्रलय को झेला।"
+  },
+  {
+   "i": 66,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 67,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 68,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 69,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 70,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 71,
+   "score": 4,
+   "problem": "Bare 'अनंत में' sounds translated from 'in the infinite'; needs a noun like 'आकाश'",
+   "rewrite": "और वो सब अनंत आकाश में ऐसे घूम रहे हैं, जैसे हवा में धूल के कण।"
+  },
+  {
+   "i": 72,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 73,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 74,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 75,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 76,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 77,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 78,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 79,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 80,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 81,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 82,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 83,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 84,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 85,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 86,
+   "score": 4,
+   "problem": "'प्रलय को जिया था' sounds translated from English 'lived through'",
+   "rewrite": "क्या मार्कण्डेय ने सच में प्रलय को झेला था? या उन्हें वो सब बस एक साँस में दिखाया गया था?"
+  },
+  {
+   "i": 87,
+   "score": 4,
+   "problem": "'जिया था' without object feels unnatural here; 'झेला था' sounds more idiomatic",
+   "rewrite": "कमेंट में एक या दो लिखकर बताओ। एक, उन्होंने झेला था।"
+  },
+  {
+   "i": 88,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

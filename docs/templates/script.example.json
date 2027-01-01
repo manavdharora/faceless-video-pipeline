@@ -1,0 +1,16 @@
+{
+ "brand": "My Channel",
+ "lang": "en",
+ "voice": { "engine": "elevenlabs", "voice_id": "PUT_A_VOICE_ID_HERE", "name": "the voice you picked", "model": "eleven_v4", "stability": 0.5, "similarity": 0.75 },
+ "title": "Why is the sea salty? #shorts",
+ "header": "Salty sea",
+ "hook": "Rivers are fresh.<br><b>So why is the sea salty?</b>",
+ "sources": ["Name, page, link (opened)", "Second source"],
+ "lines": [
+  { "key": "hook", "pace": "brisk", "text": "Every river that reaches the sea is fresh. So why is the sea salty?" },
+  { "key": "turn", "pace": "normal", "text": "One idea per line, in the words you would use with a friend." },
+  { "key": "quote", "pace": "slow", "text": "Speech goes inside these marks: «like this»." },
+  { "key": "ask", "pace": "normal", "text": "End on a question people can answer in the comments." }
+ ],
+ "gaps": [0.2, 0.3, 0.3, 0.2]
+}

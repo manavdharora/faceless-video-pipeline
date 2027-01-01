@@ -1,0 +1,108 @@
+{
+ "title": "Phone mehenga kyun hua? AI ne tumhari RAM kha li",
+ "brand": "Tech ki Tapri",
+ "lang": "hi",
+ "pillar": "how tech works",
+ "captions_script": "latin-hinglish",
+ "voice": "VoxCPM2 voice D (design_3) + post chain",
+ "music": "audio/hype_mumbai.mp3",
+ "jingle": "",
+ "jingle_start": 5.4,
+ "music_start": 0.0,
+ "music_level": -13,
+ "tempo": 1.07,
+ "sources": [
+  "Samsung and Xiaomi raised prices on about 41-48 Indian variants from 15-16 Nov 2026; Samsung +3.1% to 9.5%, Xiaomi +4.3% to 18.75%; Redmi A7 Pro 5G (4+128) Rs 15,999 -> Rs 18,999 (Deccan Herald: https://www.deccanherald.com/business/samsung-xiaomi-raise-smartphone-prices-again-in-india-4219782 ; Inc42: https://inc42.com/buzz/samsung-xiaomi-models-get-costlier-by-up-to-%E2%82%B94000-in-india/).",
+  "An earlier September 2026 hike round (Deccan Herald: https://www.deccanherald.com/technology/september-2026-smartphone-price-hike-samsung-xiaomi-poco-nothing-vivo-phones-get-costlier-in-india-4138861).",
+  "Samsung, SK Hynix and Micron moved existing wafer capacity to HBM for AI servers instead of adding capacity; HBM margins about 70%+ vs 20-30% for ordinary DRAM; less LPDDR for phones (Rest of World: https://restofworld.org/2026/ai-memory-chip-explainer/ ; The Register: https://www.theregister.com/2025/11/19/commodity_memory_price_rise/ ; Android Authority: https://www.androidauthority.com/ram-shortage-prices-explained-3626017/).",
+  "Analysts expect the shortage to last at least until 2027 (Deccan Herald; Android Authority).",
+  "Song not in the topic voice track: 'Mehsoos' by Kidjaywest (beat: Stoic & pilotkid; mix/master: Push Kahlon), credited in the outro line, description and pinned comment."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "tag": "₹3,000 MEHENGA",
+   "pose": "point",
+   "text": "रेडमी का ये फ़ोन पंद्रह-हज़ार-नौ-सौ-निन्यानवे का था, अब अठारह-हज़ार-नौ-सौ-निन्यानवे का हो गया।",
+   "caps": "Redmi ka ye phone | *₹15,999 ka tha, | ab *₹18,999 ka ho gaya.",
+   "visual": "Full-bleed generic phone with a price tag that flips from ₹15,999 to ₹18,999 as the camera pushes in."
+  },
+  {
+   "key": "hike",
+   "tag": "15-16 NOV HIKE",
+   "pose": "explain",
+   "text": "पंद्रह-सोलह नवंबर से सैमसंग और शाओमी ने चालीस से ज़्यादा वेरिएंट महंगे कर दिए, कुछ तो अठारह परसेंट से ज़्यादा बढ़ गए।",
+   "caps": "15-16 November se | *Samsung aur Xiaomi ne | 40 se zyada variant | mehenge kar diye, | kuch to *18 percent | se zyada badh gaye.",
+   "visual": "Rows of generic phones whose price tags flip upward one after another, then a big '+18.75%' stamp slams in."
+  },
+  {
+   "key": "twist",
+   "tag": "WAJAH: AI",
+   "pose": "shrug",
+   "text": "पर आख़िर दाम क्यों बढ़े? क्योंकि एआई तुम्हारी रैम खा गया।",
+   "caps": "Par aakhir daam | kyun badhe? | Kyunki *AI tumhari | *RAM kha gaya.",
+   "visual": "A glowing AI chip with a mouth chomps a phone RAM stick, crumbs flying across the full frame."
+  },
+  {
+   "key": "hbm",
+   "tag": "HBM KYA HAI?",
+   "pose": "explain",
+   "text": "एआई चिप्स को चाहिए एचबीएम, यानी एक के ऊपर एक लगी मेमोरी की परतें, और इसमें आम रैम से लगभग तीन गुना ज़्यादा मुनाफ़ा है।",
+   "caps": "AI chips ko chahiye | *HBM, yaani | ek ke upar ek lagi | memory ki partein, | aur isme aam RAM se | lagbhag *teen guna | zyada munafa hai.",
+   "visual": "Memory layers drop and stack one on another beside an AI chip, then two margin bars grow: 20-30% vs 70%."
+  },
+  {
+   "key": "factory",
+   "tag": "FACTORY SWITCH",
+   "pose": "point",
+   "text": "फ़ैक्ट्रियाँ तो वही हैं, इसलिए सैमसंग, एसके हाइनिक्स और माइक्रॉन ने फ़ोन वाली रैम की प्रोडक्शन लाइनें एआई पर शिफ़्ट कर दीं।",
+   "caps": "*Factoriyan to wahi hain, | isliye Samsung, SK Hynix | aur Micron ne | phone waali RAM ki | production lines | AI par *shift kar deen.",
+   "visual": "A factory production line whose sign flips from a phone icon to a robot icon, wafers rolling off toward AI servers."
+  },
+  {
+   "key": "result",
+   "tag": "2027 TAK?",
+   "pose": "chai",
+   "text": "इसलिए फ़ोन वाली मेमोरी की कमी है और वो महंगी भी है। एनालिस्ट्स का कहना है कि ये दिक़्क़त कम से कम दो-हज़ार-सत्ताईस तक रहेगी।",
+   "caps": "Isliye phone waali memory ki | *kami hai aur wo mehengi bhi hai. | Analysts ka kehna hai ki | ye dikkat kam se kam | *2027 tak rahegi.",
+   "visual": "A wafer pie where the 'phone RAM' slice shrinks as the 'AI' slice grows, then a calendar flips to '2027?'."
+  },
+  {
+   "key": "cta",
+   "tag": "ABHI YA 2027?",
+   "pose": "wave",
+   "text": "क्या तुम नया फ़ोन अभी लोगे, या दो-हज़ार-सत्ताईस तक रुकोगे? कमेंट में बताओ।",
+   "caps": "Kya tum naya phone | *abhi loge, ya | *2027 tak rukoge? | Comment mein batao.",
+   "visual": "Split screen: a phone stamped 'ABHI' vs a calendar stamped '2027', with a bouncing comment bubble."
+  },
+  {
+   "key": "outro",
+   "tag": "CODING SOUNDTRACK",
+   "pose": "chai",
+   "text": "और जाते-जाते, आज का कोडिंग साउंडट्रैक है किड-जे-वेस्ट का महसूस, जिसकी बीट स्टोइक और पायलट-किड ने बनाई है। गाने में वो पूछते हैं, «की महसूस हुंदा»? तो रात के दो बजे कोड करते हुए तुम्हें कैसा लगता है? इसे लूप पर सुनो।",
+   "caps": "Aur jaate-jaate, | aaj ka coding soundtrack hai | *Kidjaywest ka *Mehsoos, | jiski beat Stoic | aur pilotkid ne banaayi hai. | Gaane mein wo poochhte hain, | ki mehsoos hunda? | To raat ke 2 baje | code karte hue | tumhe kaisa lagta hai? | Ise loop par suno.",
+   "visual": "Spinning record on the night chai counter with a laptop full of code at 2 AM, song title and credits on the label.",
+   "lint_ok": [
+    "yesno"
+   ]
+  }
+ ],
+ "meta_draft": {
+  "yt_title": "Phone mehenga kyun hua? AI ne tumhari RAM kha li #shorts",
+  "yt_description": "Redmi ka phone ₹15,999 se ₹18,999 ho gaya. 15-16 Nov se Samsung aur Xiaomi ne 40+ variants ke daam badhaye (Xiaomi 18.75% tak). Wajah: memory companies (Samsung, SK Hynix, Micron) ne apni factory capacity AI servers ki HBM memory pe shift kar di, kyunki usme munafa lagbhag teen guna hai. Phone wali RAM kam, daam zyada, aur analysts ke hisaab se ye kam se kam 2027 tak chalega.\n\nSources:\nDeccan Herald: https://www.deccanherald.com/business/samsung-xiaomi-raise-smartphone-prices-again-in-india-4219782\nInc42: https://inc42.com/buzz/samsung-xiaomi-models-get-costlier-by-up-to-%E2%82%B94000-in-india/\nRest of World: https://restofworld.org/2026/ai-memory-chip-explainer/\nThe Register: https://www.theregister.com/2025/11/19/commodity_memory_price_rise/\nAndroid Authority: https://www.androidauthority.com/ram-shortage-prices-explained-3626017/\n\n🎧 Coding soundtrack: Mehsoos – Kidjaywest (beat: Stoic & pilotkid; mix/master: Push Kahlon)\n\n#techkitapri #ram #smartphone #ai #shorts",
+  "pinned_comment": "Tum naya phone abhi loge ya 2027 tak rukoge? Ek word mein batao: ABHI ya 2027 👇\n🎧 Aaj ka coding soundtrack: Mehsoos – Kidjaywest (beat: Stoic & pilotkid; mix/master: Push Kahlon)",
+  "ig_caption": "Phone mehenga kyun hua? AI ne tumhari RAM kha li 📱🤖\nRedmi ₹15,999 → ₹18,999, aur ye kam se kam 2027 tak chal sakta hai.\nTum naya phone abhi loge ya 2027 tak rukoge? Comment karo 👇\n🎧 Mehsoos – Kidjaywest (beat: Stoic & pilotkid; mix/master: Push Kahlon)\n#techkitapri #ram #smartphone #ai #techhindi"
+ },
+ "end_card": false,
+ "outro_song": {
+  "file": "audio/mehsoos_0-60.wav",
+  "drop": 44.5,
+  "lead": 0.6,
+  "under_db": -12,
+  "title": "MEHSOOS",
+  "artists": "KIDJAYWEST · STOIC & PILOTKID",
+  "cover": "media/mehsoos_cover.jpg",
+  "credit": "Mehsoos – Kidjaywest (beat: Stoic & pilotkid; mix/master: Push Kahlon)"
+ },
+ "tail": 4.6
+}

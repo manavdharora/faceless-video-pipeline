@@ -1,0 +1,139 @@
+{
+ "duration": 53.038,
+ "cues": [
+  {
+   "t": 0,
+   "type": "media",
+   "file": "media/tv_sushen.mp4",
+   "from": 0,
+   "len": 5.9,
+   "db": -12
+  },
+  {
+   "t": 6.08,
+   "type": "swell",
+   "prio": 1
+  },
+  {
+   "t": 6.34,
+   "type": "slam",
+   "prio": 2
+  },
+  {
+   "t": 10.28,
+   "type": "sparkle",
+   "prio": 1
+  },
+  {
+   "t": 13.445,
+   "type": "pop"
+  },
+  {
+   "t": 15.145,
+   "type": "tock"
+  },
+  {
+   "t": 16.918,
+   "type": "whoosh",
+   "prio": 2
+  },
+  {
+   "t": 20.858,
+   "type": "thud"
+  },
+  {
+   "t": 21.864,
+   "type": "riser",
+   "dur": 0.6999999999999993
+  },
+  {
+   "t": 22.514,
+   "type": "whoosh",
+   "prio": 2
+  },
+  {
+   "t": 22.964,
+   "type": "thud",
+   "prio": 2
+  },
+  {
+   "t": 26.544,
+   "type": "pop"
+  },
+  {
+   "t": 30.184,
+   "type": "slam",
+   "prio": 1
+  },
+  {
+   "t": 32.009,
+   "type": "tock"
+  },
+  {
+   "t": 35.379,
+   "type": "swell",
+   "prio": 1
+  },
+  {
+   "t": 35.729,
+   "type": "sparkle",
+   "prio": 1
+  },
+  {
+   "t": 39.834,
+   "type": "pop"
+  },
+  {
+   "t": 43.114,
+   "type": "thud",
+   "prio": 1
+  },
+  {
+   "t": 46.174,
+   "type": "pop"
+  },
+  {
+   "t": 47.474,
+   "type": "tock"
+  },
+  {
+   "t": 50.254,
+   "type": "slam"
+  },
+  {
+   "t": 52.238,
+   "type": "slide"
+  }
+ ],
+ "budget_dropped": [
+  {
+   "t": 7.3,
+   "type": "slide",
+   "prio": 1,
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 27.444,
+   "type": "whoosh",
+   "prio": 1,
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 36.684,
+   "type": "whoosh",
+   "prio": 1,
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 30.784,
+   "type": "riser",
+   "dur": 1,
+   "why": "over 1 riser per 30 s"
+  },
+  {
+   "t": 43.904,
+   "type": "slide",
+   "why": "over 2 whoosh-like per 30 s"
+  }
+ ]
+}

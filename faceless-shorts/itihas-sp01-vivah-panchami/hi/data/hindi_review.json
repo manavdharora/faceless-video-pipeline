@@ -1,0 +1,50 @@
+{
+ "model": "gemini-4-hydrogen-high",
+ "mean": 4.71,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "'यहाँ लक्ष्मण का नाम तक नहीं है' sounds like a literal translation from English; spoken Hindi uses 'इसमें तो ... नाम तक नहीं आता'.",
+   "rewrite": "परशुराम ने राम को ललकारा, तो राम ने उनके लाए हुए विष्णु-धनुष पर भी डोरी चढ़ा दी। इसमें तो लक्ष्मण का नाम तक नहीं आता।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 4,
+   "problem": "'संवाद' feels slightly formal/bookish for a casual तुम CTA; 'किस्सा' sounds more natural in spoken storytelling.",
+   "rewrite": "तुमने कौन-सा किस्सा सुना था, सभा वाला या रास्ते वाला? कमेंट में बताओ! विवाह-पंचमी की शुभकामनाएँ!"
+  }
+ ]
+}

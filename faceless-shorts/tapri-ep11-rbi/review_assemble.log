@@ -1,0 +1,39 @@
+voice median pitch 176 Hz, ceiling +5.0 st = 235 Hz
+speaker sims for 24 takes
+UTMOS scores for 24 takes
+median chunk speed 14.18 chars/s (fast > 15.60)
+0 {'take': 'voiceD_L0_t0.wav', 'cer': 0.01, 'pitch': 0.409, 'p95_st': 4.6, 'sec': 8.48, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.095, 'score': 2.536, 'spk': 0.7946}
+0 {'take': 'voiceD_L0_t1.wav', 'cer': 0.01, 'pitch': 3.08, 'p95_st': 7.9, 'sec': 8.0, 'fast': 0.0, 'pauses': 0.0, 'utmos': 2.764, 'score': 5.704, 'spk': 0.7851}
+0 {'take': 'voiceD_L0_t2.wav', 'cer': 0.01, 'pitch': 1.932, 'p95_st': 8.3, 'sec': 9.4, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.035, 'score': 4.149, 'spk': 0.8049}
+  line 0: pitch ceiling applied to 5% of frames
+1 {'take': 'voiceD_L1_t0.wav', 'cer': 0.122, 'pitch': 1.074, 'p95_st': 6.3, 'sec': 6.88, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.376, 'score': 6.52, 'acc_pen': 3.516, 'spk': 0.8085}
+1 {'take': 'voiceD_L1_t1.wav', 'cer': 0.061, 'pitch': 0.983, 'p95_st': 5.9, 'sec': 7.68, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.271, 'score': 2.949, 'spk': 0.8364}
+1 {'take': 'voiceD_L1_t2.wav', 'cer': 0.041, 'pitch': 0.919, 'p95_st': 5.7, 'sec': 7.68, 'fast': 0.0, 'pauses': 0.0, 'utmos': 2.937, 'score': 3.346, 'spk': 0.8181}
+  line 1: pitch ceiling applied to 6% of frames
+2 {'take': 'voiceD_L2_t0.wav', 'cer': 0.036, 'pitch': 0.448, 'p95_st': 4.9, 'sec': 6.08, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.079, 'score': 2.651, 'spk': 0.8014}
+2 {'take': 'voiceD_L2_t1.wav', 'cer': 0.012, 'pitch': 0.29, 'p95_st': 4.3, 'sec': 6.08, 'fast': 0.0, 'pauses': 0.0, 'utmos': 2.994, 'score': 2.573, 'spk': 0.7548}
+2 {'take': 'voiceD_L2_t2.wav', 'cer': 0.036, 'pitch': 0.297, 'p95_st': 3.8, 'sec': 5.76, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.306, 'score': 2.16, 'spk': 0.7251}
+  line 2: slowed chunks (start s, chars/s, tempo) [('line', np.float64(16.2), 0.95)]
+3 {'take': 'voiceD_L3_t0.wav', 'cer': 0.384, 'pitch': 1.819, 'p95_st': 6.7, 'sec': 6.56, 'fast': 0.0, 'pauses': 0.0, 'utmos': 2.258, 'score': 5.95, 'spk': 0.7843}
+3 {'take': 'voiceD_L3_t1.wav', 'cer': 0.384, 'pitch': 1.346, 'p95_st': 6.2, 'sec': 6.4, 'fast': 0.0, 'pauses': 0.0, 'utmos': 2.659, 'score': 4.876, 'spk': 0.7359}
+3 {'take': 'voiceD_L3_t2.wav', 'cer': 0.372, 'pitch': 0.451, 'p95_st': 4.4, 'sec': 6.88, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.112, 'score': 3.277, 'spk': 0.794}
+  line 3: pitch ceiling applied to 5% of frames
+  line 3: slowed chunks (start s, chars/s, tempo) [('line', np.float64(11.3), 1.05)]
+4 {'take': 'voiceD_L4_t0.wav', 'cer': 0.0, 'pitch': 0.162, 'p95_st': 2.4, 'sec': 4.77, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.065, 'score': 2.314, 'spk': 0.7789}
+4 {'take': 'voiceD_L4_t1.wav', 'cer': 0.0, 'pitch': 0.292, 'p95_st': 2.5, 'sec': 4.8, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.067, 'score': 2.441, 'spk': 0.8252}
+4 {'take': 'voiceD_L4_t2.wav', 'cer': 0.0, 'pitch': 0.403, 'p95_st': 3.3, 'sec': 5.28, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.581, 'score': 1.782, 'spk': 0.8055}
+5 {'take': 'voiceD_L5_t0.wav', 'cer': 0.034, 'pitch': 0.243, 'p95_st': 3.1, 'sec': 4.32, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.176, 'score': 2.297, 'spk': 0.7986}
+5 {'take': 'voiceD_L5_t1.wav', 'cer': 0.034, 'pitch': 1.014, 'p95_st': 5.6, 'sec': 4.32, 'fast': 0.0, 'pauses': 0.0, 'utmos': 2.528, 'score': 4.04, 'spk': 0.7696}
+5 {'take': 'voiceD_L5_t2.wav', 'cer': 0.034, 'pitch': 0.163, 'p95_st': 4.2, 'sec': 4.8, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.025, 'score': 2.444, 'spk': 0.7961}
+6 {'take': 'voiceD_L6_t0.wav', 'cer': 0.092, 'pitch': 0.761, 'p95_st': 5.4, 'sec': 6.72, 'fast': 0.0, 'pauses': np.float64(0.1), 'utmos': 3.553, 'score': np.float64(2.416), 'spk': 0.8175}
+6 {'take': 'voiceD_L6_t1.wav', 'cer': 0.122, 'pitch': 2.239, 'p95_st': 7.5, 'sec': 7.48, 'fast': 0.0, 'pauses': np.float64(0.22), 'utmos': 2.945, 'score': np.float64(7.932), 'acc_pen': 3.006, 'spk': 0.8297}
+6 {'take': 'voiceD_L6_t2.wav', 'cer': 0.122, 'pitch': 0.794, 'p95_st': 5.5, 'sec': 6.4, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.248, 'score': 5.922, 'acc_pen': 3.006, 'spk': 0.8235}
+  line 6: pitch ceiling applied to 6% of frames
+  line 6: slowed chunks (start s, chars/s, tempo) [('line', np.float64(16.5), 0.95)]
+  line 6: long pauses trimmed by 0.13 s
+7 {'take': 'voiceD_L7_t0.wav', 'cer': 0.06, 'pitch': 1.38, 'p95_st': 6.3, 'sec': 5.98, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.049, 'score': 3.676, 'spk': 0.8195}
+7 {'take': 'voiceD_L7_t1.wav', 'cer': 0.06, 'pitch': 0.975, 'p95_st': 5.9, 'sec': 5.87, 'fast': 0.0, 'pauses': 0.0, 'utmos': 2.674, 'score': 3.834, 'spk': 0.7551}
+7 {'take': 'voiceD_L7_t2.wav', 'cer': 0.036, 'pitch': 0.506, 'p95_st': 5.0, 'sec': 6.22, 'fast': 0.0, 'pauses': 0.0, 'utmos': 3.381, 'score': 2.257, 'spk': 0.8191}
+  line 7: pitch ceiling applied to 5% of frames
+  line levels (dB vs median): [np.float64(1.1), np.float64(-0.2), np.float64(0.1), np.float64(1.8), np.float64(-1.1), np.float64(-0.1), np.float64(-0.1), np.float64(0.7)]
+narration 60.2 s, mean CER 0.080

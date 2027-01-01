@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.23,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Bookish word choice ('लगभग' instead of spoken 'करीब/तकरीबन') and slightly stiff phrasing.",
+   "rewrite": "बिग बॉस बीस के सिर्फ़ इक्कीस सेकंड के टीज़र पर करीब साढ़े-छह-करोड़ व्यूज़ आ गए! ये बीस साल पुराना शो आज भी इतना वायरल कैसे है?"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Literal English translation ('कटकर सीधे तुम्हारे फ़ोन तक पहुँचते हैं' sounds like an awkward calque).",
+   "rewrite": "और इसका जवाब है रील्स! ये शो ऐसे पल बनाता है जो क्लिप बनकर सीधे तुम्हारे फ़ोन तक पहुँचते हैं।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "English calque where people ('व्यूअर्स') 'बढ़कर... पहुँच गए' instead of natural 'हो गए'.",
+   "rewrite": "पहला पल देखो: ट्रोल्स को जवाब देते हुए सलमान ने शर्ट उतारी, और उस हफ़्ते स्ट्रीमिंग व्यूअर्स एक-करोड़-अड़सठ-लाख से बढ़कर सीधे दो-करोड़-दस-लाख हो गए।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "Ungrammatical, literal calque of 'watching someone learn a lesson' ('सबक सीखते देखने में') and stiff 'रिसर्च बताती है'.",
+   "rewrite": "आख़िर ये चला क्यों? रिसर्च कहती है कि रियलिटी टीवी का सबसे बड़ा मज़ा किसी को सबक सीखते हुए देखने में है।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "English calque ('वीडियोज़ को व्यूज़ मिले' instead of 'वीडियोज़ पर व्यूज़ आए') and unnatural phrasing.",
+   "rewrite": "बाक़ी काम रील्स ने किया: हमने गिना तो इस एक पल के इक्कीस वीडियोज़ पर सोलह चैनलों में उनतालीस लाख व्यूज़ आए!"
+  },
+  {
+   "i": 5,
+   "score": 4,
+   "problem": "Unnatural phrasing ('सबक सिखाने का प्रैंक' instead of idiomatic 'सबक सिखाने वाला प्रैंक').",
+   "rewrite": "अब दूसरा पल देखो: प्रोमो में सलमान के सीने में दर्द उठा, फ़ैन्स डर गए, पर एपिसोड में वो क़ाज़ी को सबक सिखाने वाला प्रैंक निकला।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Unnatural word order copying English ('कभी निकलती नहीं' instead of natural 'कभी नहीं निकलती').",
+   "rewrite": "इसे कहते हैं क्यूरियोसिटी गैप: अधूरी बात तुम्हारे दिमाग़ से कभी नहीं निकलती, और ख़ुद सलमान ने माना कि प्रोमो ऐसे नहीं कटना चाहिए था।"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Telegraphic opening fragment ('और तीसरा पल:') and incomplete verb phrase ('रिकॉर्ड करते हैं' instead of 'रिकॉर्ड करते रहते हैं').",
+   "rewrite": "और तीसरा पल देखो: वीकेंड का वार में वीडियो प्रूफ़ चला, क्योंकि घर में सौ से ज़्यादा कैमरे चौबीसों घंटे रिकॉर्ड करते रहते हैं।"
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "Awkward calques ('जंग शुरू होती है' instead of 'जंग छिड़ जाती है', and bookish 'लगभग दोगुनी शेयर होने लगती हैं').",
+   "rewrite": "सबूत आते ही टीम वर्सेस टीम की जंग छिड़ जाती है, ऐसी पोस्ट्स करीब दोगुनी शेयर होने लगती हैं, और ये लड़ाई ख़त्म होती है साढ़े तीन अरब वोटों पर!"
+  },
+  {
+   "i": 9,
+   "score": 3,
+   "problem": "Wrong grammatical agreement ('वीडियो चलते' instead of masculine singular 'वीडियो चलता').",
+   "rewrite": "और ये सब संभालता है हॉटस्टार का सर्वर, जो क्रिकेट में पाँच-करोड़-नब्बे-लाख स्ट्रीम्स झेल चुका है, और नियम बस एक ही है: वीडियो चलता रहना चाहिए!"
+  },
+  {
+   "i": 10,
+   "score": 3,
+   "problem": "Telegraphic list of bare noun fragments copied from English without spoken conversational connectors.",
+   "rewrite": "तो फ़ॉर्मूला ये है: पहले क्लिप बनने वाले पल, फिर रील्स, फ़ैन वॉर, वोट, और अगले हफ़्ते फिर वही!"
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 3,
+   "problem": "Disconnected telegraphic fragment at the start ('...का फ़्लो') copied from English without natural spoken transitions.",
+   "rewrite": "हरिकेन की बीट पर एनकोर और काल्म के फ़्लो के साथ, आज का कोडिंग साउंडट्रैक है सीधे मौत का बस झूठ! क्योंकि प्रोमो जैसा कटता है, रियलिटी वैसी ही दिखती है, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

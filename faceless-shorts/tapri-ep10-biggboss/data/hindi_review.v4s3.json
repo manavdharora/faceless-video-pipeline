@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.77,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Literal translation of 'creates moments' ('मोमेंट्स बनाता है') and 'reach your phone' ('फ़ोन तक पहुँचती हैं').",
+   "rewrite": "और इसका जवाब है रील्स! ये शो ऐसे मोमेंट्स देता है, जिनकी क्लिप्स सीधे तुम्हारे फ़ोन पर आ जाती हैं।"
+  },
+  {
+   "i": 2,
+   "score": 4,
+   "problem": "Missing discourse particle 'तो' ('पहले तो...') and stiff past tense agreement ('पहुँच गई' vs 'पहुँच गई थी').",
+   "rewrite": "पहले तो वो मोमेंट याद करो, जब ट्रोल्स को जवाब देते हुए सलमान ने अपनी शर्ट उतार दी थी, और उस हफ़्ते स्ट्रीमिंग व्यूअरशिप एक-करोड़-अड़सठ-लाख से सीधे दो-करोड़-दस-लाख पर पहुँच गई थी!"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Calqued phrase 'रिसर्च बताती है' (research shows) and stiff passive voice 'सबक सिखाया जाता है'.",
+   "rewrite": "आख़िर ये चला क्यों? रिसर्च कहती है कि रियलिटी टीवी में सबसे ज़्यादा मज़ा तब आता है, जब किसी को सबक सिखाया जाए।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Missing particles 'तो' and 'ही'; 'इस एक मोमेंट' literally translates English 'this one moment'.",
+   "rewrite": "बाक़ी काम तो रील्स ने कर दिया: हमने गिना तो सोलह चैनलों पर इस एक ही मोमेंट के इक्कीस वीडियो मिले, जिन पर करीब चालीस लाख व्यूज़ आए!"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Unnatural passive participle: 'किया गया प्रैंक था' is a direct calque of English; storytellers say 'रचा गया प्रैंक था'.",
+   "rewrite": "फिर आया वो प्रोमो, जिसमें सलमान के सीने में दर्द उठा तो फ़ैन्स डर गए, पर एपिसोड में पता चला कि ये तो बस क़ाज़ी को सबक सिखाने के लिए रचा गया प्रैंक था।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Stiff passive voice ('दिखाया गया') and essay-like 'क्योंकि' clause order; spoken storytelling naturally uses 'आख़िर... जो'.",
+   "rewrite": "और फिर वीकेंड का वार में वीडियो प्रूफ़ दिखाया गया, आख़िर घर में लगे सौ से ज़्यादा कैमरे चौबीसों घंटे सब कुछ रिकॉर्ड जो करते हैं!"
+  },
+  {
+   "i": 8,
+   "score": 4,
+   "problem": "Awkward translation of social media metrics: 'दोगुने शेयर आते हैं' instead of 'दोगुने शेयर्स मिलते हैं'.",
+   "rewrite": "सबूत आते ही दोनों टीमों के फ़ैन्स में घमासान छिड़ जाता है, ऐसी पोस्ट्स पर करीब दोगुने शेयर्स मिलते हैं, और ये पूरी लड़ाई साढ़े तीन अरब वोटों पर जाकर ख़त्म होती है!"
+  },
+  {
+   "i": 9,
+   "score": 3,
+   "problem": "Telegraphic fragment copied from English; lacks the relative connector 'जो' to link the server to its cricket streaming record.",
+   "rewrite": "और ये सब संभालता है हॉटस्टार का सर्वर, जो क्रिकेट में पाँच-करोड़-नब्बे-लाख स्ट्रीम्स झेल चुका है, और फंडा बस एक ही है: वीडियो चलते रहना चाहिए!"
+  },
+  {
+   "i": 10,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 3,
+   "problem": "Calqued prepositional opening ('...के फ़्लो के साथ') from English makes the spoken rhythm stiff and unnatural.",
+   "rewrite": "हरिकेन की बीट और एनकोर-काल्म के फ़्लो वाला आज का कोडिंग साउंडट्रैक है सीधे मौत का बस झूठ! क्योंकि जैसा प्रोमो कटता है, वैसी ही रियलिटी दिखती है, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

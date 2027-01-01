@@ -1,0 +1,4 @@
+    74.90s slam     peak lands at  75.10s  (+0.19s = 6 frames late)
+    99.42s slam     peak lands at  99.61s  (+0.19s = 6 frames late)
+budget: whoosh-like 6.3/30s (<= 2) · risers 0.0/30s (<= 1) · impacts 13 (~5 structural, softer elsewhere)
+repeats within 1.5 s: 32 [(6.75, 'swipe'), (7.05, 'swipe'), (30.202, 'plop'), (30.422, 'plop'), (30.642, 'plop'), (30.862, 'plop'), (31.082, 'plop'), (31.302, 'plop')]

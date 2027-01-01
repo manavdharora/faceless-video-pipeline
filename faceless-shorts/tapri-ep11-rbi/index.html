@@ -1,0 +1,86 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Tapri ep11 Wrapped</title>
+<style>
+@font-face { font-family: Baloo; src: url(fonts/Baloo2.ttf); font-weight: 400 800; }
+@font-face { font-family: JBM; src: url(fonts/JetBrainsMono.ttf); font-weight: 100 800; }
+@font-face { font-family: Bungee; src: url(fonts/Bungee-Regular.ttf); }
+@font-face { font-family: BungeeInline; src: url(fonts/BungeeInline-Regular.ttf); }
+@font-face { font-family: Kalam; src: url(fonts/kalam-latin-700-normal.woff2); font-weight: 700; }
+@font-face { font-family: Kalam; src: url(fonts/kalam-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: BungeeShade; src: url(fonts/BungeeShade-Regular.ttf); }
+html, body { margin: 0; background: #000; height: 100%; overflow: hidden; }
+#stage { position: fixed; left: 50%; top: 50%; width: 1080px; height: 1920px; transform: translate(-50%, -50%) scale(var(--fit, 0.45)); overflow: hidden; background: #15120f; }
+body.capture #stage { left: 0; top: 0; transform: none; }
+#world { position: absolute; inset: 0; transform-origin: 50% 46%; }
+#gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+#hud { position: absolute; inset: 0; perspective: 1400px; perspective-origin: 50% 45%; transform-style: preserve-3d; }
+#ov { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.leak { position: absolute; left: -560px; top: -200px; width: 2200px; height: 2200px; border-radius: 50%; mix-blend-mode: screen; filter: blur(60px); opacity: 0; }
+#grain { position: absolute; inset: 0; mix-blend-mode: overlay; opacity: 0.10; }
+#fx { position: absolute; width: 0; height: 0; }
+/* ---- HUD: street signage meets glass UI ---- */
+.ch { display: inline-block; opacity: 0; will-change: transform, opacity; }
+.sp { display: inline-block; width: 0.32em; }
+.hdr { position: absolute; left: 0; right: 0; top: 330px; text-align: center; opacity: 0; }
+/* LAB #8: the section heading is chalk handwriting (Kalam) written on, sentence case, untracked; no plaque, no neon ring */
+.hdrIn { display: inline-block; font: 700 92px Kalam; color: #ECE8DD; padding: 0 10px; text-shadow: 1px 1px 0 rgba(236,232,221,0.35), 0 4px 18px rgba(0,0,0,0.55); }
+.hdrIn u { text-decoration: none; color: #E08A55; }
+.hdr.chalk { text-align: left; left: 96px; right: auto; top: 250px; }
+.card { position: absolute; border-radius: 26px; background: linear-gradient(160deg, rgba(40,60,90,0.55), rgba(10,12,24,0.72)); border: 2px solid rgba(120,220,255,0.65);
+  box-shadow: inset 0 -40px 60px -30px rgba(95,227,255,0.35), 0 30px 70px rgba(0,0,0,0.55); color: #F6E7CF; transform-style: preserve-3d; opacity: 0; }
+.price { left: 50px; top: 700px; width: 520px; padding: 26px 34px 34px; }
+.price .lbl { font: 700 30px JBM; color: rgba(246,231,207,0.7); letter-spacing: 4px; }
+.price .old { position: relative; display: inline-block; font: 400 76px Bungee; white-space: nowrap; margin-top: 4px; }
+.price .strike { position: absolute; left: -8px; right: -8px; top: 46%; height: 10px; background: #E2533B; transform: scaleX(0); transform-origin: 0 50%; border-radius: 5px; box-shadow: 0 0 18px #E2533B; }
+.price .new { font: 400 92px Bungee; white-space: nowrap; color: #FF5A4A; margin-top: 4px; transform-origin: 30% 50%; opacity: 0; }
+.price .stamp { position: absolute; right: -40px; bottom: -54px; font: 400 56px BungeeInline; color: #F7C531; background: #B8322A; padding: 10px 22px 4px; border-radius: 12px; border: 4px dashed #F7C531; opacity: 0; }
+.stack { position: absolute; left: 140px; top: 470px; width: 800px; height: 700px; transform: rotateX(16deg) rotateZ(-7deg) rotateY(-12deg); transform-style: preserve-3d; }
+.scard { position: relative; width: 760px; height: 190px; margin-bottom: 26px; padding: 28px 40px 0 70px; box-sizing: border-box; }
+.scard i { position: absolute; left: 0; top: 0; bottom: 0; width: 26px; border-radius: 26px 0 0 26px; }
+.scard .a { font: 400 66px Bungee; }
+.scard .b { font: 800 56px Baloo; color: #F7C531; margin-top: -6px; }
+.big { position: absolute; left: 0; right: 0; top: 470px; text-align: center; opacity: 0; }
+.big .pct { font: 400 172px Bungee; white-space: nowrap; color: #FF5A4A; text-shadow: 0 10px 40px rgba(0,0,0,0.6); }
+.big .bars { display: flex; gap: 26px; justify-content: center; align-items: flex-end; height: 260px; margin-top: 10px; }
+.big .bars i { display: block; width: 90px; border-radius: 14px 14px 4px 4px; transform-origin: 50% 100%; background: linear-gradient(0deg, #8a1f18, #FF5A4A); box-shadow: 0 0 30px rgba(255,90,74,0.6); transform: scaleY(0); }
+.big .bars i:nth-child(1) { height: 90px; } .big .bars i:nth-child(2) { height: 140px; } .big .bars i:nth-child(3) { height: 190px; } .big .bars i:nth-child(4) { height: 250px; }
+.kyun { position: absolute; left: 0; right: 0; top: 520px; text-align: center; font: 400 200px BungeeInline; white-space: nowrap; color: #F6E7CF; text-shadow: 0 12px 50px rgba(0,0,0,0.7); opacity: 0; }
+.kha { position: absolute; left: 0; right: 0; top: 300px; text-align: center; opacity: 0; }
+.kha .l1 { font: 400 110px Bungee; color: #5FE3FF; text-shadow: 0 8px 30px rgba(0,0,0,0.7); }
+.kha .l2 { font: 400 132px BungeeShade; white-space: nowrap; color: #FF5A4A; margin-top: -10px; }
+#alarm { position: absolute; inset: 0; pointer-events: none; opacity: 0; background: radial-gradient(ellipse 75% 60% at 50% 42%, rgba(255,90,40,0) 28%, rgba(255,95,45,0.7) 100%); }
+#camwrap { position: absolute; left: 60px; top: 1176px; width: 270px; height: 360px; border-radius: 26px; overflow: visible; opacity: 0; transform-origin: 0 0; }
+#cam { width: 270px; height: 360px; border-radius: 14px; display: block; border: 7px solid #9A9EA2; box-shadow: inset 0 0 0 2px #3A3D40, 0 18px 40px rgba(0,0,0,0.6); box-sizing: border-box; }
+.camlbl { position: absolute; left: 14px; top: -20px; white-space: nowrap; font: 800 24px Baloo; color: #F6E7CF; background: #C8673A; padding: 2px 14px 0; border-radius: 6px; box-shadow: 0 4px 10px rgba(0,0,0,0.45); }
+.camlbl b { color: #E2533B; font-weight: 400; }
+.forty { position: absolute; left: 0; right: 0; top: 520px; text-align: center; opacity: 0; }
+.forty .n { font: 400 260px BungeeShade; color: #F6E7CF; text-shadow: 0 10px 40px rgba(0,0,0,0.8); line-height: 1; }
+.forty .s { font: 400 64px Bungee; color: #F6E7CF; text-shadow: 0 6px 24px rgba(0,0,0,0.8); white-space: nowrap; }
+.stamp { position: absolute; left: 0; right: 0; top: 640px; text-align: center; opacity: 0; }
+.stamp span { display: inline-block; font: 800 92px Baloo; padding: 6px 34px 0; border-radius: 10px; border: 7px solid; box-shadow: none; mix-blend-mode: normal; }
+.vs { position: absolute; left: 0; right: 0; top: 640px; text-align: center; font: 400 150px BungeeShade; color: #F7C531; text-shadow: 0 10px 40px rgba(0,0,0,0.8); opacity: 0; }
+.cbox { position: absolute; left: 80px; right: 150px; top: 880px; display: flex; gap: 22px; align-items: center; background: rgba(246,231,207,0.96); border-radius: 30px; padding: 24px 30px; box-shadow: 0 20px 60px rgba(0,0,0,0.55); opacity: 0; }
+.cbox .av { width: 74px; height: 74px; border-radius: 50%; background: #C8673A; color: #F6E7CF; font: 400 40px Bungee; display: flex; align-items: center; justify-content: center; flex: none; }
+.cbox .tx { font: 800 48px Baloo; color: #17110D; } .cbox .tx b { display: block; font: 700 28px Baloo; color: #8a6a4a; } .cbox .cur { display: inline-block; width: 4px; height: 44px; background: #17110D; margin-left: 6px; vertical-align: middle; }
+#play { position: fixed; z-index: 9; left: 50%; top: 50%; transform: translate(-50%, -50%); font: 800 34px Baloo; padding: 18px 40px; border: 0; border-radius: 40px; background: #E8B07A; cursor: pointer; }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three/build/three.module.js", "three/addons/": "./vendor/three/examples/jsm/",
+  "quarks.core": "./vendor/quarks/quarks.core.esm.js", "three.quarks": "./vendor/quarks/three.quarks.esm.js" } }</script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/CustomEase.min.js"></script>
+<script>gsap.registerPlugin(CustomEase);</script>
+</head>
+<body>
+<div id="stage">
+  <div id="world"><canvas id="gl" width="1080" height="1920"></canvas><div id="hud"></div></div>
+  <div id="alarm"></div>
+  <canvas id="ov" width="1080" height="1920"></canvas>
+  <div id="camwrap"><canvas id="cam" width="480" height="640"></canvas><div class="camlbl">Tapri</div></div>
+  <div class="leak" id="leakA"></div><div class="leak" id="leakB"></div>
+  <div id="grain"></div>
+  <svg id="fx"></svg>
+</div>
+<button id="play" hidden>▶ PLAY</button>
+<script>if (location.search.includes('capture')) document.body.className = 'capture'; else { const f = () => document.documentElement.style.setProperty('--fit', Math.min(innerWidth / 1080, innerHeight / 1920)); f(); addEventListener('resize', f); }</script>
+<script type="module" src="src/main.js"></script>
+</body></html>

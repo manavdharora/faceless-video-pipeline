@@ -1,0 +1,93 @@
+{
+ "title": "Scam mein paise gaye? 1 January se RBI 85% wapas dilayega",
+ "brand": "Tech ki Tapri",
+ "lang": "hi",
+ "pillar": "money / how-to",
+ "captions_script": "latin-hinglish",
+ "voice": "VoxCPM2 voice D (design_3)",
+ "music": "audio/hype_mumbai.mp3",
+ "jingle": "",
+ "jingle_start": 5.4,
+ "music_start": 0.0,
+ "music_level": -13,
+ "tempo": 1.0,
+ "sources": [
+  "RBI, Reserve Bank of India (Commercial Banks - Responsible Business Conduct) Third Amendment Directions, 2026, DOR.MCS.REC.No.130/01-01-032/2026-27, 24 Jun 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0 (paras 3 [EBTs on or after 1 Jan 2027], 4(20C) customer negligence, 76L bank negligence = zero liability, 76M third-party breach 5 days, 76Q 45 days, 76T compensation 85% or Rs 25,000, loss up to Rs 50,000, once in a lifetime, reported on the National Cyber Crime Reporting Portal or Helpline 1930 and to the bank within 5 calendar days). Text saved: research/rbi-13543-fraud-ebt-directions-2026-06-24.txt",
+  "RBI press release, 24 Jun 2026: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63011 (7 sets of amendment directions, effective 1 Jan 2027; compensation mechanism for small-value fraudulent EBTs)"
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "tag": "-₹40,000",
+   "pose": "point",
+   "text": "किसी ने ओटीपी माँगा, तुमने दे दिया, और खाते से चालीस-हज़ार गायब! अब तक बैंक कहता था कि गलती तुम्हारी है। पर एक-जनवरी से ये नियम बदल रहा है।",
+   "caps": "Kisi ne *OTP maanga, | tumne de diya, | aur khaate se | *40-hazaar gaayab! | Ab tak bank kehta tha | ki galti tumhari hai. | Par *1-January se | ye niyam badal raha hai."
+  },
+  {
+   "key": "rule",
+   "tag": "85% WAPAS",
+   "pose": "explain",
+   "text": "गलती चाहे तुम्हारी ही हो, अगर नुकसान पचास-हज़ार तक का है, तो पचासी-परसेंट पैसा वापस मिलेगा, पर ज़्यादा से ज़्यादा पच्चीस-हज़ार ही।",
+   "caps": "Galti chahe | tumhari hi ho, | agar nuksaan | *50-hazaar tak ka hai, | to *85-percent paisa | vaapas milega, | par zyada se zyada | *25-hazaar hi."
+  },
+  {
+   "key": "catch",
+   "tag": "SIRF 1 BAAR",
+   "pose": "point",
+   "text": "पर इसकी दो शर्तें हैं। ये मदद ज़िंदगी में सिर्फ़ एक-बार मिलेगी, और फ्रॉड के पाँच-दिन के अंदर रिपोर्ट करनी होगी।",
+   "caps": "Par iski do shartein hain. | Ye madad zindagi mein | sirf *ek-baar milegi, | aur fraud ke | *5-din ke andar | report karni hogi."
+  },
+  {
+   "key": "report",
+   "tag": "1930",
+   "pose": "explain",
+   "text": "रिपोर्ट दो जगह करनी है: उन्नीस-सौ-तीस पर कॉल करो या साइबरक्राइम-डॉट-जीओवी-डॉट-इन पर जाओ, और अपने बैंक को भी बताओ।",
+   "caps": "Report do jagah karni hai: | *1930 par call karo | ya *cybercrime.gov.in par jaao, | aur apne bank ko | bhi batao."
+  },
+  {
+   "key": "bank",
+   "tag": "BANK KI GALTI",
+   "pose": "thumbs",
+   "text": "और अगर गलती बैंक की निकली, तो पूरा पैसा वापस मिलेगा, चाहे तुमने रिपोर्ट की हो या नहीं।",
+   "caps": "Aur agar galti | *bank ki nikli, | to *poora paisa | vaapas milega, | chahe tumne | report ki ho | ya nahi."
+  },
+  {
+   "key": "send",
+   "tag": "BHEJO",
+   "pose": "wave",
+   "text": "तो ये वीडियो घर के उस मेंबर को भेजो, जिसे ओटीपी वाले कॉल सबसे ज़्यादा आते हैं।",
+   "caps": "To ye video | ghar ke us member ko *bhejo, | jise *OTP wale call | sabse zyada aate hain."
+  },
+  {
+   "key": "cta",
+   "tag": "COMMENT \"1930\"",
+   "pose": "wave",
+   "text": "क्या तुम्हारे घर में कभी किसी के साथ ऑनलाइन फ्रॉड हुआ है? कमेंट में उन्नीस-सौ-तीस लिखो, मैं तुम्हें पूरी चेकलिस्ट भेज दूँगा।",
+   "caps": "Kya tumhare ghar mein | kabhi kisi ke saath | *online fraud hua hai? | Comment mein *1930 likho, | main tumhe poori | checklist bhej dunga."
+  },
+  {
+   "key": "outro",
+   "tag": "CODING SOUNDTRACK",
+   "pose": "chai",
+   "text": "और आज का कोडिंग साउंडट्रैक है, उमैर की बीट पर अलीम-आर-के का थैंक-गॉड। फ्रॉड से बच गए, तो थैंक गॉड बोलना बनता है!",
+   "caps": "Aur aaj ka | *coding soundtrack hai, | Umair ki beat par | *aleemrk ka *THANK-GOD. | Fraud se bach gaye, | to thank god | bolna banta hai!"
+  }
+ ],
+ "end_card": false,
+ "outro_song": {
+  "file": "audio/thank_god_full.wav",
+  "drop": 21.22,
+  "lead": 0.1,
+  "under_db": -12,
+  "title": "THANK GOD",
+  "artists": "UMAIR · ALEEMRK",
+  "credit": "THANK GOD (feat. aleemrk) – Umair · ROCKSTAR WITHOUT A GUITAR (2024)",
+  "source": "the artist's own SoundCloud upload (soundcloud.com/umair-scmusic/thank-god): only a 30 s preview is served; drop at 21.2 s of it",
+  "cover": "media/thank_god_art.jpg",
+  "cover_source": "thumbnail of Umair's own YouTube upload 'Umair, aleemrk - THANK GOD (Official Audio)' (FQ_pvebk5xg), i.e. the ROCKSTAR WITHOUT A GUITAR artwork; media/thank_god_sq.jpg = centre square crop for the record label"
+ },
+ "tail": 8.2,
+ "gap": 0.16,
+ "stretch": false,
+ "speaker_ref": false
+}

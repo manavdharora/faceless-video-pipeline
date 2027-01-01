@@ -1,0 +1,36 @@
+{
+ "youtube": {
+  "title": "Phone mehenga kyun hua? AI ne tumhari RAM kha li #shorts",
+  "description": "Redmi ka phone ₹15,999 se ₹18,999 ho gaya. 15-16 Nov se Samsung aur Xiaomi ne 40+ variants ke daam badhaye (Xiaomi 18.75% tak). Wajah: memory companies (Samsung, SK Hynix, Micron) ne apni factory capacity AI servers ki HBM memory pe shift kar di, kyunki usme munafa lagbhag teen guna hai. Phone wali RAM kam, daam zyada, aur analysts ke hisaab se ye kam se kam 2027 tak chalega.\n\nSources:\nDeccan Herald: https://www.deccanherald.com/business/samsung-xiaomi-raise-smartphone-prices-again-in-india-4219782\nInc42: https://inc42.com/buzz/samsung-xiaomi-models-get-costlier-by-up-to-%E2%82%B94000-in-india/\nRest of World: https://restofworld.org/2026/ai-memory-chip-explainer/\nThe Register: https://www.theregister.com/2025/11/19/commodity_memory_price_rise/\nAndroid Authority: https://www.androidauthority.com/ram-shortage-prices-explained-3626017/\n\n🎧 Coding soundtrack: Mehsoos – Kidjaywest (beat: Stoic & pilotkid; mix/master: Push Kahlon)\n\nFootage: REDMI A7 Pro 5G launch film (Redmi India), \"A New Chip Off the Block\" (Micron Technology), NVIDIA Data Center Tour (NVIDIA): short clips for commentary.",
+  "hashtags": [
+   "#ram",
+   "#smartphone",
+   "#ai",
+   "#samsung",
+   "#xiaomi",
+   "#techkitapri",
+   "#shorts"
+  ]
+ },
+ "instagram": {
+  "description": "Phone mehenga kyun hua? AI ne tumhari RAM kha li 📱🤖\nRedmi ₹15,999 → ₹18,999, aur ye kam se kam 2027 tak chal sakta hai.\nTum naya phone abhi loge ya 2027 tak rukoge? Comment karo 👇\n🎧 Mehsoos – Kidjaywest (beat: Stoic & pilotkid; mix/master: Push Kahlon)\nFootage: Redmi India, Micron, NVIDIA",
+  "hashtags": [
+   "#ram",
+   "#smartphone",
+   "#ai",
+   "#techhindi",
+   "#desihiphop",
+   "#techkitapri",
+   "#reels"
+  ]
+ },
+ "pinned_comment": "Tum naya phone abhi loge ya 2027 tak rukoge? Ek word mein batao: ABHI ya 2027 👇\n🎧 Aaj ka coding soundtrack: Mehsoos – Kidjaywest (beat: Stoic & pilotkid; mix/master: Push Kahlon)",
+ "upload_settings": {
+  "time": "19 Nov. Schedule after the Itihas post, e.g. 19:30-20:30 IST.",
+  "youtube": "Shorts, Science & Technology, not made for kids. Altered/synthetic content: YES (AI voice). Brand footage (Redmi, Micron, NVIDIA) is short and credited. The outro embeds ~15 s of Mehsoos (Kidjaywest): new song, so a Content ID claim is possible. A revenue-only claim is fine; if blocked or muted, use the fallback.",
+  "instagram": "Upload renders/ep07-ram-v2-ig.mp4 (the Mehsoos outro is already in it, so don't add library music). AI label ON. If Instagram mutes it, add Mehsoos from the music library on the voice-only fallback.",
+  "outro": "Coding soundtrack outro: Mehsoos – Kidjaywest (beat: Stoic & pilotkid; mix/master: Push Kahlon); its drop (44.5 s in the song, after a near-silent break) lands as the voice ends.",
+  "files": "v2 (Bang Motion style, use these): renders/ep07-ram-v2-final.mp4 (YouTube), renders/ep07-ram-v2-ig.mp4 (Instagram). v1 kept: renders/ep07-ram-final.mp4, renders/ep07-ram-ig.mp4.",
+  "retention": "v2: retention gate PASS (0 fail). Motion 0.36 in the first 3 s, 0.39 across. Speech at 0.0 s. Built in ~/faceless-shorts/tapri-v2-test (3D topic world + Tapri cam window)."
+ }
+}

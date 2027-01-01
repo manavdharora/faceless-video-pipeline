@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itihas Untold Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark">इ</span><div><h1 id="brand">Itihas Untold</h1><p id="tagline"></p></div></div>
+  <nav id="tabs" role="tablist">
+    <button role="tab" data-tab="library" aria-selected="true">Library</button>
+    <button role="tab" data-tab="calendar">Calendar</button>
+    <button role="tab" data-tab="publish">Publish kit</button>
+    <button role="tab" data-tab="channels">Channels</button>
+    <button role="tab" data-tab="longform">Long-form</button>
+    <button role="tab" data-tab="results">Results</button>
+  </nav>
+</header>
+<main>
+  <section id="library" class="tab"></section>
+  <section id="calendar" class="tab" hidden></section>
+  <section id="publish" class="tab" hidden></section>
+  <section id="channels" class="tab" hidden></section>
+  <section id="longform" class="tab" hidden></section>
+  <section id="results" class="tab" hidden></section>
+</main>
+<dialog id="player"><button class="close" aria-label="Close">×</button><video controls playsinline preload="metadata"></video><p class="cap"></p></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>

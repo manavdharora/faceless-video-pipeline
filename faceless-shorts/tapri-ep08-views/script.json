@@ -1,0 +1,114 @@
+{
+ "title": "YouTube view kab count hota hai? Views ka asli hisaab",
+ "brand": "Tech ki Tapri",
+ "lang": "hi",
+ "pillar": "how tech works",
+ "captions_script": "latin-hinglish",
+ "voice": "VoxCPM2 voice D (design_3) + post chain",
+ "music": "audio/hype_mumbai.mp3",
+ "jingle": "",
+ "jingle_start": 5.4,
+ "music_start": 0.0,
+ "music_level": -13,
+ "tempo": 1.07,
+ "sources": [
+  "Since 24 Aug 2026 a view counts from the first frame in every format (a Short starting in the feed, a video autoplaying on hover on Home); a thumbnail only seen is an impression; the old definition is now an 'engaged view' (click/tap to watch or watch past the first few seconds); earnings (YPP) and analytics such as CTR, average view duration and retention still use engaged views; recommendations unchanged (YouTube Official Blog, 'What are Engaged Views on YouTube?', 19 Aug 2026: https://blog.youtube/inside-youtube/engaged-views-youtube-explained/).",
+  "From November 2026 the public view count on watch pages adds estimated TV co-viewers; YouTube may slow down, freeze or change counts and discard low-quality playbacks such as the same video on several devices or in several windows/tabs (YouTube Help, 'How engagement metrics are counted', answer 2991785: https://support.google.com/youtube/answer/2991785).",
+  "Spotify counts a stream after 30 seconds of play (Spotify for Artists, 'How your streams are counted': https://support.spotify.com/us/artists/article/how-your-streams-are-counted/).",
+  "Fillet Mignion: 4,59,505 views on the official audio by 21 Nov 2026, 10:40 UK (about the first day; checked on YouTube).",
+  "GTA 6 released 19 Nov 2026 (Rockstar Games); Fillet Mignion released 20 Nov 2026, so GTA 6 came one day before the new Raftaar song.",
+  "Song credit (outro): Fillet Mignion – KR$NA, Seedhe Maut (Encore ABJ, Calm), Raftaar; prod. Calm; from the Seedhe Maut x KR$NA EP 'Don't Try This At Home' (Mass Appeal, released 20 Nov 2026)."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "tag": "4.5 LAKH VIEWS",
+   "pose": "point",
+   "text": "फ़िले मिन्यॉन ने लगभग एक दिन में साढ़े-चार-लाख व्यूज़ पार कर लिए, लेकिन यूट्यूब पर व्यू का मतलब बदल चुका है।",
+   "caps": "*Fillet Mignion ne | lagbhag ek din mein | *4.5-lakh views | paar kar liye, lekin | YouTube par | *view ka matlab | badal chuka hai.",
+   "visual": "Full-bleed neon grid world: a giant split-flap counter races up to 4,59,505 beside a floating generic play button, then the word 'VIEW' cracks and flips over as the camera pushes in."
+  },
+  {
+   "key": "first_frame",
+   "tag": "PEHLA FRAME = VIEW",
+   "pose": "explain",
+   "text": "चौबीस अगस्त से व्यू पहले फ़्रेम से ही गिना जाता है, जबकि स्पॉटिफ़ाई पर तीस सेकंड तक सुनना पड़ता है।",
+   "caps": "*24 Aug se | view *pehle frame se hi | gina jaata hai, | jabki *Spotify par | *30 second tak | sunna padta hai.",
+   "visual": "Split 3D race: a film strip whose first frame lights up and instantly ticks a counter to +1, while beside it a generic music-app card fills a 30-second ring before its counter moves."
+  },
+  {
+   "key": "hover",
+   "tag": "VIEW VS IMPRESSION",
+   "pose": "point",
+   "text": "शॉर्ट फ़ीड या होवर पर वीडियो चला तो व्यू मिलेगा, और थंबनेल सिर्फ़ दिखा तो बस इम्प्रेशन होगा।",
+   "caps": "*Short feed ya | *hover par video chala | to view milega, | aur thumbnail | sirf dikha to | bas *impression hoga.",
+   "visual": "A floating phone scrolls a Short into place and a cursor hovers a Home-feed thumbnail that starts playing, both stamping '+1 VIEW'; a third thumbnail just slides past and gets a grey 'IMPRESSION' tag."
+  },
+  {
+   "key": "engaged",
+   "tag": "ENGAGED VIEW",
+   "pose": "explain",
+   "text": "पुराना व्यू अब एंगेज्ड व्यू है, यानी जब तुम टैप करो या कुछ सेकंड से ज़्यादा देर देखो।",
+   "caps": "Purana view ab | *engaged view hai, | yaani jab tum | *tap karo ya | kuch second se | zyada der dekho.",
+   "visual": "A 3D UI card labelled 'VIEW' peels open to reveal a gold 'ENGAGED VIEW' card underneath, with a finger-tap ripple and a progress bar crossing a 'first few seconds' marker."
+  },
+  {
+   "key": "money",
+   "tag": "ASLI HISAAB",
+   "pose": "thumbs",
+   "text": "कमाई और रिटेंशन का असली हिसाब अब भी इसी से होता है, प्लस हज़ार ऑरा!",
+   "caps": "*Kamaai aur retention | ka asli hisaab | ab bhi isi se | hota hai, | *plus 1000 aura!",
+   "visual": "The gold 'ENGAGED VIEW' card plugs into a floating dashboard where a rupee earnings graph and a retention curve light up, then an 'AURA +1000' badge slams onto the card."
+  },
+  {
+   "key": "tv",
+   "tag": "TV CO-VIEWING",
+   "pose": "chai",
+   "text": "नवंबर से टीवी पर साथ बैठे लोगों की गिनती भी अंदाज़े से की जाती है।",
+   "caps": "*November se | *TV par saath baithe | logon ki ginti bhi | andaaze se | ki jaati hai.",
+   "visual": "A big living-room TV in the neon world with four silhouette viewers on a sofa; a scanning beam estimates '≈4' and the public view counter on the TV ticks up."
+  },
+  {
+   "key": "fake",
+   "tag": "FAKE PLAY = OUT",
+   "pose": "shrug",
+   "text": "अगर तुमने एक ही वीडियो कई टैब या डिवाइस पर चलाया, तो वो प्ले कट सकते हैं, सीधा एल!",
+   "caps": "Agar tumne | ek hi video | *kai tab | ya device par chalaya, | to wo play | kat sakte hain, | *seedha L!",
+   "visual": "One video multiplies across a wall of browser tabs and phones, a red scanner sweeps them and the copies shatter into pixels, then a giant red 'L' drops onto the split-flap counter."
+  },
+  {
+   "key": "cta",
+   "tag": "VIEW YA ENGAGED?",
+   "pose": "wave",
+   "text": "कमेंट करके बताओ, तुम्हें व्यू पर भरोसा है या एंगेज्ड व्यू पर?",
+   "caps": "*Comment karke batao, | tumhe *view par | bharosa hai | ya *engaged view par?",
+   "visual": "Versus split screen: a plain 'VIEW' card vs the gold 'ENGAGED' card hovering over two chai glasses on the tapri counter, with a bouncing comment bubble between them."
+  },
+  {
+   "key": "outro",
+   "tag": "CODING SOUNDTRACK",
+   "pose": "chai",
+   "text": "जीटीए सिक्स पहले आया, रफ़्तार का नया गाना बाद में! कोडिंग का साउंडट्रैक है फ़िले मिन्यॉन, कृष्णा, सीधे मौत, रफ़्तार!",
+   "caps": "*GTA 6 pehle aaya, | *Raftaar ka naya gaana | baad mein! | Coding ka soundtrack hai | *Fillet Mignion, | KR$NA, Seedhe Maut, Raftaar!",
+   "visual": "Two calendar cards flip in: a generic game-disc card stamped '19 NOV' lands first, a music card stamped '20 NOV' after it; then a spinning record on the night chai counter with the official Fillet Mignion cover and credit cards flying in: KR$NA · Seedhe Maut (Encore ABJ, Calm) · Raftaar · prod. Calm · EP 'Don't Try This At Home'."
+  }
+ ],
+ "meta_draft": {
+  "yt_title": "YouTube view kab count hota hai? Views ka asli hisaab #shorts",
+  "yt_description": "Fillet Mignion ne lagbhag ek din mein 4.5 lakh views paar kiye, lekin YouTube par 'view' ka matlab badal chuka hai.\n\n• 24 Aug 2026 se view pehle frame se count hota hai: feed mein Short shuru hua, ya Home par hover se video autoplay hua = 1 view. Thumbnail sirf dikha = impression.\n• Purana view ab 'engaged view' hai: tap karke dekhna ya pehle kuch second se aage dekhna. Kamaai (YPP), CTR aur retention abhi bhi engaged views se. Algorithm nahi badla.\n• Nov 2026 se TV par saath dekhne waalon ka andaaza bhi public count mein judta hai.\n• Ek hi video kai devices ya tabs par = low-quality plays, YouTube unhe hata sakta hai; verify hote waqt count ruk ya slow ho sakta hai.\n• Spotify par stream 30 second baad count hoti hai.\n\nSources:\nYouTube Official Blog: https://blog.youtube/inside-youtube/engaged-views-youtube-explained/\nYouTube Help: https://support.google.com/youtube/answer/2991785\nSpotify for Artists: https://support.spotify.com/us/artists/article/how-your-streams-are-counted/\n\n🎧 Coding soundtrack: Fillet Mignion – KR$NA, Seedhe Maut, Raftaar (prod. Calm) · Don't Try This At Home (Seedhe Maut = Encore ABJ & Calm). GTA 6 (19 Nov) sach mein Raftaar ke naye gaane (20 Nov) se pehle aaya 😄\n\n#techkitapri #youtube #views #youtubeshorts #seedhemaut #krsna #raftaar #shorts",
+  "pinned_comment": "Tum kis par bharosa karoge? Ek word mein batao: VIEW ya ENGAGED 👇\n🎧 Aaj ka coding soundtrack: Fillet Mignion – KR$NA, Seedhe Maut, Raftaar (prod. Calm) · Don't Try This At Home",
+  "ig_caption": "YouTube view kab count hota hai? 👀 Ab pehle frame se hi!\nPurana view = engaged view, aur kamaai ka asli hisaab abhi bhi usi se.\nTum kis par bharosa karoge: VIEW ya ENGAGED? Comment karo 👇\n🎧 Fillet Mignion – KR$NA, Seedhe Maut, Raftaar (prod. Calm) · Don't Try This At Home\n#techkitapri #youtube #views #techhindi #desihiphop"
+ },
+ "end_card": false,
+ "outro_song": {
+  "file": "audio/fillet_mignion_clip.wav",
+  "drop": 38.3,
+  "lead": 0.6,
+  "under_db": -12,
+  "title": "FILLET MIGNION",
+  "artists": "KR$NA · SEEDHE MAUT · RAFTAAR",
+  "cover": "media/fillet_cover.jpg",
+  "credit": "Fillet Mignion – KR$NA, Seedhe Maut, Raftaar (prod. Calm) · Don't Try This At Home"
+ },
+ "tail": 4.6
+}

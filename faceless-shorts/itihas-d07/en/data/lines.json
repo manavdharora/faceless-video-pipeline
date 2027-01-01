@@ -1,0 +1,179 @@
+{
+ "duration": 53.038,
+ "voice": "VoxCPM2 narrator_en (Itihas) + post chain",
+ "lines": [
+  {
+   "i": 0,
+   "text": "In the TV Ramayan, Hanuman flies to Lanka and carries back Ravan's doctor, Sushen. But in Valmiki's Ramayana, Sushen was never Lanka's doctor. He was a vanara!",
+   "start": 0.1,
+   "end": 10.945
+  },
+  {
+   "i": 1,
+   "text": "Valmiki says Sushen was a son of Varuna, and the father of Tara, Vali's queen.",
+   "start": 11.125,
+   "end": 16.618
+  },
+  {
+   "i": 2,
+   "text": "And in the war at Lanka, he was already in Ram's army, guarding the western gate.",
+   "start": 16.798,
+   "end": 21.434
+  },
+  {
+   "i": 3,
+   "text": "When Ravan's spear struck Lakshman down, it was Sushen who sent Hanuman for four herbs. Hanuman couldn't tell them apart, so he brought back the whole mountain.",
+   "start": 21.614,
+   "end": 31.109
+  },
+  {
+   "i": 4,
+   "text": "Then Sushen crushed the herb, Lakshman breathed it in, and he rose to his feet.",
+   "start": 31.289,
+   "end": 36.354
+  },
+  {
+   "i": 5,
+   "text": "So where did the Lankan doctor come from? In Tulsidas's Ramcharitmanas, Hanuman lifts Sushen out of Lanka, house and all.",
+   "start": 36.534,
+   "end": 43.674
+  },
+  {
+   "i": 6,
+   "text": "Which Sushen did you grow up with, the Lankan doctor or the vanara? Tell us in the comments, and see you tomorrow for the next Valmiki Check.",
+   "start": 43.854,
+   "end": 52.158
+  }
+ ],
+ "picks": [
+  {
+   "take": "en_L0_t1.wav",
+   "cer": 0.024,
+   "pitch": 1.312,
+   "p95_st": 6.0,
+   "sec": 12.99,
+   "fast": 0.0,
+   "pauses": 0.86,
+   "utmos": 4.496,
+   "score": 0.818,
+   "spk": 0.7738,
+   "slowed": [
+    [
+     "line",
+     12.0,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.65
+  },
+  {
+   "take": "en_L1_t3.wav",
+   "cer": 0.067,
+   "pitch": 0.375,
+   "p95_st": 4.4,
+   "sec": 6.11,
+   "fast": 0.0,
+   "pauses": 0.02,
+   "utmos": 4.444,
+   "score": 0.406,
+   "spk": 0.7088,
+   "slowed": [
+    [
+     "line",
+     11.2,
+     1.103
+    ]
+   ]
+  },
+  {
+   "take": "en_L2_t0.wav",
+   "cer": 0.0,
+   "pitch": 0.187,
+   "p95_st": 4.4,
+   "sec": 4.88,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.439,
+   "score": 0.23,
+   "spk": 0.7494,
+   "slowed": [
+    [
+     "line",
+     13.8,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L3_t2.wav",
+   "cer": 0.008,
+   "pitch": 0.223,
+   "p95_st": 3.0,
+   "sec": 10.48,
+   "fast": 0.0,
+   "pauses": 0.13,
+   "utmos": 4.332,
+   "score": 0.641,
+   "spk": 0.687,
+   "slowed": [
+    [
+     "line",
+     13.8,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.07
+  },
+  {
+   "take": "en_L4_t1.wav",
+   "cer": 0.016,
+   "pitch": 0.469,
+   "p95_st": 4.3,
+   "sec": 5.34,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.362,
+   "score": 0.563,
+   "spk": 0.6078,
+   "slowed": [
+    [
+     "line",
+     13.8,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L5_t0.wav",
+   "cer": 0.031,
+   "pitch": 1.965,
+   "p95_st": 7.8,
+   "sec": 7.14,
+   "fast": 0.0,
+   "pauses": 0.0,
+   "utmos": 4.432,
+   "score": 0.757,
+   "spk": 0.624
+  },
+  {
+   "take": "en_L6_t2.wav",
+   "cer": 0.018,
+   "pitch": 1.305,
+   "p95_st": 6.6,
+   "sec": 9.27,
+   "fast": 0.0,
+   "pauses": 0.4,
+   "utmos": 4.38,
+   "score": 0.922,
+   "spk": 0.6743,
+   "slowed": [
+    [
+     "line",
+     13.5,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.33
+  }
+ ]
+}

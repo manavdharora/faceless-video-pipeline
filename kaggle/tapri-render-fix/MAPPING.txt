@@ -1,0 +1,3 @@
+Files {reel}_voiceD_L{li}_t{k}.wav at each reel's FINAL line index (A = tapri-ep04-gta, B = tapri-ep05-rage).
+tapri-render-fix: use A2 A3 A5 only (its A7 / B7 soundtrack takes are OBSOLETE, lines rewritten for the jazzy/orchestral angle).
+tapri-render (v4): every other line of A and B, incl. the new A7 and B7.

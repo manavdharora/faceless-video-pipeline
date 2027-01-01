@@ -1,0 +1,1 @@
+{"id": "YOUR_KAGGLE_USERNAME/itihas-long2-render", "title": "itihas-long2-render", "code_file": "render.py", "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "NvidiaTeslaT4", "dataset_sources": ["YOUR_KAGGLE_USERNAME/itihas-long2-pkg"], "competition_sources": [], "kernel_sources": []}

@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.25,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Missing emphatic particle 'ही' in 'इकतीस दिसंबर तक [ही]' for natural spoken urgency.",
+   "rewrite": "क्या तुम स्टूडेंट हो? तो सुनो, तीन-सौ-निन्यानवे रुपये महीने वाला गूगल एआई प्लस पूरे एक साल के लिए फ़्री मिल रहा है, लेकिन सिर्फ़ इकतीस दिसंबर तक ही!"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Missing postposition 'के' in 'अठारह साल से ऊपर [के] हो' and stiff calqued phrasing 'इसके लिए एलिजिबल'.",
+   "rewrite": "अगर अठारह साल से ऊपर के हो और कॉलेज या यूनिवर्सिटी में पढ़ते हो, तो तुम भी इसके लिए एलिजिबल हो।"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Telegraphic fragments copied from English without natural sentence flow or connecting verbs.",
+   "rewrite": "इसमें क्या-क्या मिलेगा? डबल लिमिट मिलेगी, चार-सौ जीबी स्टोरेज, और जेमिनी ओम्नी से वीडियो बनाने का मौका!"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Clunky sequential imperatives copied from English ('जाओ, ... करो'); spoken Hindi naturally connects actions with 'जाकर'.",
+   "rewrite": "गूगल के स्टूडेंट पेज पर जाकर शीयर-आईडी से अपना स्टूडेंट स्टेटस वेरिफ़ाई कराओ, और पेमेंट मेथड ऐड कर लो।"
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Calqued phrasing 'नहीं चाहिए' and unnatural immediate imperative 'कर दो' instead of future imperative 'कर देना'.",
+   "rewrite": "तो क्लेम करते ही कैलेंडर में रिमाइंडर लगा लो, और अगर आगे नहीं रखना, तो साल पूरा होने से पहले कैंसिल कर देना।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Missing transitional 'तो' connecting the question to the CTA, and stiff imperative 'लिखो' instead of conversational 'लिख दो'.",
+   "rewrite": "क्या तुम्हें स्टेप-बाय-स्टेप गाइड का लिंक चाहिए? तो कमेंट में प्लस लिख दो, और बताओ कि इस साल जेमिनी से सबसे पहले क्या बनाओगे?"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Unnatural English SVO word order placing the verb 'है' before the complement instead of at the end.",
+   "rewrite": "आज का कोडिंग साउंडट्रैक यंग डीएसए का हुड टॉक है, यानी पुणे का कड़क स्ट्रीट रैप! यंग भाऊ बिग बॉस में हैं, तो जियोहॉटस्टार पर उन्हें वोट करो!"
+  }
+ ]
+}

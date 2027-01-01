@@ -1,0 +1,50 @@
+{
+ "model": "gemini-4-hydrogen",
+ "mean": 4.57,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Unnatural collocation 'गलती की बात लिखी जा चुकी है' sounds translated",
+   "rewrite": "ग्रुप में एक मैसेज आया, और किसी ने जाँचा नहीं, बस आगे भेज दिया! इसी गलती के बारे में उपनिषद में बहुत पहले लिखा जा चुका है।"
+  },
+  {
+   "i": 1,
+   "score": 4,
+   "problem": "Missing 'कि' after 'कहते हैं' makes the colon feel written rather than spoken",
+   "rewrite": "कठ उपनिषद में यमराज नचिकेता से कहते हैं कि कुछ लोग अज्ञान के अंधेरे में जीते हैं, पर ख़ुद को बड़ा समझदार मानते हैं।"
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "Slightly dry and literal word order ('यही शब्द ... मिलते हैं')",
+   "rewrite": "मुंडक उपनिषद में भी लगभग यही शब्द कहे गए हैं।"
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

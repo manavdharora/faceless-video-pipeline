@@ -1,0 +1,414 @@
+{
+ "duration": 59.802,
+ "cues": [
+  {
+   "t": 0.05,
+   "type": "slide",
+   "gain": 0.45,
+   "start": 0.0,
+   "peak": 0.4597,
+   "peak_at": 0.4597
+  },
+  {
+   "t": 0.54,
+   "type": "pop",
+   "gain": 0.35,
+   "start": 0.5289,
+   "peak": 0.0111,
+   "peak_at": 0.54
+  },
+  {
+   "t": 2.06,
+   "type": "thud",
+   "gain": 0.5,
+   "start": 2.0489,
+   "peak": 0.0111,
+   "peak_at": 2.06
+  },
+  {
+   "t": 3.08,
+   "type": "slide",
+   "gain": 0.4,
+   "start": 2.5449,
+   "peak": 0.4518,
+   "peak_at": 2.9967
+  },
+  {
+   "t": 4.98,
+   "type": "tock",
+   "gain": 0.35,
+   "start": 4.9699,
+   "peak": 0.0101,
+   "peak_at": 4.98
+  },
+  {
+   "t": 8.986,
+   "type": "slam",
+   "gain": 0.45,
+   "start": 8.9704,
+   "peak": 0.0156,
+   "peak_at": 8.986
+  },
+  {
+   "t": 9.166,
+   "type": "sparkle",
+   "gain": 0.4,
+   "start": 8.9528,
+   "peak": 0.2132,
+   "peak_at": 9.166
+  },
+  {
+   "t": 10.376,
+   "type": "tock",
+   "gain": 0.42,
+   "start": 10.3659,
+   "peak": 0.0101,
+   "peak_at": 10.376
+  },
+  {
+   "t": 12.666,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut",
+   "start": 12.6559,
+   "peak": 0.0101,
+   "peak_at": 12.666
+  },
+  {
+   "t": 13.966,
+   "type": "plop",
+   "gain": 0.45,
+   "start": 13.9549,
+   "peak": 0.0111,
+   "peak_at": 13.966
+  },
+  {
+   "t": 14.666,
+   "type": "sparkle",
+   "gain": 0.35,
+   "start": 14.4528,
+   "peak": 0.2132,
+   "peak_at": 14.666
+  },
+  {
+   "t": 16.616,
+   "type": "sparkle",
+   "gain": 0.4,
+   "start": 16.4028,
+   "peak": 0.2132,
+   "peak_at": 16.616
+  },
+  {
+   "t": 18.915,
+   "type": "thud",
+   "gain": 0.35,
+   "start": 18.904,
+   "peak": 0.011,
+   "peak_at": 18.915
+  },
+  {
+   "t": 22.035,
+   "type": "sparkle",
+   "gain": 0.4,
+   "start": 21.8218,
+   "peak": 0.2132,
+   "peak_at": 22.035
+  },
+  {
+   "t": 23.585,
+   "type": "pop",
+   "gain": 0.4,
+   "start": 23.5739,
+   "peak": 0.0111,
+   "peak_at": 23.585
+  },
+  {
+   "t": 23.785,
+   "type": "sparkle",
+   "gain": 0.45,
+   "start": 23.5718,
+   "peak": 0.2132,
+   "peak_at": 23.785
+  },
+  {
+   "t": 25.285,
+   "type": "tock",
+   "gain": 0.45,
+   "start": 25.2749,
+   "peak": 0.0101,
+   "peak_at": 25.285
+  },
+  {
+   "t": 27.115,
+   "type": "pop",
+   "gain": 0.4,
+   "start": 27.1039,
+   "peak": 0.0111,
+   "peak_at": 27.115
+  },
+  {
+   "t": 27.365,
+   "type": "thud",
+   "gain": 0.4,
+   "start": 27.3539,
+   "peak": 0.0111,
+   "peak_at": 27.365
+  },
+  {
+   "t": 28.165,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut",
+   "start": 28.1549,
+   "peak": 0.0101,
+   "peak_at": 28.165
+  },
+  {
+   "t": 31.115,
+   "type": "slam",
+   "gain": 0.5,
+   "start": 31.0992,
+   "peak": 0.0158,
+   "peak_at": 31.115
+  },
+  {
+   "t": 31.625,
+   "type": "whoosh",
+   "gain": 0.4,
+   "start": 31.3451,
+   "peak": 0.1966,
+   "peak_at": 31.5417
+  },
+  {
+   "t": 32.125,
+   "type": "tock",
+   "gain": 0.35,
+   "start": 32.1149,
+   "peak": 0.0101,
+   "peak_at": 32.125
+  },
+  {
+   "t": 33.195,
+   "type": "sparkle",
+   "gain": 0.45,
+   "start": 32.9818,
+   "peak": 0.2132,
+   "peak_at": 33.195
+  },
+  {
+   "t": 33.865,
+   "type": "whoosh",
+   "gain": 0.45,
+   "ev": "cut",
+   "start": 33.5891,
+   "peak": 0.1926,
+   "peak_at": 33.7817
+  },
+  {
+   "t": 34.705,
+   "type": "pop",
+   "gain": 0.4,
+   "start": 34.6939,
+   "peak": 0.0111,
+   "peak_at": 34.705
+  },
+  {
+   "t": 36.445,
+   "type": "thud",
+   "gain": 0.35,
+   "start": 36.4339,
+   "peak": 0.0111,
+   "peak_at": 36.445
+  },
+  {
+   "t": 37.725,
+   "type": "pop",
+   "gain": 0.35,
+   "start": 37.7139,
+   "peak": 0.0111,
+   "peak_at": 37.725
+  },
+  {
+   "t": 38.885,
+   "type": "sparkle",
+   "gain": 0.4,
+   "start": 38.6718,
+   "peak": 0.2132,
+   "peak_at": 38.885
+  },
+  {
+   "t": 38.97,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut",
+   "start": 38.9599,
+   "peak": 0.0101,
+   "peak_at": 38.97
+  },
+  {
+   "t": 41.06,
+   "type": "tock",
+   "gain": 0.45,
+   "start": 41.0499,
+   "peak": 0.0101,
+   "peak_at": 41.06
+  },
+  {
+   "t": 42.05,
+   "type": "pop",
+   "gain": 0.4,
+   "start": 42.0389,
+   "peak": 0.0111,
+   "peak_at": 42.05
+  },
+  {
+   "t": 42.59,
+   "type": "tock",
+   "gain": 0.35,
+   "start": 42.5799,
+   "peak": 0.0101,
+   "peak_at": 42.59
+  },
+  {
+   "t": 43.62,
+   "type": "pop",
+   "gain": 0.4,
+   "start": 43.6089,
+   "peak": 0.0111,
+   "peak_at": 43.62
+  },
+  {
+   "t": 44.02,
+   "type": "sparkle",
+   "gain": 0.35,
+   "start": 43.8068,
+   "peak": 0.2132,
+   "peak_at": 44.02
+  },
+  {
+   "t": 44.41,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut",
+   "start": 44.3999,
+   "peak": 0.0101,
+   "peak_at": 44.41
+  },
+  {
+   "t": 47.17,
+   "type": "pop",
+   "gain": 0.35,
+   "start": 47.1589,
+   "peak": 0.0111,
+   "peak_at": 47.17
+  },
+  {
+   "t": 48.2,
+   "type": "tock",
+   "gain": 0.3,
+   "start": 48.1899,
+   "peak": 0.0101,
+   "peak_at": 48.2
+  },
+  {
+   "t": 56.592,
+   "type": "pop",
+   "gain": 0.3,
+   "start": 56.5809,
+   "peak": 0.0111,
+   "peak_at": 56.592
+  }
+ ],
+ "dropped": [
+  [
+   0.75,
+   "pop",
+   "same SFX within 1.5 s"
+  ],
+  [
+   2.75,
+   "thud",
+   "same SFX within 1.5 s"
+  ],
+  [
+   5.18,
+   "tock",
+   "same SFX within 1.5 s"
+  ],
+  [
+   5.38,
+   "tock",
+   "same SFX within 1.5 s"
+  ],
+  [
+   6.546,
+   "whoosh",
+   "> 2 whoosh-like in 30 s"
+  ],
+  [
+   8.256,
+   "whoosh",
+   "> 2 whoosh-like in 30 s"
+  ],
+  [
+   10.936,
+   "tock",
+   "same SFX within 1.5 s"
+  ],
+  [
+   11.296,
+   "tock",
+   "same SFX within 1.5 s"
+  ],
+  [
+   15.936,
+   "slide",
+   "> 2 whoosh-like in 30 s"
+  ],
+  [
+   17.016,
+   "sparkle",
+   "same SFX within 1.5 s"
+  ],
+  [
+   17.586,
+   "whoosh",
+   "> 2 whoosh-like in 30 s"
+  ],
+  [
+   18.565,
+   "whoosh",
+   "> 2 whoosh-like in 30 s"
+  ],
+  [
+   21.685,
+   "whoosh",
+   "> 2 whoosh-like in 30 s"
+  ],
+  [
+   25.035,
+   "pop",
+   "same SFX within 1.5 s"
+  ],
+  [
+   38.435,
+   "whoosh",
+   "> 2 whoosh-like in 30 s"
+  ],
+  [
+   39.035,
+   "sparkle",
+   "same SFX within 1.5 s"
+  ],
+  [
+   41.6,
+   "tock",
+   "same SFX within 1.5 s"
+  ],
+  [
+   45.25,
+   "slide",
+   "> 2 whoosh-like in 30 s"
+  ]
+ ]
+}

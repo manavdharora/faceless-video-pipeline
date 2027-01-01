@@ -1,0 +1,7 @@
+{
+ "V": "c1 = round-1 C (VoxCPM2 design d4_s2, 10 steps) + denoise 0.85 + tone EQ",
+ "W": "c4 = VoxCPM2 d4_s2, 25 steps, expressive prompt (prompt_wav + text), spoken style prefix cut off, + denoise + tone EQ",
+ "X": "c2 = round-1 C + denoise 0.85 + pitch-contour expand 1.3 + tone EQ",
+ "Y": "c3 = VoxCPM2 d4_s2, 25 steps (q config) + denoise + tone EQ",
+ "Z": "c5 = round-1 E (svara clone of designed ref d5_s2, take 1) + denoise + tone EQ"
+}

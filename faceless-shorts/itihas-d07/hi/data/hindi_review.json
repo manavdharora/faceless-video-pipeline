@@ -1,0 +1,50 @@
+{
+ "model": "gemini-4-hydrogen-high",
+ "mean": 4.86,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "Abrupt verb 'गिरे', awkward pause after 'से', and missing 'ही' for emphasis on Sushen.",
+   "rewrite": "जब रावण की शक्ति लगने से लक्ष्मण गिर पड़े, तो सुषेण ने ही हनुमान को चार औषधियाँ लाने भेजा। हनुमान उन्हें पहचान नहीं पाए, तो पूरा पर्वत ही उठा लाए।"
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

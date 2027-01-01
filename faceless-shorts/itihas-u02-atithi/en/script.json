@@ -1,0 +1,69 @@
+{
+ "brand": "Itihas Untold",
+ "lang": "en",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "name": "Viraj - Rich, Confident and Expressive",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75
+ },
+ "series": "Upanishad 2",
+ "title": "Death bowed to a hungry child! The story behind Atithi Devo Bhava | Upanishads #2 #shorts",
+ "header": "The guest in Death's house",
+ "hook": "Death bowed<br><b>to a child!</b>",
+ "sources": [
+  "Katha Upanishad 1.1.1-1.1.10 (wisdomlib doc145148 to doc145157, opened): father gives away worn-out cows; Nachiketas asks three times to whom he will be given; unto Death do I give thee; three nights fasting in Death's house; Death: be my prostration to you, ask three boons; first boon: father calm and not angry.",
+  "Taittiriya Upanishad 1.11 (opened earlier): atithi devo bhava.",
+  "Atithi Devo Bhavah campaign, Ministry of Tourism, 2004-05: Lok Sabha answer, eparlib.sansad.in 19237 (via search, not opened).",
+  "Death was away: Shankara commentary on 1.1.7. The guest in 1.1.7-9 is called a Brahmana guest: say so in the pinned comment."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "pace": "brisk",
+   "text": "Death once had to bow his head to a child, because a guest in his house had gone hungry!"
+  },
+  {
+   "key": "cows",
+   "pace": "normal",
+   "text": "The story is from the Katha Upanishad. A man was giving away cows as charity. But the cows were old, and gave no milk."
+  },
+  {
+   "key": "ask",
+   "pace": "normal",
+   "text": "His son Nachiketa couldn't bear to watch. He asked, «Father, who will you give me to?» Not once. Three times!"
+  },
+  {
+   "key": "anger",
+   "pace": "faster",
+   "text": "His father snapped: «Go! I give you to Death!»"
+  },
+  {
+   "key": "wait",
+   "pace": "slow",
+   "text": "And Nachiketa really did go to Death's house. But Yama, the lord of death, wasn't home. For three nights the boy sat there, hungry."
+  },
+  {
+   "key": "bow",
+   "pace": "normal",
+   "text": "When Yama came back, he bowed to the child and said: «You went hungry for three nights. So ask me for three wishes.»"
+  },
+  {
+   "key": "line",
+   "pace": "normal",
+   "text": "You may know the line from India's tourism ads: Atithi Devo Bhava. Treat your guest as a god. The words are from the Taittiriya Upanishad. And in this story, even Death agreed."
+  },
+  {
+   "key": "boon",
+   "pace": "slow",
+   "text": "So what was Nachiketa's first wish? Not gold. Only this: when I go home, let my father not be angry."
+  },
+  {
+   "key": "cta",
+   "pace": "normal",
+   "text": "But the third wish made even Death dodge the question. That's the next story. What would you ask Death for?"
+  }
+ ]
+}

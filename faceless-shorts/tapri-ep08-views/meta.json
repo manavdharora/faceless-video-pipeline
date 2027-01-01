@@ -1,0 +1,36 @@
+{
+ "youtube": {
+  "title": "YouTube view kab count hota hai? Views ka asli hisaab #shorts",
+  "description": "Fillet Mignion ne lagbhag ek din mein 4.5 lakh views paar kiye, lekin YouTube par 'view' ka matlab badal chuka hai.\n\n• 24 Aug 2026 se view pehle frame se count hota hai: feed mein Short shuru hua, ya Home par hover se video autoplay hua = 1 view. Thumbnail sirf dikha = impression.\n• Purana view ab 'engaged view' hai: tap karke dekhna ya pehle kuch second se aage dekhna. Kamaai (YPP), CTR aur retention abhi bhi engaged views se. Algorithm nahi badla.\n• Nov 2026 se TV par saath dekhne waalon ka andaaza bhi public count mein judta hai.\n• Ek hi video kai devices ya tabs par = low-quality plays, YouTube unhe hata sakta hai; verify hote waqt count ruk ya slow ho sakta hai.\n• Spotify par stream 30 second baad count hoti hai.\n\nSources:\nYouTube Official Blog: https://blog.youtube/inside-youtube/engaged-views-youtube-explained/\nYouTube Help: https://support.google.com/youtube/answer/2991785\nSpotify for Artists: https://support.spotify.com/us/artists/article/how-your-streams-are-counted/\n\n🎧 Coding soundtrack: Fillet Mignion – KR$NA, Seedhe Maut, Raftaar (prod. Calm) · Don't Try This At Home (Seedhe Maut = Encore ABJ & Calm). GTA 6 (19 Nov) sach mein Raftaar ke naye gaane (20 Nov) se pehle aaya 😄",
+  "hashtags": [
+   "#techkitapri",
+   "#youtube",
+   "#views",
+   "#youtubeshorts",
+   "#seedhemaut",
+   "#krsna",
+   "#raftaar",
+   "#shorts"
+  ]
+ },
+ "instagram": {
+  "description": "YouTube view kab count hota hai? 👀 Ab pehle frame se hi!\nPurana view = engaged view, aur kamaai ka asli hisaab abhi bhi usi se.\nTum kis par bharosa karoge: VIEW ya ENGAGED? Comment karo 👇\n🎧 Fillet Mignion – KR$NA, Seedhe Maut, Raftaar (prod. Calm) · Don't Try This At Home",
+  "hashtags": [
+   "#techkitapri",
+   "#youtube",
+   "#views",
+   "#techhindi",
+   "#desihiphop",
+   "#reels"
+  ]
+ },
+ "pinned_comment": "Tum kis par bharosa karoge? Ek word mein batao: VIEW ya ENGAGED 👇\n🎧 Aaj ka coding soundtrack: Fillet Mignion – KR$NA, Seedhe Maut, Raftaar (prod. Calm) · Don't Try This At Home",
+ "upload_settings": {
+  "time": "Tapri slot, evening IST (e.g. 19:30–20:30 IST = 14:00–15:00 UK), after the day's Itihas post.",
+  "youtube": "Shorts, Science & Technology, not made for kids. Altered/synthetic content: YES (AI voice). The outro embeds ~5 s of Fillet Mignion – KR$NA, Seedhe Maut, Raftaar (prod. Calm) · Don't Try This At Home (song 200–260 s, drop at Raftaar's verse): upload PRIVATE first and check Checks → Copyright. A revenue-only claim is fine; if blocked or muted, post the Instagram cut and add the song from YouTube's audio library instead.",
+  "instagram": "Upload the INSTAGRAM file: voice + SFX only, no beat and no song, so add \"Fillet Mignion\" from Instagram's music library and start it at Raftaar's verse to land on the last ~5 s. AI label ON. ManyChat: keyword automation ENGAGED on this reel after posting.",
+  "outro": "Coding soundtrack outro: Fillet Mignion – KR$NA, Seedhe Maut, Raftaar (prod. Calm) · Don't Try This At Home; clip = song 200–260 s from the official visualiser (KR$NA channel), drop 38.3 s into the clip as the voice ends.",
+  "files": "renders/ep08-views-yt-final.mp4 (YouTube), renders/ep08-views-ig-final.mp4 (Instagram).",
+  "retention": "Retention gate PASS (0 fail): speech at 0.0 s, motion 0.39 in the first 3 s, 0.38 across, 49.5 s. Mix −14.3 LUFS (YT) / −14.1 LUFS (IG). 1 s QA sheet checked; zero decode errors."
+ }
+}

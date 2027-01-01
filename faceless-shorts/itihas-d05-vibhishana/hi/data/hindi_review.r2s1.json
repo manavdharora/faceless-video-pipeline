@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.14,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Unnatural phrasing 'ऐसी किसी लात' calqued from English ('any such kick'); native Hindi uses 'लात मारने का'.",
+   "rewrite": "क्या रावण ने सच में भरी सभा में विभीषण को लात मारी थी? वाल्मीकि रामायण में तो लात मारने का कोई ज़िक्र तक नहीं मिलता।"
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "'कठोर वचनों की बात करते हैं' is a direct English calque; 'आसमान में उड़ जाते हैं' sounds childish and unnatural for a mythological scene.",
+   "rewrite": "यहाँ वाल्मीकि सिर्फ़ कठोर वचनों का ज़िक्र करते हैं, किसी लात का नहीं। इसके बाद विभीषण हाथ में गदा लिए चार साथियों के साथ आकाश में उड़ चलते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "Telegraphic sentence fragment copied from English ('सोलहवीं सदी के रामचरितमानस से।'); clash of informal 'उसके' with devotional 'चरण'.",
+   "rewrite": "तो फिर ये लात वाली बात आई कहाँ से? ये आई सोलहवीं सदी के रामचरितमानस से। वहाँ रावण सच में लात मारता है, फिर भी विभीषण बार-बार उनके चरण पकड़ते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "'पाठ' is stiff academic jargon translated from 'text' ('रामायण' is natural); literal translation of 'To be fair' as 'हाँ,'.",
+   "rewrite": "वैसे, अनुवादक ग्रिफ़िथ बताते हैं कि एक पुरानी बंगाली रामायण में लात का ज़िक्र मिलता है। पर प्रचलित वाल्मीकि रामायण में विभीषण अपनी मर्ज़ी से जाते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Missing transition particle 'तो'; unnatural use of 'क्या' in an alternative choice ('A या B') question.",
+   "rewrite": "तो तुम्हारे हिसाब से विभीषण ग़द्दार थे या धर्मात्मा? कमेंट में ज़रूर बताओ।"
+  }
+ ]
+}

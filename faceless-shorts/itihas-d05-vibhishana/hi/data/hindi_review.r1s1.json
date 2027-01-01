@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.0,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Unnatural phrasing; 'वो लात कहीं नहीं मिलती' is a literal translation of 'that kick is nowhere to be found' instead of using 'ज़िक्र नहीं मिलता'.",
+   "rewrite": "क्या रावण ने सच में भरी सभा में विभीषण को लात मारी थी? वाल्मीकि रामायण में तो इस लात का कोई ज़िक्र नहीं मिलता।"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Stiff narrative transition; 'तब रावण बोला' feels translated from English narrative structure, whereas 'जब... तो रावण बोला' flows much more naturally.",
+   "rewrite": "विभीषण ने जब सभा में कहा कि सीता को लौटा दो, तो रावण बोला, धिक्कार है तुझ पर, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Telegraphic fragment copied from English (', कोई लात नहीं'); spoken Hindi requires a natural verbal phrase like 'लात का कोई ज़िक्र नहीं'.",
+   "rewrite": "बस इतना ही। वाल्मीकि यहाँ सिर्फ़ कठोर शब्द लिखते हैं, लात का कोई ज़िक्र नहीं। और विभीषण हाथ में गदा लेकर, चार साथियों के साथ आसमान में उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "Missing demonstrative 'ये' and conversational connector 'फिर', which makes the opening question feel slightly abrupt.",
+   "rewrite": "तो फिर ये लात वाली बात आई कहाँ से? सोलहवीं सदी के रामचरितमानस से। वहाँ रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उसके पैर पकड़ते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "Telegraphic fragment ('एक सच्ची बात और'), unnatural phrasing ('पाठ में भी लात है'), and awkward passive voice ('विभीषण निकाले नहीं गए').",
+   "rewrite": "एक सच्ची बात और सुनो। अनुवादक ग्रिफ़िथ लिखते हैं कि वाल्मीकि के पुराने बंगाल पाठ में भी लात का ज़िक्र है। पर जो पाठ ज़्यादातर लोग पढ़ते हैं, उसमें विभीषण को निकाला नहीं गया, वो ख़ुद गए थे।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Copied English colon structure without a spoken connective; spoken Hindi needs 'ये है कि' for fluid storytelling.",
+   "rewrite": "और सबसे चौंकाने वाली बात ये है कि राम ने उन्हें लंका का राजा युद्ध से पहले ही बना दिया था। ये पूरी कहानी हमारे नए वीडियो में है।"
+  },
+  {
+   "i": 6,
+   "score": 4,
+   "problem": "Misplaced emphatic particle 'ही' ('लात वाली ही कहानी' instead of 'कहानी ही'), which distorts the natural spoken emphasis.",
+   "rewrite": "क्या तुमने भी लात वाली ही कहानी सुनी थी? हाँ या ना, कमेंट में बताओ।"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "lines": [
+  {
+   "line": 0,
+   "readback": 0.022,
+   "edits": 0,
+   "pitchfix": 0.033,
+   "pace_spread": 1.0,
+   "longest_pause": 0.34,
+   "identical_pauses": 1,
+   "melody_st": 10.8,
+   "jumps": 0.015,
+   "sec": 6.49,
+   "take": "A_voiceD_L0_t0.wav",
+   "verdict": "WARN",
+   "issues": [
+    "pitch re-synthesis"
+   ]
+  },
+  {
+   "line": 1,
+   "readback": 0.013,
+   "edits": 1,
+   "pitchfix": 0.036,
+   "pace_spread": 1.26,
+   "longest_pause": 0.31,
+   "identical_pauses": 1,
+   "melody_st": 13.6,
+   "jumps": 0.019,
+   "sec": 5.55,
+   "take": "A_voiceD_L1_t2.wav",
+   "verdict": "WARN",
+   "issues": [
+    "uniform tempo",
+    "pitch re-synthesis"
+   ]
+  },
+  {
+   "line": 2,
+   "readback": 0.069,
+   "edits": 1,
+   "pitchfix": 0.0,
+   "pace_spread": 1.0,
+   "longest_pause": 0.26,
+   "identical_pauses": 1,
+   "melody_st": 10.9,
+   "jumps": 0.011,
+   "sec": 8.9,
+   "take": "A_voiceD_L2_t2.wav",
+   "verdict": "WARN",
+   "issues": [
+    "uniform tempo"
+   ]
+  },
+  {
+   "line": 3,
+   "readback": 0.079,
+   "edits": 0,
+   "pitchfix": 0.068,
+   "pace_spread": 1.22,
+   "longest_pause": 0.33,
+   "identical_pauses": 1,
+   "melody_st": 11.3,
+   "jumps": 0.012,
+   "sec": 7.07,
+   "take": "A_voiceD_L3_t1.wav",
+   "verdict": "WARN",
+   "issues": [
+    "pitch re-synthesis"
+   ]
+  },
+  {
+   "line": 4,
+   "readback": 0.011,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.2,
+   "longest_pause": 0.3,
+   "identical_pauses": 2,
+   "melody_st": 12.8,
+   "jumps": 0.003,
+   "sec": 6.7,
+   "take": "A_voiceD_L4_t2.wav",
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 5,
+   "readback": 0.0,
+   "edits": 0,
+   "pitchfix": 0.037,
+   "pace_spread": 1.33,
+   "longest_pause": 0.33,
+   "identical_pauses": 1,
+   "melody_st": 13.3,
+   "jumps": 0.008,
+   "sec": 7.72,
+   "take": "A_voiceD_L5_t2.wav",
+   "verdict": "WARN",
+   "issues": [
+    "pitch re-synthesis"
+   ]
+  },
+  {
+   "line": 6,
+   "readback": 0.01,
+   "edits": 0,
+   "pitchfix": 0.038,
+   "pace_spread": 1.0,
+   "longest_pause": 0.21,
+   "identical_pauses": 2,
+   "melody_st": 10.6,
+   "jumps": 0.019,
+   "sec": 7.64,
+   "take": "A_voiceD_L6_t4.wav",
+   "verdict": "WARN",
+   "issues": [
+    "pitch re-synthesis"
+   ]
+  },
+  {
+   "line": 7,
+   "readback": 0.034,
+   "edits": 0,
+   "pitchfix": 0.047,
+   "pace_spread": 1.25,
+   "longest_pause": 0.33,
+   "identical_pauses": 2,
+   "melody_st": 12.2,
+   "jumps": 0.011,
+   "sec": 8.21,
+   "take": "A_voiceD_L7_t2.wav",
+   "verdict": "WARN",
+   "issues": [
+    "pitch re-synthesis"
+   ]
+  },
+  {
+   "line": 8,
+   "readback": 0.058,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.04,
+   "longest_pause": 0.32,
+   "identical_pauses": 1,
+   "melody_st": 8.7,
+   "jumps": 0.015,
+   "sec": 9.3,
+   "take": "A_voiceD_L8_t2.wav",
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 9,
+   "readback": 0.064,
+   "edits": 0,
+   "pitchfix": 0.034,
+   "pace_spread": 1.0,
+   "longest_pause": 0.21,
+   "identical_pauses": 1,
+   "melody_st": 14.0,
+   "jumps": 0.013,
+   "sec": 7.06,
+   "take": "A_voiceD_L9_t2.wav",
+   "verdict": "WARN",
+   "issues": [
+    "pitch re-synthesis"
+   ]
+  },
+  {
+   "line": 10,
+   "readback": 0.011,
+   "edits": 0,
+   "pitchfix": 0.016,
+   "pace_spread": 1.3,
+   "longest_pause": 0.29,
+   "identical_pauses": 3,
+   "melody_st": 14.8,
+   "jumps": 0.006,
+   "sec": 7.09,
+   "take": "A_voiceD_L10_t3.wav",
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 11,
+   "readback": 0.0,
+   "edits": 0,
+   "pitchfix": 0.034,
+   "pace_spread": 1.45,
+   "longest_pause": 0.45,
+   "identical_pauses": 1,
+   "melody_st": 10.9,
+   "jumps": 0.012,
+   "sec": 5.57,
+   "take": "A_voiceD_L11_t3.wav",
+   "verdict": "WARN",
+   "issues": [
+    "pitch re-synthesis"
+   ]
+  },
+  {
+   "line": 12,
+   "readback": 0.062,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.0,
+   "longest_pause": 0.29,
+   "identical_pauses": 2,
+   "melody_st": 12.3,
+   "jumps": 0.026,
+   "sec": 10.79,
+   "take": "A_voiceD_L12_t3.wav",
+   "verdict": "WARN",
+   "issues": [
+    "pitch jumps"
+   ]
+  }
+ ]
+}

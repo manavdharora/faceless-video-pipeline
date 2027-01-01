@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 4.75,
+ "min": 3,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Unnatural English-style word order (verb preceding the list) and incorrect feminine agreement 'मिलेगी' clashing with the masculine noun 'मौका'.",
+   "rewrite": "इसमें क्या-क्या मिलेगा? तुम्हें डबल लिमिट, चार-सौ जीबी स्टोरेज, और जेमिनी ओम्नी से वीडियो बनाने का मौका मिलेगा!"
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

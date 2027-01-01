@@ -1,0 +1,68 @@
+{
+ "brand": "Itihas Untold",
+ "lang": "hi",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "name": "Viraj - Rich, Confident and Expressive",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75
+ },
+ "series": "Upanishad 3",
+ "title": "फ़ोन 5 मिनट के लिए उठाया, 1 घंटा गया? मौत ने बताया क्यों | उपनिषद #3 #shorts",
+ "header": "मन की लगाम",
+ "hook": "5 मिनट का फ़ोन<br><b>1 घंटा कैसे बना?</b>",
+ "sources": [
+  "Katha Upanishad 1.1.20-1.1.27 (wisdomlib doc145167 to doc145174, opened): third boon, what becomes of a man after death; Death offers sons, elephants, gold, horses, as many years as you like; man is not to be satisfied with wealth.",
+  "Katha Upanishad 1.3.3-1.3.9 (doc145206 to doc145212, opened): self = lord of the chariot, body = chariot, intelligence = driver, mind = reins, senses = horses, objects = the roads; uncontrolled mind = vicious horses; controlled mind reaches the end of the road.",
+  "The verses do not say five horses: do not say five. The phone is our own example. Say the same idea is in the Upanishad, never that the idiom came from it."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "pace": "brisk",
+   "text": "तुमने पाँच मिनट के लिए फ़ोन उठाया, और एक घंटा निकल गया! ऐसा क्यों होता है, ये बात ख़ुद मौत ने एक बच्चे को समझाई थी।"
+  },
+  {
+   "key": "third",
+   "pace": "normal",
+   "text": "बच्चे का नाम था नचिकेता। यमराज उसे तीन वरदान दे रहे थे। तीसरे में उसने पूछ लिया: «मरने के बाद क्या होता है?»"
+  },
+  {
+   "key": "dodge",
+   "pace": "faster",
+   "text": "यमराज टालने लगे: «ये मत पूछो! हाथी ले लो, सोना ले लो, जितने साल जीना चाहो, जी लो।»"
+  },
+  {
+   "key": "refuse",
+   "pace": "slow",
+   "text": "नचिकेता बोला: «दौलत से आज तक किसका मन भरा है?»"
+  },
+  {
+   "key": "chariot",
+   "pace": "normal",
+   "text": "तब यमराज ने उसे रथ का उदाहरण दिया। तुम्हारा शरीर एक रथ है। तुम्हारी आँखें, कान और बाकी इंद्रियाँ उसके घोड़े हैं।"
+  },
+  {
+   "key": "reins",
+   "pace": "normal",
+   "text": "रथ चलाने वाली तुम्हारी बुद्धि है। और उसके हाथ में जो लगाम है, वो तुम्हारा मन है।"
+  },
+  {
+   "key": "loose",
+   "pace": "faster",
+   "text": "लगाम ढीली हुई, तो घोड़े जहाँ चाहें, वहाँ भागेंगे। एक रील, फिर एक और रील!"
+  },
+  {
+   "key": "tight",
+   "pace": "normal",
+   "text": "लगाम कसी रही, तो रथ वहीं पहुँचेगा, जहाँ तुम्हें जाना है। क्योंकि तुम घोड़े नहीं हो। तुम रथ के मालिक हो।"
+  },
+  {
+   "key": "cta",
+   "pace": "normal",
+   "text": "आज भी हम कहते हैं, मन पर लगाम रखो। सच बताना, अभी तुम्हारी लगाम किसके हाथ में है: तुम्हारे, या फ़ोन के?"
+  }
+ ]
+}

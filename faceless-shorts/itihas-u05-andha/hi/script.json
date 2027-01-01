@@ -1,0 +1,58 @@
+{
+ "brand": "Itihas Untold",
+ "lang": "hi",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "name": "Viraj - Rich, Confident and Expressive",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75
+ },
+ "series": "Upanishad 5",
+ "title": "बिना पढ़े फ़ॉरवर्ड? उपनिषद ने पहले ही चेताया था | उपनिषद #5 #shorts",
+ "header": "अंधा अंधे को राह दिखाए",
+ "hook": "बिना पढ़े<br><b>फ़ॉरवर्ड कर दिया?</b>",
+ "sources": [
+  "Katha Upanishad 1.2.5 (wisdomlib doc145182, opened): 'Living in the middle of ignorance and regarding themselves as intelligent and learned, the ignorant go round and round, in many crooked ways, like the blind led by the blind.' Yama speaks to Nachiketa.",
+  "Mundaka Upanishad 1.2.8 (opened): nearly the same verse.",
+  "The forwarded message is our own example. Say the same idea is in the Upanishad, never that the idiom came from it."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "pace": "brisk",
+   "text": "ग्रुप में एक मैसेज आया, और किसी ने जाँचा नहीं, बस आगे भेज दिया! इसी गलती के बारे में उपनिषद में बहुत पहले लिखा जा चुका है।"
+  },
+  {
+   "key": "verse",
+   "pace": "normal",
+   "text": "कठ उपनिषद में यमराज नचिकेता से कहते हैं कि कुछ लोग अज्ञान के अंधेरे में जीते हैं, पर ख़ुद को बड़ा समझदार मानते हैं।"
+  },
+  {
+   "key": "blind",
+   "pace": "slow",
+   "text": "वो टेढ़े-मेढ़े रास्तों पर गोल-गोल घूमते रहते हैं, जैसे एक अंधा दूसरे अंधे को रास्ता दिखा रहा हो।"
+  },
+  {
+   "key": "mundaka",
+   "pace": "normal",
+   "text": "मुंडक उपनिषद में भी लगभग यही शब्द कहे गए हैं।"
+  },
+  {
+   "key": "who",
+   "pace": "slow",
+   "text": "पर यहाँ अंधा वो नहीं, जिसे दिखता नहीं। अंधा वो है, जिसे पता ही नहीं कि उसे कुछ नहीं पता।"
+  },
+  {
+   "key": "today",
+   "pace": "normal",
+   "text": "आज यही खेल फ़ोन पर चलता है। एक ने बिना जाँचे भेजा, दूसरे ने आँख मूँदकर मान लिया, और तीसरे ने दस लोगों को भेज दिया।"
+  },
+  {
+   "key": "cta",
+   "pace": "normal",
+   "text": "तो आगे भेजने से पहले एक बार जाँच लेना। सच बताना, ऐसी कौन सी झूठी ख़बर थी, जिसे तुमने सच मान लिया था?"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.62,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Literal translation of 'you are eligible for this' and awkward phrasing ('ऊपर के हो').",
+   "rewrite": "अगर अठारह साल से ऊपर हो और कॉलेज या यूनिवर्सिटी में पढ़ते हो, तो तुम भी इसके लिए एलिजिबल हो।"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Telegraphic fragments copied from English with mixed noun phrases and a verb clause.",
+   "rewrite": "क्या-क्या मिलेगा? इसमें मिलेगी डबल लिमिट, चार-सौ जीबी स्टोरेज, और जेमिनी ओम्नी से वीडियो बना सकोगे।"
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Literal translation of the English metaphor 'the real trap is'.",
+   "rewrite": "और असली पेंच तो यहाँ है कि साल ख़त्म होते ही हर महीने तीन-सौ-निन्यानवे रुपये कटने लगेंगे।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Literal translation of English phrase 'step-by-step link' and repetitive pronoun usage.",
+   "rewrite": "क्या तुम्हें स्टेप-बाय-स्टेप गाइड का लिंक चाहिए? कमेंट में प्लस लिखो, और बताओ कि इस साल जेमिनी से सबसे पहले क्या बनाओगे?"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Unnatural word order and telegraphic fragment copied from English apposition.",
+   "rewrite": "आज का कोडिंग साउंडट्रैक है यंग डीएसए का हुड टॉक, यानी पुणे का कड़क स्ट्रीट रैप! यंग भाऊ बिग बॉस में हैं, तो जियोहॉटस्टार पर उन्हें वोट करो!"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Ahalya folk-style test</title>
+<style>
+@font-face { font-family: 'Rozha One'; src: url('fonts/RozhaOne-Regular.ttf'); }
+@font-face { font-family: 'Tiro Devanagari Hindi'; src: url('fonts/TiroDevanagariHindi-Regular.ttf'); }
+@font-face { font-family: 'Caladea'; font-weight: 700; src: url('fonts/Caladea-Bold.ttf'); }
+html, body { margin: 0; background: #111; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; }
+canvas { display: block; height: 100vh; width: auto; }
+body.capture canvas { width: auto; height: auto; }
+</style></head>
+<body>
+<canvas id="cv" width="1080" height="1920"></canvas>
+<script>if (location.search.includes('capture')) document.body.className = 'capture';</script>
+<!-- huashu-art-motion libs (MIT, vendor/huashu/LICENSE), loaded unchanged as globals: U, PAINT, KIT, MEDIUM -->
+<script src="vendor/huashu/util.js"></script>
+<script src="vendor/huashu/paint.js"></script>
+<script src="vendor/huashu/kit.js"></script>
+<script src="vendor/huashu/brush.js"></script>
+<script src="vendor/huashu/medium.js"></script>
+<script>U.setStage(1080, 1920);</script>
+<script src="src/scene.js"></script>
+</body></html>

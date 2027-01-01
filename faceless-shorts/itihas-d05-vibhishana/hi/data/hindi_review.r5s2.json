@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.43,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "'ऐसी किसी लात' sounds like a literal translation of 'that kick'; spoken Hindi naturally uses 'लात मारने का कोई ज़िक्र'.",
+   "rewrite": "क्या रावण ने सच में भरी सभा में विभीषण को लात मारी थी? वाल्मीकि रामायण में तो लात मारने का कोई ज़िक्र तक नहीं मिलता।"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Missing 'कि' to introduce dialogue quotes, making the spoken delivery sound like written English punctuation.",
+   "rewrite": "विभीषण ने रावण से कहा कि सीता जी को लौटा दीजिए। इस पर रावण बोला कि तुझ पर धिक्कार है, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "'वाल्मीकि में' is an English calque for the text, and 'लात का तो ज़िक्र ही नहीं' is an unnatural telegraphic fragment.",
+   "rewrite": "वाल्मीकि रामायण में रावण बस कड़वी बातें सुनाता है, लात का तो कोई ज़िक्र ही नहीं है। फिर विभीषण गदा उठाकर अपने चार साथियों के साथ आकाश में उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Bookish phrasing ('रचे गए') and an incomplete clause answering the rhetorical question, mimicking English syntax.",
+   "rewrite": "तो लात वाली बात आई कहाँ से? ये आई सोलहवीं सदी के रामचरितमानस से, जहाँ रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उसके चरण छूते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "'घर-घर में पढ़ी जाती है' is a misleading translation of 'standard Valmiki' in Hindi context, and 'जाने का फ़ैसला करते हैं' sounds stiff.",
+   "rewrite": "हाँ, अनुवादक ग्रिफ़िथ के मुताबिक़ एक पुराने बांग्ला संस्करण में लात का ज़िक्र ज़रूर है। पर मूल वाल्मीकि रामायण में विभीषण ख़ुद अपनी मर्ज़ी से चले जाते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

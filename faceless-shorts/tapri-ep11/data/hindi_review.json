@@ -1,0 +1,62 @@
+{
+ "model": "gemini-4-hydrogen-high",
+ "mean": 4.33,
+ "min": 3,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 4,
+   "problem": "'रैप्ड पाने के लिए' and 'सुनने ज़रूरी हैं' sound slightly stiff and translated from English.",
+   "rewrite": "रैप्ड मिलने के लिए तुम्हें कम से कम पाँच आर्टिस्ट और तीस अलग गाने, तीस-तीस सेकंड से ज़्यादा सुनने होंगे।"
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "'लिसनिंग पावर नया आया है' sounds like word-for-word English, and 'यह' is slightly formal for casual speech.",
+   "rewrite": "इस बार लिसनिंग पावर नया जुड़ा है। ये एक से एक हज़ार तक का स्कोर है, जो बताता है कि दुनिया भर में तुम उस आर्टिस्ट के कितने बड़े फ़ैन हो।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Uses 'मेरी' instead of the reflexive 'अपनी' in 'मेरी बात करूँ', sounding like a direct English translation.",
+   "rewrite": "और अगर अपनी बात करूँ, तो इस साल मेरे रैप्ड का नंबर वन गाना रहा, रागा और बेला का पार्ट ऑफ़ द प्लान!"
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "Opening clause is a telegraphic verbless fragment copied from English, joined awkwardly with 'तो'.",
+   "rewrite": "वैम्प की बीट पर रागा और बेला का फ़्लो ऐसा है कि आज का कोडिंग साउंडट्रैक भी यही है। अगला रैप्ड भी, पार्ट ऑफ़ द प्लान!"
+  }
+ ]
+}

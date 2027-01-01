@@ -1,0 +1,69 @@
+{
+ "brand": "Itihas Untold",
+ "lang": "hi",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "name": "Viraj - Rich, Confident and Expressive",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75
+ },
+ "series": "Upanishad 2",
+ "title": "मौत ने एक बच्चे के आगे सिर झुकाया! अतिथि देवो भव | उपनिषद #2 #shorts",
+ "header": "मौत के घर का मेहमान",
+ "hook": "मौत ने सिर झुकाया<br><b>एक बच्चे के आगे!</b>",
+ "sources": [
+  "Katha Upanishad 1.1.1-1.1.10 (wisdomlib doc145148 to doc145157, opened): father gives away worn-out cows; Nachiketas asks three times to whom he will be given; unto Death do I give thee; three nights fasting in Death's house; Death: be my prostration to you, ask three boons; first boon: father calm and not angry.",
+  "Taittiriya Upanishad 1.11 (opened earlier): atithi devo bhava.",
+  "Atithi Devo Bhavah campaign, Ministry of Tourism, 2004-05: Lok Sabha answer, eparlib.sansad.in 19237 (via search, not opened).",
+  "Death was away: Shankara commentary on 1.1.7. The guest in 1.1.7-9 is called a Brahmana guest: say so in the pinned comment."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "pace": "brisk",
+   "text": "एक बार मौत को एक बच्चे के आगे सिर झुकाना पड़ा, क्योंकि घर आया मेहमान भूखा रह गया था!"
+  },
+  {
+   "key": "cows",
+   "pace": "normal",
+   "text": "ये कठ उपनिषद की कहानी है। एक आदमी दान में ऐसी गायें दे रहा था, जो बूढ़ी हो चुकी थीं और दूध भी नहीं देती थीं।"
+  },
+  {
+   "key": "ask",
+   "pace": "normal",
+   "text": "उसके बेटे नचिकेता से ये देखा नहीं गया। उसने पूछा: «पिताजी, आप मुझे किसको दान में देंगे?» एक बार नहीं, तीन बार!"
+  },
+  {
+   "key": "anger",
+   "pace": "faster",
+   "text": "पिता झल्लाकर बोले: «जा, तुझे मौत को देता हूँ!»"
+  },
+  {
+   "key": "wait",
+   "pace": "slow",
+   "text": "और नचिकेता सच में मौत के घर पहुँच गया। पर यमराज घर पर थे ही नहीं। तीन रातें वो वहीं भूखा बैठा रहा।"
+  },
+  {
+   "key": "bow",
+   "pace": "normal",
+   "text": "यमराज लौटे, तो उन्होंने बच्चे के आगे सिर झुकाया और बोले: «तीन रातें भूखे रहे हो, तो तीन वरदान माँग लो।»"
+  },
+  {
+   "key": "line",
+   "pace": "normal",
+   "text": "टूरिज़्म वाले ऐड में तुमने सुना होगा: अतिथि देवो भव, यानी मेहमान को देवता मानो। ये शब्द तैत्तिरीय उपनिषद के हैं, और इस कहानी में तो मौत ने भी यही बात मानी।"
+  },
+  {
+   "key": "boon",
+   "pace": "slow",
+   "text": "और नचिकेता ने पहला वरदान क्या माँगा? सोना-चाँदी नहीं, बस इतना कि मैं घर लौटूँ तो पिताजी नाराज़ न हों।"
+  },
+  {
+   "key": "cta",
+   "pace": "normal",
+   "text": "पर तीसरे वरदान पर तो मौत भी बात टालने लगी। वो अगली कहानी में बताऊँगा। तुम होते, तो मौत से क्या माँगते?"
+  }
+ ]
+}

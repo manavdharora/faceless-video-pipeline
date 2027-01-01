@@ -1,0 +1,74 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.18,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Telegraphic fragment from English; lacks a natural spoken verb for the hours watched.",
+   "rewrite": "साठ दिनों में सौ करोड़ घंटे देखे गए और साढ़े तीन अरब वोट! आख़िर बिग बॉस ये सब करता कैसे है?"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Unnatural English-style relative clause and awkward word order ('सलमान इससे जुड़े').",
+   "rewrite": "नीदरलैंड्स के शो बिग ब्रदर का ये फ़ॉर्मैट दो हज़ार छह में भारत आया और दो हज़ार दस में इससे सलमान जुड़े।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Literal translation of 'research shows that' ('रिसर्च बताती है') and clunky nested clauses.",
+   "rewrite": "पहला राज़ सुनो: रिसर्च कहती है, रियलिटी टीवी का असली मज़ा ही इस अहसास में है कि हम इनसे बेहतर हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Literal translation 'बेइज़्ज़ती देखकर' (needs 'होते') and repetitive English verb ellipsis ('करता है').",
+   "rewrite": "दूसरा राज़ सुनो: किसी की बेइज़्ज़ती होते देखकर हमारा दिमाग़ ठीक वैसे ही रिएक्ट करता है, जैसे किसी को चोट लगने पर!"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Direct calque of English 'shared twice as much'; in natural spoken Hindi it requires 'ज़्यादा'.",
+   "rewrite": "तीसरा राज़ सुनो: हमारी टीम वर्सेस उनकी टीम वाली पोस्ट्स लगभग दोगुनी ज़्यादा शेयर होती हैं।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Awkward calque 'डिले से चलता है' and stiff passive phrasing ('कट लगाए जा सकें').",
+   "rewrite": "अब ज़रा टेक समझो: चौबीस घंटे वाला चैनल असल में डिफ़र्ड होता है, यानी थोड़ी देरी से चलता है, ताकि कट लगाया जा सके।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Comma splice joining two independent clauses, missing connective 'भी', and awkward singular 'बैच बनता है'.",
+   "rewrite": "ये अरबों टैप्स ऐसे गिने जाते हैं: पहले बैच बनते हैं, फिर क्यू लगती है और तब जाकर काउंटिंग होती है। हॉटस्टार ने भी ऐसे ही पाँच अरब इमोजी गिने थे।"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Unnatural hyphenated numbers and literal translation of 'handled people' ('लोगों को संभाला' instead of 'दर्शकों को संभाला').",
+   "rewrite": "क्रिकेट में इन्होंने पाँच करोड़ नब्बे लाख दर्शकों को एक साथ संभाला, और नियम बस एक था: वीडियो चलना चाहिए!"
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "Literal translation of the English idiom 'pulls the crowd' ('भीड़ खींचती है').",
+   "rewrite": "साइकोलॉजी भीड़ खींच लाती है और टेक उसे संभालता है।"
+  },
+  {
+   "i": 9,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 10,
+   "score": 3,
+   "problem": "Unpunctuated song title ('ट्रैक बस झूठ') and tense mismatch ('बची' instead of habitual 'बचती है').",
+   "rewrite": "हरिकेन की बीट, एनकोर और काल्म का फ़्लो, सीधे मौत का ट्रैक 'बस झूठ'—ये है आज का कोडिंग साउंडट्रैक! क्योंकि चौबीस घंटे की फ़ुटेज से बनता है एक घंटे का एपिसोड, और रियलिटी वही है जो एडिट के बाद बचती है, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

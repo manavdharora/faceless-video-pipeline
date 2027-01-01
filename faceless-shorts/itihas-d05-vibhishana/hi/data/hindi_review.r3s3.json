@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.43,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 4,
+   "problem": "Clunky mix of indirect speech marker कि with direct imperative लौटा दीजिए; direct dialogue sounds much more natural for spoken storytelling.",
+   "rewrite": "विभीषण ने रावण से कहा, 'सीता जी को लौटा दीजिए।' इस पर रावण बोला, 'धिक्कार है तुझ पर, तू कुल का कलंक है!'"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Unnatural causative लात नहीं मरवाते translated literally from English, and awkward phrasing आकाश मार्ग से चल पड़ते हैं for flying.",
+   "rewrite": "वाल्मीकि रामायण में रावण सिर्फ़ कड़वी बातें कहता है, कोई लात नहीं मारता। फिर विभीषण गदा उठाते हैं, और अपने चार साथियों के साथ आकाश मार्ग से उड़ चलते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Awkward repetition of ये बात आई, bookish and unnatural लिखे रामचरितमानस, and repetitive use of the name रावण.",
+   "rewrite": "तो फिर लात मारने वाली ये बात आई कहाँ से? ये आई सोलहवीं सदी के रामचरितमानस से। उसमें रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उसके चरण पकड़ते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "Literal calque जो रामायण ज़्यादातर लोग पढ़ते हैं for standard Ramayana, and abrupt phrasing अपनी मर्ज़ी से जाते हैं.",
+   "rewrite": "हालाँकि अनुवादक ग्रिफ़िथ बताते हैं कि वाल्मीकि रामायण के एक पुराने बंगाली संस्करण में लात का ज़िक्र मिलता है। पर आम तौर पर पढ़ी जाने वाली रामायण में विभीषण अपनी मर्ज़ी से ही जाते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "चौंकाने वाली बात is an English calque, and the closing sentence is a flat literal translation that fails to engage the viewer in the casual तुम register.",
+   "rewrite": "और सबसे दिलचस्प बात ये है कि श्रीराम ने उन्हें युद्ध से पहले ही लंका का राजा बना दिया था। ये पूरी कहानी तुम हमारे नए वीडियो में देख सकते हो।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

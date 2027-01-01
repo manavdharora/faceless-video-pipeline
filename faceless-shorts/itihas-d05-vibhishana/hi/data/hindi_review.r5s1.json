@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.86,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Missing 'कि' before reported speech and dialogue sounds like written English quotation syntax rather than natural spoken Hindi.",
+   "rewrite": "विभीषण ने रावण से कहा कि सीता जी को लौटा दीजिए। इस पर रावण बोला कि धिक्कार है तुझ पर, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'वाल्मीकि में' is an unnatural English calque for the text, and 'लात का तो ज़िक्र ही नहीं' is an incomplete telegraphic fragment lacking a verb.",
+   "rewrite": "वाल्मीकि रामायण में रावण बस कड़वी बातें सुनाता है, लात का तो कोई ज़िक्र ही नहीं है। फिर विभीषण गदा उठाकर अपने चार साथियों के साथ आकाश में उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "'रचे गए' sounds bookish, and using singular/informal 'उसके' instead of respectful 'उनके' conflicts with 'चरण छूते हैं'.",
+   "rewrite": "तो लात वाली बात आई कहाँ से? सोलहवीं सदी के रामचरितमानस से, जहाँ रावण सचमुच लात मारता है और विभीषण फिर भी बार-बार उनके चरण छूते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "'हाँ' is an unnatural translation for 'To be fair', and 'जाने का फ़ैसला करते हैं' is a stiff translation of 'leaves by choice'.",
+   "rewrite": "वैसे, अनुवादक ग्रिफ़िथ के मुताबिक़ एक पुराने बांग्ला संस्करण में लात का ज़िक्र मिलता है। पर जो रामायण घर-घर में पढ़ी जाती है, उसमें विभीषण ख़ुद अपनी मर्ज़ी से जाते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.85,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Repetitive postposition ('के... के') and missing emphatic 'ही' after the teaser to emphasize the brevity.",
+   "rewrite": "बिग बॉस बीस के सिर्फ़ बीस सेकंड वाले टीज़र पर ही करीब साढ़े छह करोड़ व्यूज़ आ गए! ये बीस साल पुराना शो आज भी इतना वायरल कैसे है?"
+  },
+  {
+   "i": 1,
+   "score": 4,
+   "problem": "'पहुँचती हैं' sounds flat and literal; spoken storytelling naturally uses 'पहुँच जाती हैं'.",
+   "rewrite": "और इसका जवाब है रील्स! ये शो ऐसे मोमेंट्स बनाता है, जिनकी क्लिप्स सीधे तुम्हारे फ़ोन तक पहुँच जाती हैं।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'पहले वो मोमेंट याद करो' is a literal English translation, and 'से सीधे... तक पहुँच गई' is awkward phrasing.",
+   "rewrite": "ज़रा वो मोमेंट याद करो, जब ट्रोल्स को जवाब देते हुए सलमान ने अपनी शर्ट उतार दी थी, और उस हफ़्ते स्ट्रीमिंग व्यूअरशिप एक करोड़ अड़सठ लाख से सीधे दो करोड़ दस लाख पहुँच गई थी!"
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "'रिसर्च बताती है' is an unnatural, bookish translation of 'research shows'; spoken Hindi naturally uses 'रिसर्च कहती है'.",
+   "rewrite": "आख़िर ये चला क्यों? रिसर्च कहती है कि रियलिटी टीवी में सबसे ज़्यादा मज़ा तब आता है, जब किसी को सबक सिखाया जाता है।"
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "'इस एक मोमेंट के' sounds translated from English; 'इस अकेले मोमेंट के' is much more natural and emphatic when spoken.",
+   "rewrite": "बाक़ी काम रील्स ने कर दिया—हमने गिना तो सोलह चैनलों पर इस अकेले मोमेंट के इक्कीस वीडियो मिले, जिन पर करीब चालीस लाख व्यूज़ आ गए!"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "'किया गया प्रैंक था' is stiff, textbook passive phrasing translated from English; spoken Hindi naturally uses 'बस एक प्रैंक था'.",
+   "rewrite": "फिर आया वो प्रोमो, जिसमें सलमान के सीने में दर्द उठा तो फ़ैन्स डर गए, पर एपिसोड में पता चला कि ये तो क़ाज़ी को सबक सिखाने के लिए बस एक प्रैंक था।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 4,
+   "problem": "'दिखाया गया' sounds like a dry passive translation; 'दिखा दिया गया' flows much more naturally in spoken Hindi.",
+   "rewrite": "और फिर वीकेंड के वार में वीडियो प्रूफ़ दिखा दिया गया, क्योंकि घर में लगे सौ से ज़्यादा कैमरे चौबीसों घंटे सब कुछ रिकॉर्ड करते हैं!"
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "'दोगुने शेयर आते हैं' is an unnatural literal translation of 'posts get double shares'; spoken Hindi uses 'दोगुनी शेयर होती हैं'.",
+   "rewrite": "सबूत आते ही दोनों टीमों के फ़ैन्स में घमासान छिड़ जाता है, ऐसी पोस्ट्स करीब दोगुनी शेयर होती हैं, और ये पूरी लड़ाई साढ़े तीन अरब वोटों पर जाकर ख़त्म होती है!"
+  },
+  {
+   "i": 9,
+   "score": 3,
+   "problem": "Wrong grammatical agreement in 'वीडियो चलते रहना चाहिए' (must be 'वीडियो चलता रहना चाहिए') and awkward clause linking.",
+   "rewrite": "और ये सब संभालता है हॉटस्टार का सर्वर, जो क्रिकेट में पाँच करोड़ नब्बे लाख स्ट्रीम्स झेल चुका है, और फंडा बस एक ही है: वीडियो चलता रहना चाहिए!"
+  },
+  {
+   "i": 10,
+   "score": 4,
+   "problem": "Telegraphic fragment copied from English and missing 'से' in 'फिर से वही सब' for smooth spoken rhythm.",
+   "rewrite": "तो फ़ॉर्मूला एकदम सीधा है: पहले क्लिप बनने लायक मोमेंट्स, फिर रील्स, फिर फ़ैन वॉर, फिर वोट्स, और अगले हफ़्ते फिर से वही सब!"
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 4,
+   "problem": "Opening prepositional phrase ('हरिकेन की बीट पर... के साथ') sounds translated from English; phrasing needs smoother flow and clearer framing of the song name.",
+   "rewrite": "हरिकेन की बीट और एनकोर-काल्म के फ़्लो के साथ, आज का कोडिंग साउंडट्रैक है सीधे मौत का गाना 'बस झूठ'! क्योंकि जैसा प्रोमो कटता है, वैसी ही रियलिटी दिखती है—बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

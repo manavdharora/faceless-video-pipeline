@@ -1,0 +1,19 @@
+L0 4/5  Slightly unnatural verb phrasing ('पार किए' instead of compound verb 'पार कर लिए').
+      → फ़िले मिन्यॉन ने लगभग एक दिन में साढ़े-चार-लाख व्यूज़ पार कर लिए, लेकिन यूट्यूब पर व्यू का मतलब बदल चुका है।
+L1 3/5  Missing emphatic particle 'ही' and postposition 'तक' make the contrast sound stiff and unnatural.
+      → चौबीस अगस्त से व्यू पहले फ़्रेम से ही गिना जाता है, जबकि स्पॉटिफ़ाई पर तीस सेकंड तक सुनना पड़ता है।
+L2 2/5  Telegraphic sentence fragments copied directly from English without finite verbs.
+      → शॉर्ट फ़ीड या होवर पर वीडियो चला तो व्यू मिलेगा, और थंबनेल सिर्फ़ दिखा तो बस इम्प्रेशन होगा।
+L3 2/5  Unnatural literal translation of 'watching past a few seconds' ('कुछ सेकंड से आगे देखना').
+      → पुराना व्यू अब एंगेज्ड व्यू है, यानी टैप करके या कुछ सेकंड से ज़्यादा देर देखना।
+L4 3/5  Unnatural word order in literal translation of internet slang ('ऑरा प्लस हज़ार').
+      → कमाई और रिटेंशन का असली हिसाब अब भी इसी से होता है, प्लस हज़ार ऑरा!
+L5 3/5  Unnatural phrasing ('अंदाज़े से गिने जाते हैं'); Hindi uses 'अंदाज़ा लगाना' rather than estimating a count directly.
+      → नवंबर से टीवी पर साथ बैठे लोगों की गिनती भी अंदाज़े से की जाती है।
+L6 3/5  Missing conditional and viewer pronoun ('अगर तुमने') and awkward translated English slang ('सीधा एल').
+      → अगर तुमने एक ही वीडियो कई टैब या डिवाइस पर चलाया, तो वो प्ले कट सकते हैं, सीधा एल!
+L7 2/5  Stiff, unnatural word order translated literally from English; lacks natural conversational flow.
+      → कमेंट करके बताओ, तुम्हें व्यू पर भरोसा है या एंगेज्ड पर?
+L8 2/5  Written-style punctuation and telegraphic phrasing ('कोडिंग साउंडट्रैक:') unnatural for spoken voiceover.
+      → जीटीए सिक्स पहले आया, रफ़्तार का नया गाना बाद में! कोडिंग का साउंडट्रैक है फ़िले मिन्यॉन, कृष्णा, सीधे मौत, रफ़्तार!
+RESULT FAIL  mean 2.67 min 2  (gemini-3.8-flash-high)

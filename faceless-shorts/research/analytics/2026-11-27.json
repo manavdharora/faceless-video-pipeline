@@ -1,0 +1,2808 @@
+{
+ "fetched_utc": "2026-11-27T15:01:05.599Z",
+ "notes": [
+  "UK time = GMT/UTC in November; IST = UK + 5:30.",
+  "YouTube public counters (views/likes/comments) are live; YouTube Analytics (engagedViews, avg view %, subs gained, shares, curves, daily) lag ~48 h: daily rows end 2026-11-24, so Day 4 EN, Day 5, long-form #2/#3, Tapri ep08-ep10 have little or no analytics yet.",
+  "stayed = analytics engagedViews / analytics views (proxy for viewed-vs-swiped). first2d = analytics views on publish day + next day.",
+  "Instagram insights are lifetime per reel via Graph API (system-user tokens); ig_watch_pct_approx = avg watch time / our render length (Itihas IG uses the Hindi cut length).",
+  "Content ID claims are not visible through the YouTube Data/Analytics APIs (no regionRestriction on any video).",
+  "subscribedStatus query failed for Tech Ki Tapri: \"An internal error has occurred.\" (YouTube Analytics)"
+ ],
+ "youtube": [
+  {
+   "channel": {
+    "id": "CHANNEL_ID",
+    "title": "Itihas Untold English",
+    "handle": "@itihasuntoldenglish",
+    "subscribers": 15,
+    "views": 8459,
+    "videos": 11
+   },
+   "traffic_30d": [
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 5619,
+     "estimatedMinutesWatched": 2100
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 991,
+     "estimatedMinutesWatched": 200
+    },
+    {
+     "insightTrafficSourceType": "SUBSCRIBER",
+     "views": 462,
+     "estimatedMinutesWatched": 168
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 100,
+     "estimatedMinutesWatched": 42
+    },
+    {
+     "insightTrafficSourceType": "RELATED_VIDEO",
+     "views": 16,
+     "estimatedMinutesWatched": 50
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 13,
+     "estimatedMinutesWatched": 5
+    },
+    {
+     "insightTrafficSourceType": "EXT_URL",
+     "views": 8,
+     "estimatedMinutesWatched": 26
+    },
+    {
+     "insightTrafficSourceType": "SHORTS_CONTENT_LINKS",
+     "views": 5,
+     "estimatedMinutesWatched": 5
+    },
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 2,
+     "estimatedMinutesWatched": 0
+    }
+   ],
+   "content_type_30d": [
+    {
+     "creatorContentType": "creatorContentTypeUnspecified",
+     "views": 0,
+     "engagedViews": 0,
+     "averageViewDuration": 0,
+     "averageViewPercentage": 0,
+     "subscribersGained": 3,
+     "likes": 0,
+     "shares": 0
+    },
+    {
+     "creatorContentType": "shorts",
+     "views": 6715,
+     "engagedViews": 2884,
+     "averageViewDuration": 42,
+     "averageViewPercentage": 74,
+     "subscribersGained": 7,
+     "likes": 106,
+     "shares": 0
+    },
+    {
+     "creatorContentType": "videoOnDemand",
+     "views": 501,
+     "engagedViews": 103,
+     "averageViewDuration": 150,
+     "averageViewPercentage": 26.669999999999998,
+     "subscribersGained": 1,
+     "likes": 2,
+     "shares": 1
+    }
+   ],
+   "country_30d": [
+    {
+     "country": "IN",
+     "views": 5675
+    },
+    {
+     "country": "GB",
+     "views": 132
+    },
+    {
+     "country": "US",
+     "views": 60
+    },
+    {
+     "country": "AE",
+     "views": 45
+    },
+    {
+     "country": "PH",
+     "views": 26
+    },
+    {
+     "country": "ZA",
+     "views": 21
+    }
+   ],
+   "subscribed_status_30d": [
+    {
+     "subscribedStatus": "UNSUBSCRIBED",
+     "views": 7210,
+     "averageViewPercentage": 61.63000000000001
+    },
+    {
+     "subscribedStatus": "SUBSCRIBED",
+     "views": 6,
+     "averageViewPercentage": 67.43
+    }
+   ],
+   "daily": [
+    {
+     "day": "2026-11-11",
+     "views": 718,
+     "estimatedMinutesWatched": 217,
+     "subscribersGained": 5
+    },
+    {
+     "day": "2026-11-12",
+     "views": 441,
+     "estimatedMinutesWatched": 109,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-11-13",
+     "views": 132,
+     "estimatedMinutesWatched": 37,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-14",
+     "views": 753,
+     "estimatedMinutesWatched": 219,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-15",
+     "views": 563,
+     "estimatedMinutesWatched": 172,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-11-16",
+     "views": 69,
+     "estimatedMinutesWatched": 23,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 1789,
+     "estimatedMinutesWatched": 540,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-18",
+     "views": 956,
+     "estimatedMinutesWatched": 235,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-11-19",
+     "views": 116,
+     "estimatedMinutesWatched": 39,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-11-20",
+     "views": 1254,
+     "estimatedMinutesWatched": 829,
+     "subscribersGained": 2
+    },
+    {
+     "day": "2026-11-21",
+     "views": 130,
+     "estimatedMinutesWatched": 98,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-22",
+     "views": 240,
+     "estimatedMinutesWatched": 55,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 36,
+     "estimatedMinutesWatched": 14,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 19,
+     "estimatedMinutesWatched": 7,
+     "subscribersGained": 0
+    }
+   ],
+   "videos": [
+    {
+     "id": "T_8ZAHztrcw",
+     "label": "Day 5 Vibhishan kick",
+     "format": "short",
+     "lang": "en",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "Ravan Never Kicked Vibhishan? Not in Valmiki 😱 | Valmiki Check #5 #shorts",
+     "published_uk": "2026-11-27 14:52 UK",
+     "published_ist": "2026-11-27 20:22 IST",
+     "seconds": 55,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 0,
+     "likes": 0,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": null,
+     "traffic": [],
+     "curve": {}
+    },
+    {
+     "id": "mpYLCFzcPJE",
+     "label": "Day 4 Lakshman 14 yrs no sleep / Urmila",
+     "format": "short",
+     "lang": "en",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "· Day 4. Kya Lakshman sach mein chaudah saal nahi soye the, aur Urmila unki jagah soyi thin?",
+     "published_uk": "2026-11-25 17:47 UK",
+     "published_ist": "2026-11-25 23:17 IST",
+     "seconds": 51,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 1144,
+     "likes": 17,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": null,
+     "traffic": [],
+     "curve": {}
+    },
+    {
+     "id": "Lt3k_2m3u3I",
+     "label": "Long-form #3 Vibhishana",
+     "format": "long",
+     "lang": "en",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "Was Vibhishana a Traitor? 5 Myths vs the Actual Verses",
+     "published_uk": "2026-11-25 17:17 UK",
+     "published_ist": "2026-11-25 22:47 IST",
+     "seconds": 444,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 80,
+     "likes": 2,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": null,
+     "traffic": [],
+     "curve": {}
+    },
+    {
+     "id": "seAb2swV9Jg",
+     "label": "Long-form #2 Indrajit",
+     "format": "long",
+     "lang": "en",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "The Only Way to Kill Indrajit (It Wasn't 14 Years Without Sleep)",
+     "published_uk": "2026-11-24 22:11 UK",
+     "published_ist": "2026-11-25 03:41 IST",
+     "seconds": 444,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 4,
+     "likes": 1,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": 0,
+     "traffic": [],
+     "curve": {}
+    },
+    {
+     "id": "sDdNP16pwcY",
+     "label": "Day 3 Shiv Tandav / Kailash",
+     "format": "short",
+     "lang": "en",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "Is Ravan's Shiva Tandav in Valmiki? The Curse on Kailash | Valmiki Check #3 🏔️ #shorts",
+     "published_uk": "2026-11-20 17:38 UK",
+     "published_ist": "2026-11-20 23:08 IST",
+     "seconds": 61,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 1439,
+     "likes": 23,
+     "comments": 1,
+     "a_views": 1439,
+     "engagedViews": 561,
+     "stayed_pct": 39.0,
+     "avgViewPct": 114.6,
+     "avgViewSec": 69,
+     "minutesWatched": 863,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 1193,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 1312
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 110
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 15
+      },
+      {
+       "insightTrafficSourceType": "SUBSCRIBER",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.798,
+      "0.05": 1.775,
+      "0.1": 1.664,
+      "0.25": 1.223,
+      "0.5": 1.084,
+      "0.75": 1.048,
+      "0.9": 0.918,
+      "1.0": 0.814
+     }
+    },
+    {
+     "id": "azwM6Mi_uwA",
+     "label": "Day 2 Shabari berries (TV Ramayan vs Valmiki)",
+     "format": "short",
+     "lang": "en",
+     "tags": [
+      "tv-tie-in",
+      "myth-bust",
+      "serial-clip"
+     ],
+     "title": "Did Ram Really Eat Shabari's Tasted Berries? Valmiki Check #2 🫐 #shorts",
+     "published_uk": "2026-11-18 12:47 UK",
+     "published_ist": "2026-11-18 18:17 IST",
+     "seconds": 54,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 974,
+     "likes": 17,
+     "comments": 0,
+     "a_views": 965,
+     "engagedViews": 400,
+     "stayed_pct": 41.5,
+     "avgViewPct": 55.9,
+     "avgViewSec": 30,
+     "minutesWatched": 219,
+     "subsGained": 3,
+     "shares": 0,
+     "first2d_views": 834,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 893
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 56
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 16
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.14,
+      "0.05": 1.09,
+      "0.1": 0.995,
+      "0.25": 0.665,
+      "0.5": 0.517,
+      "0.75": 0.432,
+      "0.9": 0.383,
+      "1.0": 0.168
+     }
+    },
+    {
+     "id": "R6A9X5JA-fo",
+     "label": "Day 1 Jatayu (Movie vs Valmiki)",
+     "format": "short",
+     "lang": "en",
+     "tags": [
+      "film-tie-in",
+      "myth-bust"
+     ],
+     "title": "Ramayana Movie vs Valmiki: Did Jatayu Actually Beat Ravana? 🦅 #shorts",
+     "published_uk": "2026-11-17 16:36 UK",
+     "published_ist": "2026-11-17 22:06 IST",
+     "seconds": 60,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 1596,
+     "likes": 22,
+     "comments": 1,
+     "a_views": 1592,
+     "engagedViews": 693,
+     "stayed_pct": 43.5,
+     "avgViewPct": 66.6,
+     "avgViewSec": 39,
+     "minutesWatched": 499,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 1511,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 1347
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 221
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 18
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 5
+      },
+      {
+       "insightTrafficSourceType": "EXT_URL",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.192,
+      "0.05": 1.139,
+      "0.1": 1.032,
+      "0.25": 0.75,
+      "0.5": 0.641,
+      "0.75": 0.548,
+      "0.9": 0.502,
+      "1.0": 0.271
+     }
+    },
+    {
+     "id": "5CkxmnsvhwY",
+     "label": "Shraap / ten heads (long01 trailer S2)",
+     "format": "short",
+     "lang": "en",
+     "tags": [],
+     "title": "\"Aur Kitne Shraap Lega?\" The Curse Behind Ravana's Ten Heads #shorts #ramayana #valmikiramayana",
+     "published_uk": "2026-11-14 15:12 UK",
+     "published_ist": "2026-11-14 20:42 IST",
+     "seconds": 46,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 56,
+     "likes": 0,
+     "comments": 0,
+     "a_views": 56,
+     "engagedViews": 26,
+     "stayed_pct": 46.4,
+     "avgViewPct": 49.9,
+     "avgViewSec": 22,
+     "minutesWatched": 10,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 38,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 43
+      },
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 8
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "EXT_URL",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.038,
+      "0.05": 1,
+      "0.1": 0.885,
+      "0.25": 0.731,
+      "0.5": 0.461,
+      "0.75": 0.385,
+      "0.9": 0.269,
+      "1.0": 0.154
+     }
+    },
+    {
+     "id": "Zr8e1BrRYI8",
+     "label": "Lakshman Rekha (long01 trailer S1)",
+     "format": "short",
+     "lang": "en",
+     "tags": [
+      "myth-bust",
+      "film-week"
+     ],
+     "title": "There's No Lakshman Rekha in Valmiki. One Ramayana Has Seven. #shorts",
+     "published_uk": "2026-11-14 15:06 UK",
+     "published_ist": "2026-11-14 20:36 IST",
+     "seconds": 40,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 1274,
+     "likes": 17,
+     "comments": 0,
+     "a_views": 1274,
+     "engagedViews": 657,
+     "stayed_pct": 51.6,
+     "avgViewPct": 75.1,
+     "avgViewSec": 30,
+     "minutesWatched": 344,
+     "subsGained": 1,
+     "shares": 0,
+     "first2d_views": 1198,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 1180
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 73
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 18
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "EXT_URL",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.236,
+      "0.05": 1.158,
+      "0.1": 1.14,
+      "0.25": 0.959,
+      "0.5": 0.747,
+      "0.75": 0.589,
+      "0.9": 0.498,
+      "1.0": 0.291
+     }
+    },
+    {
+     "id": "uTqMFzS_FQA",
+     "label": "Long-form #1 Sita Haran",
+     "format": "long",
+     "lang": "en",
+     "tags": [],
+     "title": "Did Ravana Touch Sita? 5 Ramayanas, 5 Answers",
+     "published_uk": "2026-11-14 15:04 UK",
+     "published_ist": "2026-11-14 20:34 IST",
+     "seconds": 566,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 501,
+     "likes": 2,
+     "comments": 0,
+     "a_views": 500,
+     "engagedViews": 102,
+     "stayed_pct": 20.4,
+     "avgViewPct": 26.9,
+     "avgViewSec": 152,
+     "minutesWatched": 270,
+     "subsGained": 1,
+     "shares": 1,
+     "first2d_views": 29,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SUBSCRIBER",
+       "views": 458
+      },
+      {
+       "insightTrafficSourceType": "RELATED_VIDEO",
+       "views": 16
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 9
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 7
+      },
+      {
+       "insightTrafficSourceType": "SHORTS_CONTENT_LINKS",
+       "views": 5
+      },
+      {
+       "insightTrafficSourceType": "EXT_URL",
+       "views": 3
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 2
+      }
+     ],
+     "curve": {
+      "0.01": 0.931,
+      "0.05": 0.647,
+      "0.1": 0.431,
+      "0.25": 0.333,
+      "0.5": 0.245,
+      "0.75": 0.216,
+      "0.9": 0.167,
+      "1.0": 0.137
+     }
+    },
+    {
+     "id": "wXaopuhfjeY",
+     "label": "Long-form #1 HI duplicate (private)",
+     "format": "long",
+     "lang": "hi",
+     "tags": [],
+     "title": "क्या रावण ने सीता को छुआ था? 5 रामायण, 5 जवाब",
+     "published_uk": "2026-11-14 14:52 UK",
+     "published_ist": "2026-11-14 20:22 IST",
+     "seconds": 552,
+     "privacy": "private",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 1,
+     "likes": 0,
+     "comments": 0,
+     "a_views": 1,
+     "engagedViews": 1,
+     "stayed_pct": 100.0,
+     "avgViewPct": 0.4,
+     "avgViewSec": 2,
+     "minutesWatched": 0,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": null,
+     "traffic": null,
+     "curve": {}
+    },
+    {
+     "id": "HW6VlXPDZGc",
+     "label": "Kumbhakarna (pre-daily)",
+     "format": "short",
+     "lang": "en",
+     "tags": [],
+     "title": "Kumbhakarna Told Ravan He Was Wrong, Then Fought Anyway",
+     "published_uk": "2026-11-11 17:40 UK",
+     "published_ist": "2026-11-11 23:10 IST",
+     "seconds": 73,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "en-IN",
+      "cat": "27"
+     },
+     "views_public": 1405,
+     "likes": 27,
+     "comments": 1,
+     "a_views": 1389,
+     "engagedViews": 547,
+     "stayed_pct": 39.4,
+     "avgViewPct": 56.7,
+     "avgViewSec": 41,
+     "minutesWatched": 394,
+     "subsGained": 3,
+     "shares": 0,
+     "first2d_views": 1159,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 879
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 481
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 21
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 4
+      },
+      {
+       "insightTrafficSourceType": "SUBSCRIBER",
+       "views": 3
+      },
+      {
+       "insightTrafficSourceType": "EXT_URL",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.303,
+      "0.05": 1.037,
+      "0.1": 0.847,
+      "0.25": 0.607,
+      "0.5": 0.528,
+      "0.75": 0.489,
+      "0.9": 0.46,
+      "1.0": 0.388
+     }
+    }
+   ]
+  },
+  {
+   "channel": {
+    "id": "CHANNEL_ID",
+    "title": "Itihas Untold",
+    "handle": "@itihaasuntoldhindi",
+    "subscribers": 11,
+    "views": 7284,
+    "videos": 11
+   },
+   "traffic_30d": [
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 5313,
+     "estimatedMinutesWatched": 2066
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 770,
+     "estimatedMinutesWatched": 180
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 31,
+     "estimatedMinutesWatched": 10
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 13,
+     "estimatedMinutesWatched": 6
+    },
+    {
+     "insightTrafficSourceType": "SUBSCRIBER",
+     "views": 5,
+     "estimatedMinutesWatched": 1
+    },
+    {
+     "insightTrafficSourceType": "SOUND_PAGE",
+     "views": 2,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "insightTrafficSourceType": "SHORTS_CONTENT_LINKS",
+     "views": 2,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "insightTrafficSourceType": "RELATED_VIDEO",
+     "views": 1,
+     "estimatedMinutesWatched": 9
+    },
+    {
+     "insightTrafficSourceType": "EXT_URL",
+     "views": 1,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "insightTrafficSourceType": "HASHTAGS",
+     "views": 1,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "estimatedMinutesWatched": 0
+    }
+   ],
+   "content_type_30d": [
+    {
+     "creatorContentType": "shorts",
+     "views": 6134,
+     "engagedViews": 3455,
+     "averageViewDuration": 36,
+     "averageViewPercentage": 63.79,
+     "subscribersGained": 11,
+     "likes": 142,
+     "shares": 1
+    },
+    {
+     "creatorContentType": "videoOnDemand",
+     "views": 5,
+     "engagedViews": 4,
+     "averageViewDuration": 148,
+     "averageViewPercentage": 26.96,
+     "subscribersGained": 0,
+     "likes": 0,
+     "shares": 0
+    }
+   ],
+   "country_30d": [
+    {
+     "country": "IN",
+     "views": 5801
+    },
+    {
+     "country": "NP",
+     "views": 55
+    },
+    {
+     "country": "GB",
+     "views": 32
+    },
+    {
+     "country": "BD",
+     "views": 31
+    }
+   ],
+   "subscribed_status_30d": [
+    {
+     "subscribedStatus": "UNSUBSCRIBED",
+     "views": 6139,
+     "averageViewPercentage": 63.39
+    },
+    {
+     "subscribedStatus": "SUBSCRIBED",
+     "views": 0,
+     "averageViewPercentage": 0
+    }
+   ],
+   "daily": [
+    {
+     "day": "2026-11-11",
+     "views": 380,
+     "estimatedMinutesWatched": 128,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-12",
+     "views": 622,
+     "estimatedMinutesWatched": 215,
+     "subscribersGained": 3
+    },
+    {
+     "day": "2026-11-13",
+     "views": 57,
+     "estimatedMinutesWatched": 13,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-14",
+     "views": 466,
+     "estimatedMinutesWatched": 107,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-15",
+     "views": 761,
+     "estimatedMinutesWatched": 205,
+     "subscribersGained": 2
+    },
+    {
+     "day": "2026-11-16",
+     "views": 109,
+     "estimatedMinutesWatched": 33,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 33,
+     "estimatedMinutesWatched": 5,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-18",
+     "views": 1629,
+     "estimatedMinutesWatched": 560,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-19",
+     "views": 199,
+     "estimatedMinutesWatched": 85,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-11-20",
+     "views": 1549,
+     "estimatedMinutesWatched": 784,
+     "subscribersGained": 3
+    },
+    {
+     "day": "2026-11-21",
+     "views": 180,
+     "estimatedMinutesWatched": 74,
+     "subscribersGained": 2
+    },
+    {
+     "day": "2026-11-22",
+     "views": 63,
+     "estimatedMinutesWatched": 26,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 8,
+     "estimatedMinutesWatched": 3,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 83,
+     "estimatedMinutesWatched": 31,
+     "subscribersGained": 0
+    }
+   ],
+   "videos": [
+    {
+     "id": "ZRIonf14xtQ",
+     "label": "Day 5 Vibhishan kick",
+     "format": "short",
+     "lang": "hi",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "रावण ने विभीषण को लात मारी? वाल्मीकि में तो नहीं 😱 | Valmiki Check #5 #shorts",
+     "published_uk": "2026-11-27 14:49 UK",
+     "published_ist": "2026-11-27 20:19 IST",
+     "seconds": 62,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "hi",
+      "cat": "27"
+     },
+     "views_public": 2,
+     "likes": 0,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": null,
+     "traffic": [],
+     "curve": {}
+    },
+    {
+     "id": "l9KoXFPoxoY",
+     "label": "Long-form #3 Vibhishana",
+     "format": "long",
+     "lang": "hi",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "क्या विभीषण गद्दार थे? 5 बातें जो वाल्मीकि ने कभी नहीं लिखीं",
+     "published_uk": "2026-11-25 17:45 UK",
+     "published_ist": "2026-11-25 23:15 IST",
+     "seconds": 505,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "27"
+     },
+     "views_public": 21,
+     "likes": 1,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": null,
+     "traffic": [],
+     "curve": {}
+    },
+    {
+     "id": "OY9o6SSELbY",
+     "label": "Day 4 Lakshman 14 yrs no sleep / Urmila",
+     "format": "short",
+     "lang": "hi",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "क्या लक्ष्मण सच में 14 साल नहीं सोए थे? वाल्मीकि में राम उन्हें जगाते हैं | Valmiki Check #4 #shorts",
+     "published_uk": "2026-11-24 22:01 UK",
+     "published_ist": "2026-11-25 03:31 IST",
+     "seconds": 58,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "hi",
+      "cat": "27"
+     },
+     "views_public": 1186,
+     "likes": 25,
+     "comments": 0,
+     "a_views": 79,
+     "engagedViews": 40,
+     "stayed_pct": 50.6,
+     "avgViewPct": 52.9,
+     "avgViewSec": 30,
+     "minutesWatched": 21,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 79,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 74
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 3
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.125,
+      "0.05": 1.075,
+      "0.1": 0.975,
+      "0.25": 0.775,
+      "0.5": 0.5,
+      "0.75": 0.3,
+      "0.9": 0.25,
+      "1.0": 0.125
+     }
+    },
+    {
+     "id": "p9n7H3pyIjc",
+     "label": "Long-form #2 Indrajit",
+     "format": "long",
+     "lang": "hi",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "क्या मेघनाद को वही मार सकता था जो 14 साल न सोया हो? वाल्मीकि का जवाब",
+     "published_uk": "2026-11-24 21:51 UK",
+     "published_ist": "2026-11-25 03:21 IST",
+     "seconds": 450,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "27"
+     },
+     "views_public": 3,
+     "likes": 0,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": 0,
+     "traffic": [],
+     "curve": {}
+    },
+    {
+     "id": "KG2bCnAvNU8",
+     "label": "Day 3 Shiv Tandav / Kailash",
+     "format": "short",
+     "lang": "hi",
+     "tags": [
+      "myth-bust"
+     ],
+     "title": "Kya Ravan ka Shiv Tandav Valmiki mein hai? Kailash ka asli shraap | Valmiki Check #3 🏔️ #shorts",
+     "published_uk": "2026-11-20 17:37 UK",
+     "published_ist": "2026-11-20 23:07 IST",
+     "seconds": 64,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "27"
+     },
+     "views_public": 1390,
+     "likes": 36,
+     "comments": 2,
+     "a_views": 1382,
+     "engagedViews": 871,
+     "stayed_pct": 63.0,
+     "avgViewPct": 73.1,
+     "avgViewSec": 46,
+     "minutesWatched": 697,
+     "subsGained": 3,
+     "shares": 0,
+     "first2d_views": 1362,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 1283
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 93
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 3
+      },
+      {
+       "insightTrafficSourceType": "SUBSCRIBER",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "SOUND_PAGE",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.317,
+      "0.05": 1.294,
+      "0.1": 1.179,
+      "0.25": 0.832,
+      "0.5": 0.714,
+      "0.75": 0.633,
+      "0.9": 0.508,
+      "1.0": 0.328
+     }
+    },
+    {
+     "id": "VyLj96MWrs4",
+     "label": "Day 2 Shabari berries (TV Ramayan vs Valmiki)",
+     "format": "short",
+     "lang": "hi",
+     "tags": [
+      "tv-tie-in",
+      "myth-bust",
+      "serial-clip"
+     ],
+     "title": "Kya Ram ne Shabari ke joothe ber khaaye the? Valmiki Check #2 🫐 #shorts",
+     "published_uk": "2026-11-18 12:41 UK",
+     "published_ist": "2026-11-18 18:11 IST",
+     "seconds": 60,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "27"
+     },
+     "views_public": 2217,
+     "likes": 58,
+     "comments": 0,
+     "a_views": 2214,
+     "engagedViews": 1238,
+     "stayed_pct": 55.9,
+     "avgViewPct": 58.8,
+     "avgViewSec": 35,
+     "minutesWatched": 829,
+     "subsGained": 3,
+     "shares": 0,
+     "first2d_views": 1806,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 2125
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 83
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 3
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 3
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.091,
+      "0.05": 1.063,
+      "0.1": 0.998,
+      "0.25": 0.801,
+      "0.5": 0.544,
+      "0.75": 0.435,
+      "0.9": 0.353,
+      "1.0": 0.079
+     }
+    },
+    {
+     "id": "1kaEUfNPizg",
+     "label": "Day 1 Jatayu (Movie vs Valmiki)",
+     "format": "short",
+     "lang": "hi",
+     "tags": [
+      "film-tie-in",
+      "myth-bust"
+     ],
+     "title": "Ramayana Movie vs Valmiki: Jatayu ne Ravan ko haraya tha? 🦅 #shorts",
+     "published_uk": "2026-11-17 16:26 UK",
+     "published_ist": "2026-11-17 21:56 IST",
+     "seconds": 52,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "27"
+     },
+     "views_public": 37,
+     "likes": 1,
+     "comments": 0,
+     "a_views": 34,
+     "engagedViews": 13,
+     "stayed_pct": 38.2,
+     "avgViewPct": 59.3,
+     "avgViewSec": 30,
+     "minutesWatched": 7,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 33,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 22
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 8
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 4
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.154,
+      "0.05": 1.077,
+      "0.1": 1,
+      "0.25": 0.692,
+      "0.5": 0.538,
+      "0.75": 0.461,
+      "0.9": 0.461,
+      "1.0": 0.308
+     }
+    },
+    {
+     "id": "S3OvqqLByoA",
+     "label": "Shraap / ten heads (long01 trailer S2)",
+     "format": "short",
+     "lang": "hi",
+     "tags": [],
+     "title": "\"और कितने शाप लेगा?\" रावण के दस सिर और ब्रह्मा का शाप #shorts",
+     "published_uk": "2026-11-14 15:09 UK",
+     "published_ist": "2026-11-14 20:39 IST",
+     "seconds": 40,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "27"
+     },
+     "views_public": 51,
+     "likes": 0,
+     "comments": 0,
+     "a_views": 49,
+     "engagedViews": 13,
+     "stayed_pct": 26.5,
+     "avgViewPct": 42.9,
+     "avgViewSec": 17,
+     "minutesWatched": 4,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 39,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 35
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 7
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 7
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.231,
+      "0.05": 0.923,
+      "0.1": 0.923,
+      "0.25": 0.461,
+      "0.5": 0.308,
+      "0.75": 0.308,
+      "0.9": 0.308,
+      "1.0": 0.308
+     }
+    },
+    {
+     "id": "9MJMzGqAaL0",
+     "label": "Lakshman Rekha (long01 trailer S1)",
+     "format": "short",
+     "lang": "hi",
+     "tags": [
+      "myth-bust",
+      "film-week"
+     ],
+     "title": "वाल्मीकि रामायण में लक्ष्मण रेखा है ही नहीं! एक रामायण में सात हैं #shorts",
+     "published_uk": "2026-11-14 15:05 UK",
+     "published_ist": "2026-11-14 20:35 IST",
+     "seconds": 35,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "27"
+     },
+     "views_public": 1284,
+     "likes": 22,
+     "comments": 0,
+     "a_views": 1279,
+     "engagedViews": 750,
+     "stayed_pct": 58.6,
+     "avgViewPct": 74.2,
+     "avgViewSec": 25,
+     "minutesWatched": 339,
+     "subsGained": 2,
+     "shares": 1,
+     "first2d_views": 1162,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 1229
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 40
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 7
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "HASHTAGS",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.199,
+      "0.05": 1.113,
+      "0.1": 1.089,
+      "0.25": 0.945,
+      "0.5": 0.775,
+      "0.75": 0.559,
+      "0.9": 0.456,
+      "1.0": 0.216
+     }
+    },
+    {
+     "id": "-5So_nox2DE",
+     "label": "Long-form #1 Sita Haran",
+     "format": "long",
+     "lang": "hi",
+     "tags": [],
+     "title": "क्या रावण ने सीता को छुआ था? 5 रामायण, 5 जवाब",
+     "published_uk": "2026-11-14 15:01 UK",
+     "published_ist": "2026-11-14 20:31 IST",
+     "seconds": 552,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "27"
+     },
+     "views_public": 7,
+     "likes": 0,
+     "comments": 0,
+     "a_views": 5,
+     "engagedViews": 4,
+     "stayed_pct": 80.0,
+     "avgViewPct": 27.0,
+     "avgViewSec": 148,
+     "minutesWatched": 10,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 2,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS_CONTENT_LINKS",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "SUBSCRIBER",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "RELATED_VIDEO",
+       "views": 1
+      }
+     ],
+     "curve": {}
+    },
+    {
+     "id": "CeZARym5zqc",
+     "label": "Kumbhakarna (pre-daily)",
+     "format": "short",
+     "lang": "hi",
+     "tags": [],
+     "title": "कुंभकर्ण ने रावण को उसकी ग़लती बताई, फिर भी युद्ध लड़ा | Ramayana",
+     "published_uk": "2026-11-11 17:45 UK",
+     "published_ist": "2026-11-11 23:15 IST",
+     "seconds": 74,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "27"
+     },
+     "views_public": 1102,
+     "likes": 23,
+     "comments": 1,
+     "a_views": 1097,
+     "engagedViews": 530,
+     "stayed_pct": 48.3,
+     "avgViewPct": 54.1,
+     "avgViewSec": 40,
+     "minutesWatched": 365,
+     "subsGained": 3,
+     "shares": 0,
+     "first2d_views": 1002,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 545
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 536
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 8
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 4
+      },
+      {
+       "insightTrafficSourceType": "SUBSCRIBER",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "EXT_URL",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "SOUND_PAGE",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.226,
+      "0.05": 1.028,
+      "0.1": 0.863,
+      "0.25": 0.609,
+      "0.5": 0.501,
+      "0.75": 0.417,
+      "0.9": 0.402,
+      "1.0": 0.275
+     }
+    }
+   ]
+  },
+  {
+   "channel": {
+    "id": "CHANNEL_ID",
+    "title": "Tech Ki Tapri",
+    "handle": "@techtitapri",
+    "subscribers": 3,
+    "views": 3130,
+    "videos": 8
+   },
+   "traffic_30d": [
+    {
+     "insightTrafficSourceType": "SHORTS",
+     "views": 2839,
+     "estimatedMinutesWatched": 684
+    },
+    {
+     "insightTrafficSourceType": "YT_SEARCH",
+     "views": 262,
+     "estimatedMinutesWatched": 50
+    },
+    {
+     "insightTrafficSourceType": "YT_CHANNEL",
+     "views": 18,
+     "estimatedMinutesWatched": 5
+    },
+    {
+     "insightTrafficSourceType": "YT_OTHER_PAGE",
+     "views": 6,
+     "estimatedMinutesWatched": 0
+    },
+    {
+     "insightTrafficSourceType": "NO_LINK_OTHER",
+     "views": 0,
+     "estimatedMinutesWatched": 0
+    }
+   ],
+   "content_type_30d": [
+    {
+     "creatorContentType": "shorts",
+     "views": 3125,
+     "engagedViews": 1746,
+     "averageViewDuration": 22,
+     "averageViewPercentage": 45.36,
+     "subscribersGained": 3,
+     "likes": 39,
+     "shares": 0
+    }
+   ],
+   "country_30d": [
+    {
+     "country": "IN",
+     "views": 2574
+    },
+    {
+     "country": "PK",
+     "views": 219
+    },
+    {
+     "country": "BD",
+     "views": 123
+    },
+    {
+     "country": "NP",
+     "views": 52
+    }
+   ],
+   "subscribed_status_30d": {
+    "error": "An internal error has occurred."
+   },
+   "daily": [
+    {
+     "day": "2026-11-14",
+     "views": 74,
+     "estimatedMinutesWatched": 9,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-11-15",
+     "views": 13,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-16",
+     "views": 5,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-17",
+     "views": 810,
+     "estimatedMinutesWatched": 128,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-11-18",
+     "views": 2086,
+     "estimatedMinutesWatched": 571,
+     "subscribersGained": 1
+    },
+    {
+     "day": "2026-11-19",
+     "views": 91,
+     "estimatedMinutesWatched": 22,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-20",
+     "views": 27,
+     "estimatedMinutesWatched": 4,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-21",
+     "views": 4,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-22",
+     "views": 6,
+     "estimatedMinutesWatched": 1,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-23",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
+    },
+    {
+     "day": "2026-11-24",
+     "views": 8,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0
+    }
+   ],
+   "videos": [
+    {
+     "id": "XWa5Iv4jUV0",
+     "label": "ep10 Bigg Boss tech",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [
+      "tv-tie-in",
+      "song-outro"
+     ],
+     "title": "Bigg Boss itna viral kaise? 3 moments, reels aur Hotstar ka server #shorts",
+     "published_uk": "2026-11-27 14:19 UK",
+     "published_ist": "2026-11-27 19:49 IST",
+     "seconds": 110,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "lang": "hi",
+      "cat": "22"
+     },
+     "views_public": 10,
+     "likes": 0,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": null,
+     "traffic": [],
+     "curve": {}
+    },
+    {
+     "id": "TpXHDtQRiQc",
+     "label": "ep09 Google AI Plus students",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [
+      "song-outro"
+     ],
+     "title": "Student ho? Google AI Plus 1 saal FREE (31 Dec tak) #shorts",
+     "published_uk": "2026-11-25 15:02 UK",
+     "published_ist": "2026-11-25 20:32 IST",
+     "seconds": 0,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "uploaded",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "processing",
+      "lang": "hi",
+      "cat": "22"
+     },
+     "views_public": 0,
+     "likes": 0,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": null,
+     "traffic": [],
+     "curve": {}
+    },
+    {
+     "id": "cLe_6icqvlQ",
+     "label": "ep08 YouTube views count",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [
+      "song-outro"
+     ],
+     "title": "YouTube view kab count hota hai? Views ka asli hisaab #shorts",
+     "published_uk": "2026-11-24 21:23 UK",
+     "published_ist": "2026-11-25 02:53 IST",
+     "seconds": 50,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "22"
+     },
+     "views_public": 13,
+     "likes": 0,
+     "comments": 0,
+     "a_views": 8,
+     "engagedViews": 1,
+     "stayed_pct": 12.5,
+     "avgViewPct": 48.4,
+     "avgViewSec": 24,
+     "minutesWatched": 0,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 8,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 8
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 0
+      }
+     ],
+     "curve": {}
+    },
+    {
+     "id": "1OP8KzIcHDs",
+     "label": "ep07 RAM prices",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [
+      "song-outro"
+     ],
+     "title": "Phone mehenga kyun hua? AI ne tumhari RAM kha li #shorts",
+     "published_uk": "2026-11-20 17:33 UK",
+     "published_ist": "2026-11-20 23:03 IST",
+     "seconds": 59,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "22"
+     },
+     "views_public": 21,
+     "likes": 0,
+     "comments": 1,
+     "a_views": 21,
+     "engagedViews": 11,
+     "stayed_pct": 52.4,
+     "avgViewPct": 51.0,
+     "avgViewSec": 30,
+     "minutesWatched": 5,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 18,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 18
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1,
+      "0.05": 1,
+      "0.1": 1,
+      "0.25": 0.727,
+      "0.5": 0.636,
+      "0.75": 0.091
+     }
+    },
+    {
+     "id": "zpdBGo5XGBQ",
+     "label": "ep06 GTA 6 aaj raat 5 cheezein",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [
+      "game-tie-in",
+      "song-outro"
+     ],
+     "title": "GTA 6 aaj raat: story se pehle ye 5 cheezein karo 6 aaj raat: story se pehle ye 5 cheezein karo 🎮",
+     "published_uk": "2026-11-18 14:21 UK",
+     "published_ist": "2026-11-18 19:51 IST",
+     "seconds": 40,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "22"
+     },
+     "views_public": 1239,
+     "likes": 20,
+     "comments": 0,
+     "a_views": 1239,
+     "engagedViews": 707,
+     "stayed_pct": 57.1,
+     "avgViewPct": 57.2,
+     "avgViewSec": 22,
+     "minutesWatched": 297,
+     "subsGained": 1,
+     "shares": 0,
+     "first2d_views": 1237,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 1179
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 51
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 6
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 3
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.069,
+      "0.05": 1.045,
+      "0.1": 1.031,
+      "0.25": 0.789,
+      "0.5": 0.552,
+      "0.75": 0.389,
+      "0.9": 0.294,
+      "1.0": 0.119
+     }
+    },
+    {
+     "id": "rwyZRLFOopo",
+     "label": "ep04 GTA history",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [
+      "game-tie-in"
+     ],
+     "title": "GTA 6 ki kahani: Dundee se Vice City tak 🎮 #shorts",
+     "published_uk": "2026-11-18 12:36 UK",
+     "published_ist": "2026-11-18 18:06 IST",
+     "seconds": 70,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "22"
+     },
+     "views_public": 859,
+     "likes": 13,
+     "comments": 0,
+     "a_views": 859,
+     "engagedViews": 582,
+     "stayed_pct": 67.8,
+     "avgViewPct": 38.5,
+     "avgViewSec": 26,
+     "minutesWatched": 284,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 858,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 821
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 35
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 1
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.046,
+      "0.05": 1.04,
+      "0.1": 0.818,
+      "0.25": 0.426,
+      "0.5": 0.354,
+      "0.75": 0.265,
+      "0.9": 0.122,
+      "1.0": 0.05
+     }
+    },
+    {
+     "id": "lRFfOwE_APY",
+     "label": "ep04 duplicate (private)",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [],
+     "title": "ep04 gta final",
+     "published_uk": "2026-11-18 12:10 UK",
+     "published_ist": "2026-11-18 17:40 IST",
+     "seconds": 70,
+     "privacy": "private",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "22"
+     },
+     "views_public": 1,
+     "likes": 0,
+     "comments": 0,
+     "a_views": null,
+     "engagedViews": null,
+     "stayed_pct": null,
+     "avgViewPct": null,
+     "avgViewSec": null,
+     "minutesWatched": null,
+     "subsGained": null,
+     "shares": null,
+     "first2d_views": null,
+     "traffic": null,
+     "curve": {}
+    },
+    {
+     "id": "h_x8-Wyx74w",
+     "label": "ep03 Google Flow free AI video",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [],
+     "title": "AI video FREE mein kaise banaye? Google Flow ka sach 🤯 #shorts",
+     "published_uk": "2026-11-17 13:25 UK",
+     "published_ist": "2026-11-17 18:55 IST",
+     "seconds": 39,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "22"
+     },
+     "views_public": 897,
+     "likes": 5,
+     "comments": 2,
+     "a_views": 897,
+     "engagedViews": 411,
+     "stayed_pct": 45.8,
+     "avgViewPct": 41.4,
+     "avgViewSec": 16,
+     "minutesWatched": 139,
+     "subsGained": 1,
+     "shares": 0,
+     "first2d_views": 863,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 737
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 152
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 6
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 2
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1.027,
+      "0.05": 1.029,
+      "0.1": 1.024,
+      "0.25": 0.527,
+      "0.5": 0.387,
+      "0.75": 0.191,
+      "0.9": 0.071,
+      "1.0": 0.039
+     }
+    },
+    {
+     "id": "xifdlGvfArY",
+     "label": "ep02 Sliding Window (DSA)",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [
+      "song-shoutout-no-clip"
+     ],
+     "title": "Sliding Window: 2 loops ko 1 loop banao 🔥 #shorts",
+     "published_uk": "2026-11-14 18:21 UK",
+     "published_ist": "2026-11-14 23:51 IST",
+     "seconds": 37,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "22"
+     },
+     "views_public": 51,
+     "likes": 0,
+     "comments": 0,
+     "a_views": 51,
+     "engagedViews": 12,
+     "stayed_pct": 23.5,
+     "avgViewPct": 41.0,
+     "avgViewSec": 15,
+     "minutesWatched": 3,
+     "subsGained": 1,
+     "shares": 0,
+     "first2d_views": 42,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 34
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 17
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      },
+      {
+       "insightTrafficSourceType": "YT_OTHER_PAGE",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1,
+      "0.05": 1,
+      "0.1": 1,
+      "0.25": 0.667,
+      "0.5": 0.333,
+      "0.75": 0.25,
+      "0.9": 0.083
+     }
+    },
+    {
+     "id": "hgBoOmi98J4",
+     "label": "ep01 UPI",
+     "format": "short",
+     "lang": "hinglish",
+     "tags": [],
+     "title": "UPI payment 2 second mein kaise hota hai? 🤯 #shorts",
+     "published_uk": "2026-11-14 12:54 UK",
+     "published_ist": "2026-11-14 18:24 IST",
+     "seconds": 39,
+     "privacy": "public",
+     "status": {
+      "rr": null,
+      "licensed": false,
+      "upload": "processed",
+      "fail": null,
+      "embeddable": true,
+      "madeForKids": false,
+      "proc": "succeeded",
+      "cat": "22"
+     },
+     "views_public": 50,
+     "likes": 1,
+     "comments": 0,
+     "a_views": 50,
+     "engagedViews": 22,
+     "stayed_pct": 44.0,
+     "avgViewPct": 52.1,
+     "avgViewSec": 20,
+     "minutesWatched": 8,
+     "subsGained": 0,
+     "shares": 0,
+     "first2d_views": 45,
+     "traffic": [
+      {
+       "insightTrafficSourceType": "SHORTS",
+       "views": 42
+      },
+      {
+       "insightTrafficSourceType": "YT_SEARCH",
+       "views": 5
+      },
+      {
+       "insightTrafficSourceType": "YT_CHANNEL",
+       "views": 3
+      },
+      {
+       "insightTrafficSourceType": "NO_LINK_OTHER",
+       "views": 0
+      }
+     ],
+     "curve": {
+      "0.01": 1,
+      "0.05": 1,
+      "0.1": 1,
+      "0.25": 0.727,
+      "0.5": 0.5,
+      "0.75": 0.364
+     }
+    }
+   ]
+  }
+ ],
+ "instagram": [
+  {
+   "username": "techkitapri.exe",
+   "followers": 5,
+   "media_count": 9,
+   "error": null,
+   "items": [
+    {
+     "id": "17873984793677185",
+     "label": "ep10 Bigg Boss",
+     "caption": "20 sec teaser = 6.58 crore views 🤯 Bigg Boss itna viral kaise?",
+     "permalink": "https://www.instagram.com/reel/DgP6GqzIe6z/",
+     "posted_uk": "2026-11-27 14:37 UK",
+     "posted_ist": "2026-11-27 20:07 IST",
+     "render_seconds": 110,
+     "views": 7,
+     "reach": 0,
+     "skip_rate_pct": 0,
+     "avg_watch_s": 16.8,
+     "ig_watch_pct_approx": 15.0,
+     "likes": 0,
+     "comments": 1,
+     "saves": 0,
+     "shares": 0
+    },
+    {
+     "id": "18003804048045600",
+     "label": "ep09 AI Plus",
+     "caption": "Student ho? ₹399/month wala Google AI Plus 1 saal FREE 🎓 sirf 31 Dec tak!",
+     "permalink": "https://www.instagram.com/reel/DgKz2LtzDr6/",
+     "posted_uk": "2026-11-25 15:05 UK",
+     "posted_ist": "2026-11-25 20:35 IST",
+     "render_seconds": 62.8,
+     "views": 135,
+     "reach": 114,
+     "skip_rate_pct": 66.7,
+     "avg_watch_s": 5.3,
+     "ig_watch_pct_approx": 8.0,
+     "likes": 0,
+     "comments": 1,
+     "saves": 0,
+     "shares": 0
+    },
+    {
+     "id": "18110929310241980",
+     "label": "ep08 YouTube views",
+     "caption": "YouTube view kab count hota hai? 👀 Ab pehle frame se hi!",
+     "permalink": "https://www.instagram.com/reel/DgI6v6AzEi-/",
+     "posted_uk": "2026-11-24 21:27 UK",
+     "posted_ist": "2026-11-25 02:57 IST",
+     "render_seconds": 50,
+     "views": 169,
+     "reach": 142,
+     "skip_rate_pct": 58.1,
+     "avg_watch_s": 9.1,
+     "ig_watch_pct_approx": 18.0,
+     "likes": 0,
+     "comments": 1,
+     "saves": 0,
+     "shares": 0
+    },
+    {
+     "id": "18125161841285571",
+     "label": "ep07 RAM",
+     "caption": "Phone mehenga kyun hua? AI ne tumhari RAM kha li",
+     "permalink": "https://www.instagram.com/reel/Df-PjF0T2ei/",
+     "posted_uk": "2026-11-20 17:58 UK",
+     "posted_ist": "2026-11-20 23:28 IST",
+     "render_seconds": 59,
+     "views": 166,
+     "reach": 152,
+     "skip_rate_pct": 52.3,
+     "avg_watch_s": 8.1,
+     "ig_watch_pct_approx": 14.0,
+     "likes": 0,
+     "comments": 1,
+     "saves": 0,
+     "shares": 0
+    },
+    {
+     "id": "18392256409229037",
+     "label": "ep06 GTA 6 5 cheezein",
+     "caption": "GTA 6 aaj raat: story se pehle ye 5 cheezein karo",
+     "permalink": "https://www.instagram.com/reel/Df40DJhoQ9w/",
+     "posted_uk": "2026-11-18 15:21 UK",
+     "posted_ist": "2026-11-18 20:51 IST",
+     "render_seconds": 40,
+     "views": 150,
+     "reach": 146,
+     "skip_rate_pct": 50,
+     "avg_watch_s": 12.1,
+     "ig_watch_pct_approx": 30.0,
+     "likes": 0,
+     "comments": 2,
+     "saves": 0,
+     "shares": 0
+    },
+    {
+     "id": "17912768286666113",
+     "label": "ep04 GTA history",
+     "caption": "GTA 6 ki kahani: Dundee se Vice City tak",
+     "permalink": "https://www.instagram.com/reel/Df4gtF3o03R/",
+     "posted_uk": "2026-11-18 12:33 UK",
+     "posted_ist": "2026-11-18 18:03 IST",
+     "render_seconds": 70,
+     "views": 802,
+     "reach": 706,
+     "skip_rate_pct": 37.3,
+     "avg_watch_s": 14.6,
+     "ig_watch_pct_approx": 21.0,
+     "likes": 16,
+     "comments": 1,
+     "saves": 3,
+     "shares": 0
+    },
+    {
+     "id": "18076389914759331",
+     "label": "ep03 Google Flow",
+     "caption": "Ye saare AI videos Google Flow se bane hain. Free mein bhi bante hain, par \"unlimited\" nah",
+     "permalink": "https://www.instagram.com/reel/Df2Aj59o5jH/",
+     "posted_uk": "2026-11-17 13:12 UK",
+     "posted_ist": "2026-11-17 18:42 IST",
+     "render_seconds": 39,
+     "views": 140,
+     "reach": 125,
+     "skip_rate_pct": 52.8,
+     "avg_watch_s": 8.3,
+     "ig_watch_pct_approx": 21.0,
+     "likes": 0,
+     "comments": 1,
+     "saves": 1,
+     "shares": 1
+    },
+    {
+     "id": "17997983990840849",
+     "label": "ep02 Sliding Window",
+     "caption": "Interview ki ye ek trick, 2 loops ko 1 loop bana deti hai 🔥",
+     "permalink": "https://www.instagram.com/reel/Dfu0rrADg5C/",
+     "posted_uk": "2026-11-14 18:13 UK",
+     "posted_ist": "2026-11-14 23:43 IST",
+     "render_seconds": 37,
+     "views": 157,
+     "reach": 145,
+     "skip_rate_pct": 65.8,
+     "avg_watch_s": 6.7,
+     "ig_watch_pct_approx": 18.0,
+     "likes": 0,
+     "comments": 2,
+     "saves": 0,
+     "shares": 0
+    },
+    {
+     "id": "17910403113669306",
+     "label": "ep01 UPI",
+     "caption": "Tumhara ₹10 ka UPI payment 2 second mein 4 systems se guzarta hai: tumhara app → NPCI ka U",
+     "permalink": "https://www.instagram.com/reel/DfuPWOiTSQ-/",
+     "posted_uk": "2026-11-14 12:47 UK",
+     "posted_ist": "2026-11-14 18:17 IST",
+     "render_seconds": 39,
+     "views": 1541,
+     "reach": 1370,
+     "skip_rate_pct": 39.3,
+     "avg_watch_s": 11.0,
+     "ig_watch_pct_approx": 28.0,
+     "likes": 26,
+     "comments": 2,
+     "saves": 4,
+     "shares": 3
+    }
+   ]
+  },
+  {
+   "username": "itihasuntold",
+   "followers": 1,
+   "media_count": 8,
+   "error": null,
+   "items": [
+    {
+     "id": "18135414679688051",
+     "label": "Day 5 Vibhishan kick",
+     "caption": "Valmiki Check · Day 5 😱",
+     "permalink": "https://www.instagram.com/reel/DgP7HKxIwYg/",
+     "posted_uk": "2026-11-27 14:45 UK",
+     "posted_ist": "2026-11-27 20:15 IST",
+     "render_seconds": 62,
+     "views": 0,
+     "reach": 0,
+     "skip_rate_pct": 0,
+     "avg_watch_s": 0.0,
+     "ig_watch_pct_approx": null,
+     "likes": 0,
+     "comments": 0,
+     "saves": 0,
+     "shares": 0
+    },
+    {
+     "id": "17879350314583399",
+     "label": "Day 4 Lakshman/Urmila",
+     "caption": "Valmiki Check · Day 4 😴",
+     "permalink": "https://www.instagram.com/reel/DgJFI0NyVHE/",
+     "posted_uk": "2026-11-24 22:58 UK",
+     "posted_ist": "2026-11-25 04:28 IST",
+     "render_seconds": 58,
+     "views": 1408,
+     "reach": 1284,
+     "skip_rate_pct": 21.5,
+     "avg_watch_s": 21.5,
+     "ig_watch_pct_approx": 37.0,
+     "likes": 27,
+     "comments": 0,
+     "saves": 1,
+     "shares": 0
+    },
+    {
+     "id": "18133885168827174",
+     "label": "Day 3 Kailash",
+     "caption": "Valmiki Check · Day 3 🏔️",
+     "permalink": "https://www.instagram.com/reel/Df-LnOHztNj/",
+     "posted_uk": "2026-11-20 17:22 UK",
+     "posted_ist": "2026-11-20 22:52 IST",
+     "render_seconds": 64,
+     "views": 1249,
+     "reach": 1140,
+     "skip_rate_pct": 28.1,
+     "avg_watch_s": 24.5,
+     "ig_watch_pct_approx": 38.0,
+     "likes": 19,
+     "comments": 1,
+     "saves": 2,
+     "shares": 0
+    },
+    {
+     "id": "18130721497845712",
+     "label": "Day 2 Shabari",
+     "caption": "Valmiki Check #2: Shabari’s berries (TV Ramayan vs Valmiki)",
+     "permalink": "https://www.instagram.com/reel/Df4ieHjIyo2/",
+     "posted_uk": "2026-11-18 12:47 UK",
+     "posted_ist": "2026-11-18 18:17 IST",
+     "render_seconds": 60,
+     "views": 1315,
+     "reach": 1168,
+     "skip_rate_pct": 33.2,
+     "avg_watch_s": 21.5,
+     "ig_watch_pct_approx": 36.0,
+     "likes": 24,
+     "comments": 1,
+     "saves": 2,
+     "shares": 0
+    },
+    {
+     "id": "18149768434569920",
+     "label": "Day 1 Jatayu",
+     "caption": "Day 1: Jatayu vs Ravana (Ramayana Movie vs Valmiki)",
+     "permalink": "https://www.instagram.com/reel/Df2XwKRIjQ0/",
+     "posted_uk": "2026-11-17 16:35 UK",
+     "posted_ist": "2026-11-17 22:05 IST",
+     "render_seconds": 52,
+     "views": 1750,
+     "reach": 1416,
+     "skip_rate_pct": 29.1,
+     "avg_watch_s": 29.0,
+     "ig_watch_pct_approx": 56.0,
+     "likes": 20,
+     "comments": 0,
+     "saves": 0,
+     "shares": 0
+    },
+    {
+     "id": "17971419362985319",
+     "label": "Shraap S2",
+     "caption": "\"और कितने शाप लेगा?\" रावण के दस सिर और ब्रह्मा का शाप #shorts",
+     "permalink": "https://www.instagram.com/reel/DfugmWyvATl/",
+     "posted_uk": "2026-11-14 15:18 UK",
+     "posted_ist": "2026-11-14 20:48 IST",
+     "render_seconds": 40,
+     "views": 1475,
+     "reach": 1231,
+     "skip_rate_pct": 41,
+     "avg_watch_s": 14.2,
+     "ig_watch_pct_approx": 35.0,
+     "likes": 23,
+     "comments": 1,
+     "saves": 0,
+     "shares": 1
+    },
+    {
+     "id": "18062625338550045",
+     "label": "Lakshman Rekha S1",
+     "caption": "वाल्मीकि रामायण में लक्ष्मण रेखा है ही नहीं! एक रामायण में सात हैं #shorts",
+     "permalink": "https://www.instagram.com/reel/DfugNwmv9zP/",
+     "posted_uk": "2026-11-14 15:14 UK",
+     "posted_ist": "2026-11-14 20:44 IST",
+     "render_seconds": 35,
+     "views": 9081,
+     "reach": 7347,
+     "skip_rate_pct": 33.7,
+     "avg_watch_s": 18.2,
+     "ig_watch_pct_approx": 52.0,
+     "likes": 116,
+     "comments": 1,
+     "saves": 11,
+     "shares": 9
+    },
+    {
+     "id": "18379884361244444",
+     "label": "Kumbhakarna",
+     "caption": "रावण ने अपने भाई को युद्ध के लिए जगाया। हाँ कहने से पहले, कुंभकर्ण ने उसे साफ़ बताया कि उस",
+     "permalink": "https://www.instagram.com/reel/DfnDciXj0a-/",
+     "posted_uk": "2026-11-11 17:49 UK",
+     "posted_ist": "2026-11-11 23:19 IST",
+     "render_seconds": 74,
+     "views": 185,
+     "reach": 145,
+     "skip_rate_pct": 45.9,
+     "avg_watch_s": 24.8,
+     "ig_watch_pct_approx": 33.0,
+     "likes": 7,
+     "comments": 1,
+     "saves": 1,
+     "shares": 0
+    }
+   ]
+  }
+ ]
+}

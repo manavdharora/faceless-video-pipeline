@@ -1,0 +1,63 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Lamp and Leather style test</title>
+<style>
+@font-face { font-family: 'Cinzel'; font-weight: 400 900; src: url('../fonts/Cinzel-VF.ttf'); }
+@font-face { font-family: 'Tiro Devanagari Hindi'; font-weight: 400; src: url('../fonts/TiroDevanagariHindi-Regular.ttf'); }
+@font-face { font-family: 'Caladea'; font-weight: 700; src: url('../fonts/Caladea-Bold.ttf'); }
+html, body { margin: 0; background: #111; }
+canvas { display: block; width: 100vw; height: auto; }
+</style></head>
+<body>
+<canvas id="cv" width="1920" height="1080"></canvas>
+<script type="module">
+import * as K from '../src/core/puppet.js';
+const g = document.getElementById('cv').getContext('2d');
+const q = new URLSearchParams(location.search), f = q.get('f') || '1', t = +(q.get('t') || 2.0);
+await document.fonts.load('600 40px Cinzel'); await document.fonts.load('900 40px Cinzel'); await document.fonts.load('400 40px "Tiro Devanagari Hindi"', 'क'); await document.fonts.load('700 24px Caladea');
+
+if (f === '1') {          // Lanka court: Ravana hears the spy Akampana
+  K.screen(g, t, { hot: [900, 430], warm: 1.05 });
+  K.palace(g, 1250, K.FLOOR, 1.15, t);
+  K.puppet(g, 760, K.FLOOR, 1.05, { look: 'ravan', pose: { sh: [0.95, 0.2], el: [0.55, 0.35] }, t });
+  K.puppet(g, 1240, K.FLOOR, 0.95, { look: 'spy', face: -1, pose: { sh: [0.6, 0.3], el: [1.5, 1.2], lean: 0.5 }, t });
+  K.frame(g, t);
+  K.board(g, 960, 'WHOSE IDEA WAS IT?', { k: 1, t });
+  K.cite(g, 'VALMIKI  ·  ARANYA KANDA 3.31');
+}
+if (f === '2') {          // the hut: Sita as a shadow, Lakshmana walking away, seven glowing lines
+  K.screen(g, t, { hot: [980, 460] });
+  K.tree(g, 300, K.FLOOR, 1.2, t); K.tree(g, 1660, K.FLOOR, 1.0, t);
+  K.hut(g, 1080, K.FLOOR, 1.25);
+  K.puppet(g, 1080, K.FLOOR - 4, 0.92, { look: 'sita', pose: { sh: [0.35, 0.1], el: [0.9, 0.3] }, t, glow: 0.8 });
+  K.puppet(g, 470, K.FLOOR, 0.95, { look: 'lakshmana', face: -1, pose: { sh: [0.2, -0.25], el: [0.2, 0.1], walk: 0.8 }, t });
+  K.rings(g, 1080, K.FLOOR - 6, 1, t, { n: 7, r0: 300, dr: 40 });
+  K.frame(g, t);
+  K.board(g, 960, 'SEVEN LINES?', { k: 1, t });
+  K.cite(g, 'RANGANATHA RAMAYANA  ·  3.18  (TELUGU, c. 1300)');
+}
+if (f === '3') {          // close-up: Ravana's ten heads, bigger on the screen
+  K.screen(g, t, { hot: [960, 420], warm: 1.12 });
+  K.puppet(g, 900, K.FLOOR + 420, 1.75, { look: 'ravan', pose: { sh: [0.4, 0.1], el: [1.6, 0.4] }, t, rods: true });
+  K.frame(g, t);
+  K.board(g, 1450, '"AUR KITNE\nSHRAAP LEGA?"', { k: 1, t, size: 40, y: 300 });
+  K.cite(g, 'RAMAYANA: PART ONE (2026)  ·  THE TEN HEADS');
+}
+if (f === 'thumb') {      // YouTube thumbnail (rendered 1920x1080, saved at 1280x720)
+  const hi = q.get('lang') === 'hi';
+  K.screen(g, t, { hot: [1250, 520], warm: 1.15 });
+  K.rings(g, 1330, K.FLOOR - 6, 1, t, { n: 7, r0: 230, dr: 34 });
+  K.puppet(g, 1330, K.FLOOR - 4, 1.05, { look: 'sita', face: -1, t, glow: 1.2 });
+  K.puppet(g, 520, K.FLOOR + 520, 2.2, { look: 'ravan', pose: { sh: [0.9, 0.2], el: [0.5, 0.3] }, t, rods: false });
+  K.frame(g, t);
+  g.save(); g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = hi ? '400 150px "Tiro Devanagari Hindi"' : '900 104px Cinzel'; g.letterSpacing = hi ? '0px' : '4px';
+  const txt = hi ? 'वाल्मीकि में नहीं' : 'NOT IN VALMIKI', y = 250;
+  g.lineJoin = 'round'; g.strokeStyle = '#1B0F08'; g.lineWidth = 26; g.strokeText(txt, 1260, y);
+  g.fillStyle = '#F0CF7A'; g.fillText(txt, 1260, y);
+  g.font = hi ? '400 70px "Tiro Devanagari Hindi"' : '700 64px Cinzel'; g.lineWidth = 16; const sub = hi ? '7 रेखाएँ?' : '7 LINES?';
+  g.strokeText(sub, 1260, y + 120); g.fillStyle = '#FFF1D2'; g.fillText(sub, 1260, y + 120);
+  g.restore();
+}
+document.title = 'ready';
+</script>
+</body></html>

@@ -1,0 +1,79 @@
+== 1 trim_runaway takes/hi_raw -> ./takes/hi
+hi_L0_t1.wav: 9.8s -> 9.7s  cer 0.00
+hi_L0_t2.wav: 10.7s -> 10.6s  cer 0.01
+hi_L0_t3.wav: 9.9s -> 9.8s  cer 0.01
+hi_L0_t4.wav: 9.9s -> 9.8s  cer 0.01
+hi_L0_t5.wav: 10.4s -> 10.3s  cer 0.00
+hi_L0_t6.wav: 11.5s -> 11.4s  cer 0.01
+hi_L1_t1.wav: 5.3s -> 5.3s  cer 0.00
+hi_L1_t2.wav: 5.4s -> 5.4s  cer 0.00
+hi_L1_t3.wav: 5.8s -> 5.8s  cer 0.00
+hi_L1_t4.wav: 6.2s -> 6.2s  cer 0.00
+hi_L1_t5.wav: 5.0s -> 5.0s  cer 0.00
+hi_L1_t6.wav: 7.2s -> 7.2s  cer 0.00
+hi_L2_t1.wav: 6.2s -> 6.2s  cer 0.00
+hi_L2_t2.wav: 6.2s -> 6.2s  cer 0.00
+hi_L2_t3.wav: 5.8s -> 5.8s  cer 0.00
+hi_L2_t4.wav: 6.6s -> 6.6s  cer 0.00
+hi_L2_t5.wav: 5.4s -> 5.4s  cer 0.00
+hi_L2_t6.wav: 5.8s -> 5.8s  cer 0.00
+hi_L3_t11.wav: 9.9s -> 9.9s  cer 0.00
+hi_L3_t12.wav: 11.2s -> 11.2s  cer 0.00
+hi_L3_t13.wav: 10.1s -> 10.1s  cer 0.00
+hi_L3_t14.wav: 10.9s -> 10.9s  cer 0.00
+hi_L3_t16.wav: 10.9s -> 10.9s  cer 0.00
+hi_L3_t17.wav: 10.4s -> 10.4s  cer 0.00
+hi_L3_t18.wav: 10.6s -> 10.6s  cer 0.00
+hi_L4_t21.wav: 4.2s -> 4.2s  cer 0.00
+hi_L4_t22.wav: 4.6s -> 4.6s  cer 0.00
+hi_L4_t23.wav: 4.6s -> 4.6s  cer 0.00
+hi_L4_t24.wav: 5.4s -> 5.4s  cer 0.00
+hi_L4_t25.wav: 4.5s -> 4.5s  cer 0.00
+hi_L4_t26.wav: 5.6s -> 5.6s  cer 0.00
+hi_L4_t27.wav: 5.3s -> 5.3s  cer 0.00
+hi_L4_t28.wav: 5.0s -> 5.0s  cer 0.00
+hi_L5_t1.wav: 8.5s -> 8.5s  cer 0.00
+hi_L5_t2.wav: 10.2s -> 10.2s  cer 0.00
+hi_L5_t3.wav: 7.5s -> 7.5s  cer 0.00
+hi_L5_t4.wav: 8.2s -> 8.2s  cer 0.00
+hi_L5_t5.wav: 7.8s -> 7.8s  cer 0.00
+hi_L5_t6.wav: 8.3s -> 8.3s  cer 0.00
+hi_L6_t1.wav: 7.4s -> 7.3s  cer 0.00
+hi_L6_t2.wav: 7.7s -> 7.7s  cer 0.00
+hi_L6_t3.wav: 9.3s -> 9.3s  cer 0.00
+hi_L6_t4.wav: 7.0s -> 7.0s  cer 0.00
+hi_L6_t5.wav: 7.7s -> 7.6s  cer 0.00
+hi_L6_t6.wav: 8.2s -> 8.1s  cer 0.00
+== 2 UTMOS + speaker per take
+hi_L6_t5.wav     ref 0.8545  centroid 0.944
+hi_L6_t6.wav     ref 0.7874  centroid 0.923
+takes/hi: 45 takes | centroid mean 0.917 min 0.857 | ref mean 0.790 min 0.674 | ref~centroid 0.861
+== 3 voice_assemble
+duration 53.048 s · mean CER 0.056
+  L0 hi_L0_t2.wav cer 0.064 utmos 3.361 spk 0.8175 sec 10.64
+  L1 hi_L1_t4.wav cer 0.085 utmos 3.663 spk 0.7862 sec 6.24
+  L2 hi_L2_t4.wav cer 0.0 utmos 3.634 spk 0.6989 sec 6.56
+  L3 hi_L3_t18.wav cer 0.056 utmos 3.694 spk 0.8172 sec 10.56
+  L4 hi_L4_t28.wav cer 0.094 utmos 3.624 spk 0.7934 sec 4.96
+  L5 hi_L5_t3.wav cer 0.034 utmos 3.847 spk 0.7666 sec 7.52
+  L6 hi_L6_t3.wav cer 0.058 utmos 3.868 spk 0.7854 sec 9.26
+== 4 voice_qa
+L0 WARN cer 0.064 edits 1 pfix 0.00 pace x1.04 pause max 0.36s same 1 melody 8.6st jumps 0.008  uniform tempo
+L1 WARN cer 0.085 edits 1 pfix 0.00 pace x1.00 pause max 0.36s same 1 melody 11.6st jumps 0.017  uniform tempo
+L2 WARN cer 0.000 edits 1 pfix 0.00 pace x1.00 pause max 0.42s same 2 melody 11.7st jumps 0.008  uniform tempo
+L3 WARN cer 0.056 edits 1 pfix 0.00 pace x1.00 pause max 0.32s same 2 melody 11.7st jumps 0.016  uniform tempo
+L4 WARN cer 0.113 edits 1 pfix 0.00 pace x1.00 pause max 0.19s same 1 melody 12.0st jumps 0.022  uniform tempo, pitch jumps
+L5 WARN cer 0.045 edits 1 pfix 0.00 pace x1.00 pause max 0.40s same 1 melody 11.4st jumps 0.016  uniform tempo
+L6 WARN cer 0.058 edits 1 pfix 0.00 pace x1.22 pause max 0.30s same 1 melody 14.1st jumps 0.018  uniform tempo
+QA hi: 0 pass, 7 warn, 0 fail
+== 5 MOS + speaker on the narration
+UTMOS hi narration_raw.wav: L0 3.18 L1 3.52 L2 3.58 L3 3.56 L4 3.54 L5 3.71 L6 3.85  | mean 3.56 min 3.18
+IndicMOS hi narration_raw.wav: L0 3.34 L1 3.51 L2 3.98 L3 3.95 L4 3.46 L5 3.91 L6 3.60  | mean 3.68 min 3.34
+itihas-d07/hi narration_raw.wav: L0 0.94 L1 0.94 L2 0.94 L3 0.95 L4 0.88 L5 0.94 L6 0.96  | mean 0.94 min 0.88 | loo min 0.84 | min pair 0.75 (L0-L4) | ref 0.80 0.80 0.83 0.81 0.78 0.85 0.85
+speaker gate PASS | lines off-ref: - | pairs: -
+== 6 word timings
+data/words.json: 153 words (Whisper heard 155)
+lines repaired: 0
+== 7 rushed words (names said too fast; 29 Nov 2026)
+rushed words: PASS (0 fail)
+VOICE QA: PASS (now render, then tools/final_gates.py on the MP4)

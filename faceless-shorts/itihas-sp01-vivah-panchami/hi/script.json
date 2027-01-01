@@ -1,0 +1,81 @@
+{
+ "brand": "Itihas Untold",
+ "series": "Valmiki check, Vivah Panchami special",
+ "captions_script": "latin",
+ "music": "../audio/bed_a.mp3",
+ "music_level": -15,
+ "tempo": 1.02,
+ "sources": [
+  "Valmiki Ramayana, Bala Kanda (IIT Kanpur numbering, text from github.com/Ashutosh-Vijay/valmiki_ramayan_dataset, cross-checked in M.N. Dutt 1891): 1.66.5 Rama and Lakshmana have come to SEE the bow; 1.67.4 five thousand men haul the eight-wheeled cart with the iron chest; 1.67.17-19 the bow breaks in the middle, all faint but Janaka, Vishvamitra and the two brothers.",
+  "Bala Kanda 1.74.1-24: after the weddings and Janaka's dowry, on the road back to Ayodhya, Parashurama appears; 1.75-1.76: Dasharatha pleads, Rama answers and strings Vishnu's bow. Lakshmana is not named in sargas 74-76 (dataset search + Dutt).",
+  "Later version: Tulsidas, Ramcharitmanas, Bal Kand: Parashurama comes to Janaka's hall after the bow breaks and argues with Lakshmana; taught as 'राम-लक्ष्मण-परशुराम संवाद' in NCERT Class 10 Hindi (Kshitij, ch. 2). Ramanand Sagar's Ramayan (1987) shows the hall version.",
+  "Research: faceless-shorts/research/2026-12-13-vivah-panchami-research.md (not claimable: 'no swayamvar' (Sita says स्वयंवर, 2.118.38/54) and 'no kings present' (1.67.16))."
+ ],
+ "title": "Valmiki Check: Parshuram dhanush todne par aaye the? | Vivah Panchami",
+ "lang": "hi",
+ "header": "परशुराम कहाँ आए?",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "टीवी वाली रामायण में धनुष टूटते ही परशुराम सभा में आते हैं, और लक्ष्मण से उनकी बहस होती है। पर वाल्मीकि रामायण में ये बहस है ही नहीं!",
+   "caps": "TV waali Ramayan mein | *dhanush toot-te hi | *Parshuram sabha mein aate hain, | aur Lakshman se | unki bahas hoti hai. | Par Valmiki Ramayan mein | ye bahas | *hai hi nahi!",
+   "take": "t9"
+  },
+  {
+   "key": "bow",
+   "text": "राम तो बस धनुष देखने मिथिला आए थे। वो लोहे के संदूक में रखा था, और उसे पाँच-हज़ार लोग खींचकर लाए थे।",
+   "caps": "Ram to bas | *dhanush dekhne | Mithila aaye the. | Woh *lohe ke sandook mein | rakha tha, | aur use *paanch-hazaar log | kheenchkar laaye the.",
+   "take": "t2"
+  },
+  {
+   "key": "break",
+   "text": "राम ने डोरी चढ़ाकर धनुष खींचा, तो वो बीच से टूट गया। आवाज़ ऐसी हुई कि चार लोगों के सिवा सब बेहोश हो गए।",
+   "caps": "Ram ne dori chadhaakar | dhanush kheencha, | to woh | *beech se toot gaya. | Aawaaz aisi hui ki | *chaar logon ke siva | sab *behosh ho gaye.",
+   "take": "t2"
+  },
+  {
+   "key": "road",
+   "text": "फिर विवाह हुआ, जनक ने दहेज दिया, और बारात अयोध्या लौटने लगी। परशुराम तब आए, वो भी रास्ते में!",
+   "caps": "Phir vivah hua, | Janak ne *dahej diya, | aur baaraat | Ayodhya lautne lagi. | *Parshuram tab aaye, | woh bhi | ^raaste ^mein!",
+   "take": "t1"
+  },
+  {
+   "key": "rama",
+   "text": "परशुराम ने राम को ललकारा, तो राम ने उनके लाए हुए विष्णु-धनुष पर भी डोरी चढ़ा दी। इसमें तो लक्ष्मण का नाम तक नहीं आता।",
+   "caps": "Parshuram ne | *Ram ko lalkaara, | to Ram ne unke laaye hue | *Vishnu-dhanush par bhi | dori chadha di. | Ismein to | *Lakshman ka | naam tak nahi aata.",
+   "take": "t9"
+  },
+  {
+   "key": "tulsi",
+   "text": "सभा वाली बहस तुलसीदास जी के रामचरितमानस में है, और स्कूलों में यही पढ़ाया जाता है।",
+   "caps": "*Sabha waali bahas | Tulsidas ji ke | *Ramcharitmanas mein hai, | aur *schoolon mein | yahi padhaaya jaata hai.",
+   "take": "t5"
+  },
+  {
+   "key": "cta",
+   "text": "तुमने कौन-सा किस्सा सुना था, सभा वाला या रास्ते वाला? कमेंट में बताओ! विवाह-पंचमी की शुभकामनाएँ!",
+   "caps": "Tumne kaun-sa kissa | suna tha, | *sabha waala ya | *raaste waala? | Comment mein batao! | *Vivah-Panchami ki | shubhkaamnaayein!",
+   "take": "t5"
+  }
+ ],
+ "stretch": false,
+ "ceiling": false,
+ "pitch_weight": 0.25,
+ "utmos_weight": 3.0,
+ "tail": 0.5,
+ "spk_target": 0.66,
+ "spk_weight": 10.0,
+ "gap": 0.5,
+ "pause_max": 0.45,
+ "pause_keep": 0.42,
+ "voice_notes": {
+  "engine": "VoxCPM2 voice design b5_s3 (no human voice cloned)",
+  "kernel": "(to push)",
+  "ref": "research/voice-emulation-2026-12-10/ref_b5_s3.wav",
+  "polish": "voice_polish --denoise 0.85 --tone research/voice-target-calm-epic.json",
+  "chosen": "owner, 12 Dec 2026 (voice Q)",
+  "pauses": "owner 12 Dec 2026: Q felt sped up; svara-era caps (pause_max 0.3, gap 0.12) were cutting its natural 0.4-0.6 s pauses. Now gap 0.5 (reference sentence pause 0.51 s), pause_max 0.45 / keep 0.42."
+ },
+ "voice": "VoxCPM2 design b5_s3 (voice Q)",
+ "speaker_ref": "research/voice-emulation-2026-12-10/ref_b5_s3.wav"
+}

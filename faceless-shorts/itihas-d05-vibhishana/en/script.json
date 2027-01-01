@@ -1,0 +1,60 @@
+{
+ "brand": "Itihas Untold",
+ "series": "VALMIKI CHECK · DAY 5",
+ "captions_script": "latin",
+ "music": "../audio/bed_a.mp3",
+ "music_level": -15,
+ "tempo": 1.05,
+ "sources": [
+  "Valmiki Ramayana, Yuddha Kanda 6.16.16: Ravana rebukes Vibhishana with words only: 'tvaam tu dhik kulapaamsanam' (fie on you, disgrace of the clan). 6.16.17: hearing these harsh words, Vibhishana rose into the sky, mace in hand, with four rakshasas. (IIT Kanpur Valmiki Ramayana, Sanskrit + Murthy translation; Griffith, Book VI, Canto XVI.)",
+  "Griffith, The Ramayan of Valmiki (1870-74), note to Book VI Canto XVI: in the Bengal recension 'Vibhishan is kicked from his seat by Ravan'. So the standard (vulgate) text has no kick; one regional recension does.",
+  "Tulsidas, Ramcharitmanas (16th c.), Sundar Kand, chaupai before Doha 41: 'अस कहि कीन्हेसि चरन प्रहारा। अनुज गहे पद बारहिं बारा॥' (saying this he kicked him; his younger brother clasped his feet again and again). manaschintan.in; ramayana.com Doha 41.",
+  "Valmiki, Yuddha Kanda 6.19.24-26: Lakshmana brings sea water and Rama consecrates Vibhishana king of Lanka among the vanaras, before the war. (IIT Kanpur 6.19.26; Griffith, Canto XIX.)"
+ ],
+ "title": "Valmiki Check #5: Did Ravan kick Vibhishan?",
+ "lang": "en",
+ "voice": "VoxCPM2 narrator_en (Itihas)",
+ "header": "Ravan kicked him?",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Did Ravan really kick Vibhishan in front of the whole court? In Valmiki's Ramayana, that kick is nowhere to be found.",
+   "caps": "Did Ravan really | *kick *Vibhishan | in front of the whole court? | In Valmiki's Ramayana, | that kick is ^nowhere to be found."
+  },
+  {
+   "key": "court",
+   "text": "Vibhishan tells the court to return Sita. Ravan's answer: shame on you, you disgrace to our family!",
+   "caps": "Vibhishan tells the court | to *return *Sita. | Ravan's answer: | *shame on you, | you *disgrace to our family!"
+  },
+  {
+   "key": "words",
+   "text": "That's it. Valmiki gives him harsh words, not a kick. Then Vibhishan rises into the sky, mace in hand, with four companions.",
+   "caps": "That's it. | Valmiki gives him | *harsh *words, | ^not a kick. | Then Vibhishan *rises into the sky, | mace in hand, | with four companions."
+  },
+  {
+   "key": "tulsi",
+   "text": "So where does the kick come from? The Ramcharitmanas, in the sixteenth century. There, Ravan really does kick him, and Vibhishan still clasps his feet again and again.",
+   "caps": "So where does | the kick come from? | The *Ramcharitmanas, | in the sixteenth century. | There, Ravan really does *kick him, | and Vibhishan still | clasps his feet ^again and ^again."
+  },
+  {
+   "key": "bengal",
+   "text": "To be fair, the translator Griffith notes an old Bengali version with a kick. But in the standard Valmiki, Vibhishan leaves by choice.",
+   "caps": "To be fair, | the translator *Griffith notes | an old *Bengali version | with a kick. | But in the standard Valmiki, | Vibhishan leaves ^by ^choice."
+  },
+  {
+   "key": "crown",
+   "text": "And the biggest surprise: Ram crowned him king of Lanka before the war even began. That whole story is in our new video.",
+   "caps": "And the biggest surprise: | Ram crowned him | *king of *Lanka | *before the war even began. | That whole story | is in our new video."
+  },
+  {
+   "key": "cta",
+   "text": "So was Vibhishan a traitor, or a righteous man? Tell us in the comments.",
+   "caps": "So was Vibhishan | a ^traitor, or a ^righteous man? | Tell us in the comments."
+  }
+ ],
+ "stretch": false,
+ "ceiling": false,
+ "pitch_weight": 0.25,
+ "utmos_weight": 3.0,
+ "tail": 0.7
+}

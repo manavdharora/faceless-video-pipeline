@@ -1,0 +1,18 @@
+{
+ "id": "YOUR_KAGGLE_USERNAME/itihas-long4-en-p100",
+ "title": "itihas-long4-en-p100",
+ "code_file": "render.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_internet": true,
+ "machine_shape": "NvidiaTeslaP100",
+ "dataset_sources": [
+  "YOUR_KAGGLE_USERNAME/voice-refs"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "YOUR_KAGGLE_USERNAME/voice-casting"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "model": "gemini-4-hydrogen",
+ "mean": 4.56,
+ "min": 3,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "'मौत ने ... समझाया था' sounds slightly translated; adding 'ये बात खुद' and feminine agreement 'समझाई थी' flows much more naturally.",
+   "rewrite": "पाँच मिनट के लिए फ़ोन उठाया था, और एक घंटा निकल गया? ऐसा क्यों होता है, ये बात खुद मौत ने एक बच्चे को समझाई थी!"
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "'एक रथ की बात बताई' sounds like translated English, and the inverted word order ('रथ है...', 'घोड़े हैं...') feels unnatural.",
+   "rewrite": "तब यमराज ने उसे रथ का उदाहरण दिया। तुम्हारा शरीर एक रथ है। तुम्हारी आँखें, कान और बाकी इंद्रियाँ उसके घोड़े हैं।"
+  },
+  {
+   "i": 5,
+   "score": 4,
+   "problem": "Inverted word order ('है तुम्हारी बुद्धि', 'है तुम्हारा मन') sounds slightly translated.",
+   "rewrite": "रथ चलाने वाली तुम्हारी बुद्धि है। और उसके हाथ में जो लगाम है, वो तुम्हारा मन है।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 8,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.31,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Stacked postpositions ('के... के') sound translated; missing emphatic 'ही' after 'सिर्फ़'.",
+   "rewrite": "बिग बॉस बीस के सिर्फ़ बीस सेकंड वाले टीज़र पर ही करीब साढ़े छह करोड़ व्यूज़ आ गए! ये बीस साल पुराना शो आज भी इतना वायरल कैसे है?"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "'और इसका जवाब है रील्स' is an English calque ('And the answer is Reels'); lacks spoken Hindi flow.",
+   "rewrite": "और इसका जवाब है रील्स में! ये शो ऐसे मोमेंट्स बनाता है, जिनकी क्लिप्स सीधे तुम्हारे फ़ोन तक पहुँच जाती हैं।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Literal translation of 'Look at the first moment'; missing reflexive 'अपनी' and postposition 'तक'.",
+   "rewrite": "ज़रा पहला मोमेंट देखो: ट्रोल्स को जवाब देते हुए सलमान ने अपनी शर्ट उतार दी, और उस हफ़्ते स्ट्रीमिंग व्यूअरशिप एक करोड़ अड़सठ लाख से सीधे दो करोड़ दस लाख तक पहुँच गई!"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "'रिसर्च कहती है' is an English calque (in natural spoken Hindi: 'रिसर्च बताती है').",
+   "rewrite": "आख़िर ये चला क्यों? रिसर्च बताती है कि रियलिटी टीवी में सबसे ज़्यादा मज़ा तब आता है, जब किसी को उसके किए का सबक मिलता है।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Missing discourse particles ('तो', 'ही') making the opening clause sound like a translated fragment.",
+   "rewrite": "बाक़ी काम तो रील्स ने ही कर दिया: हमने गिना तो सोलह चैनलों पर इस एक मोमेंट के इक्कीस वीडियो मिले, जिन पर करीब चालीस लाख व्यूज़ आए!"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Telegraphic clauses copied directly from English; lacks natural spoken narrative conjunctions.",
+   "rewrite": "अब दूसरा मोमेंट देखो: प्रोमो में दिखा कि सलमान के सीने में दर्द उठा और फ़ैन्स डर गए, पर एपिसोड में वो क़ाज़ी को सबक सिखाने वाला प्रैंक निकला।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Missing natural discourse particles ('कोई', 'तो') in the explanation clause.",
+   "rewrite": "इसे कहते हैं क्यूरियोसिटी गैप: कोई अधूरी बात तो तुम्हारे दिमाग़ से निकलती ही नहीं, और ख़ुद सलमान ने भी माना कि प्रोमो ऐसे नहीं कटना चाहिए था।"
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "Calqued English non-restrictive relative clause ('कैमरे लगे हैं, जो...'); unnatural word order for spoken Hindi.",
+   "rewrite": "और तीसरा मोमेंट देखो: वीकेंड के वार में वीडियो प्रूफ़ दिखाया गया, क्योंकि घर में लगे सौ से ज़्यादा कैमरे चौबीसों घंटे सब कुछ रिकॉर्ड करते हैं!"
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "Comma-spliced clauses lacking causal link ('जिससे'); sounds like an English run-on sentence.",
+   "rewrite": "सबूत आते ही दोनों टीमों के फ़ैन्स में घमासान छिड़ जाता है, जिससे ऐसी पोस्ट्स को करीब दोगुने शेयर मिलते हैं, और ये पूरी लड़ाई साढ़े तीन अरब वोटों पर जाकर ख़त्म होती है!"
+  },
+  {
+   "i": 9,
+   "score": 3,
+   "problem": "English relative clause structure ('सर्वर, जो...'); awkward agreement and phrasing for streaming traffic.",
+   "rewrite": "और ये सब संभालता है हॉटस्टार का वो सर्वर, जिसने क्रिकेट में पाँच करोड़ नब्बे लाख स्ट्रीम्स झेली हैं, और फंडा बस एक ही है: वीडियो चलता रहना चाहिए!"
+  },
+  {
+   "i": 10,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 3,
+   "problem": "Missing classifier ('ट्रैक'/'गाना') makes title attribution confusing; 'दिखती है' should be 'दिखाई जाती है'.",
+   "rewrite": "हरिकेन की बीट पर एनकोर और काल्म के फ़्लो के साथ, आज का कोडिंग साउंडट्रैक है सीधे मौत का ट्रैक 'बस झूठ'! क्योंकि जैसा प्रोमो कटता है, वैसी ही रियलिटी दिखाई जाती है, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

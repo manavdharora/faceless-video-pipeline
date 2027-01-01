@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.57,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Literal translation of 'talks about harsh words' ('कठोर वचनों की बात करते हैं') and clumsy clause structure.",
+   "rewrite": "वाल्मीकि यहाँ सिर्फ़ कठोर वचनों का ज़िक्र करते हैं, किसी लात का नहीं। फिर विभीषण हाथ में गदा लिए अपने चार साथियों के साथ आसमान में उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Telegraphic sentence fragment copied from English without a verb.",
+   "rewrite": "तो फिर ये लात वाली बात आई कहाँ से? ये आई सोलहवीं सदी के रामचरितमानस से। वहाँ रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उसके चरण पकड़ते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Stiff, bookish word 'पाठ' used for text/version, and 'हाँ' awkwardly translates 'To be fair'.",
+   "rewrite": "वैसे, अनुवादक ग्रिफ़िथ बताते हैं कि एक पुरानी बंगाली रामायण में लात का ज़िक्र मिलता है। पर प्रचलित वाल्मीकि रामायण में विभीषण अपनी मर्ज़ी से जाते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Flat, literal translation of the outro; misses natural demonstrative 'इसकी' and the conversational 'तुम' engagement.",
+   "rewrite": "और सबसे चौंकाने वाली बात ये है कि श्रीराम ने उन्हें युद्ध से पहले ही लंका का राजा बना दिया था। इसकी पूरी कहानी तुम्हें हमारे नए वीडियो में मिलेगी।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Unnatural 'क्या' in an alternative (either/or) question, copied from English auxiliary inversion.",
+   "rewrite": "तुम्हारे हिसाब से विभीषण ग़द्दार थे या धर्मात्मा? कमेंट में ज़रूर बताओ।"
+  }
+ ]
+}

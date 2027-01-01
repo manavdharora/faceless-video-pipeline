@@ -1,0 +1,185 @@
+{
+ "wav": "narration_raw.wav",
+ "model": "speechbrain/spkrec-ecapa-voxceleb",
+ "mean": 0.9113,
+ "min": 0.8605,
+ "loo_min": 0.8231,
+ "min_pair": 0.7173,
+ "min_pair_lines": [
+  2,
+  7
+ ],
+ "lines": [
+  {
+   "i": 0,
+   "take": "A_voiceD_L0_t3.wav",
+   "sim_centroid": 0.9189,
+   "sim_loo": 0.8963,
+   "sim_ref": null
+  },
+  {
+   "i": 1,
+   "take": "A_voiceD_L1_t2.wav",
+   "sim_centroid": 0.9244,
+   "sim_loo": 0.9032,
+   "sim_ref": null
+  },
+  {
+   "i": 2,
+   "take": "A_voiceD_L2_t2.wav",
+   "sim_centroid": 0.9142,
+   "sim_loo": 0.8902,
+   "sim_ref": null
+  },
+  {
+   "i": 3,
+   "take": "A_voiceD_L3_t4.wav",
+   "sim_centroid": 0.9058,
+   "sim_loo": 0.8798,
+   "sim_ref": null
+  },
+  {
+   "i": 4,
+   "take": "A_voiceD_L4_t1.wav",
+   "sim_centroid": 0.9478,
+   "sim_loo": 0.9329,
+   "sim_ref": null
+  },
+  {
+   "i": 5,
+   "take": "A_voiceD_L5_t4.wav",
+   "sim_centroid": 0.9291,
+   "sim_loo": 0.9091,
+   "sim_ref": null
+  },
+  {
+   "i": 6,
+   "take": "A_voiceD_L6_t4.wav",
+   "sim_centroid": 0.8934,
+   "sim_loo": 0.8641,
+   "sim_ref": null
+  },
+  {
+   "i": 7,
+   "take": "A_voiceD_L7_t3.wav",
+   "sim_centroid": 0.8605,
+   "sim_loo": 0.8231,
+   "sim_ref": null
+  },
+  {
+   "i": 8,
+   "take": "A_voiceD_L8_t2.wav",
+   "sim_centroid": 0.9079,
+   "sim_loo": 0.8824,
+   "sim_ref": null
+  }
+ ],
+ "pairwise": [
+  [
+   1.0,
+   0.853,
+   0.806,
+   0.816,
+   0.849,
+   0.833,
+   0.781,
+   0.801,
+   0.799
+  ],
+  [
+   0.853,
+   1.0,
+   0.858,
+   0.814,
+   0.873,
+   0.822,
+   0.797,
+   0.751,
+   0.814
+  ],
+  [
+   0.806,
+   0.858,
+   1.0,
+   0.831,
+   0.825,
+   0.83,
+   0.779,
+   0.717,
+   0.852
+  ],
+  [
+   0.816,
+   0.814,
+   0.831,
+   1.0,
+   0.834,
+   0.848,
+   0.784,
+   0.724,
+   0.778
+  ],
+  [
+   0.849,
+   0.873,
+   0.825,
+   0.834,
+   1.0,
+   0.879,
+   0.872,
+   0.804,
+   0.839
+  ],
+  [
+   0.833,
+   0.822,
+   0.83,
+   0.848,
+   0.879,
+   1.0,
+   0.798,
+   0.778,
+   0.833
+  ],
+  [
+   0.781,
+   0.797,
+   0.779,
+   0.784,
+   0.872,
+   0.798,
+   1.0,
+   0.733,
+   0.783
+  ],
+  [
+   0.801,
+   0.751,
+   0.717,
+   0.724,
+   0.804,
+   0.778,
+   0.733,
+   1.0,
+   0.749
+  ],
+  [
+   0.799,
+   0.814,
+   0.852,
+   0.778,
+   0.839,
+   0.833,
+   0.783,
+   0.749,
+   1.0
+  ]
+ ],
+ "gate": {
+  "min_ref": 0.5,
+  "min_pair": 0.52,
+  "ref_fail": [],
+  "pair_fail": [],
+  "pass": true
+ }
+}

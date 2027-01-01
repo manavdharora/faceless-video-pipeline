@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.71,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Missing 'कि' before reported speech, creating unnatural pauses copied from English quotation syntax.",
+   "rewrite": "विभीषण ने रावण से कहा कि सीता जी को लौटा दीजिए। इस पर रावण बोला कि धिक्कार है तुझ पर, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "'कोई लात नहीं मारता' is an unnatural English calque, 'आकाश मार्ग' sounds bureaucratic rather than mythological, and clause coordination is clumsy.",
+   "rewrite": "वाल्मीकि रामायण में रावण सिर्फ़ कड़वी बातें कहता है, लात बिल्कुल नहीं मारता। फिर विभीषण गदा उठाकर अपने चार साथियों के साथ आकाश के रास्ते निकल पड़ते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "'ये आई...' is a telegraphic fragment translated literally from English, lacking natural conversational flow.",
+   "rewrite": "तो फिर ये लात वाली बात आई कहाँ से? दरअसल ये बात आई सोलहवीं सदी में लिखे गए रामचरितमानस से। उसमें रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उसके चरण पकड़ते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "'आम तौर पर पढ़ी जाने वाली रामायण' is a wordy translation of 'standard Valmiki', and 'जाते हैं' unnaturally translates 'leaves' without a compound verb.",
+   "rewrite": "वैसे, अनुवादक ग्रिफ़िथ बताते हैं कि वाल्मीकि रामायण के एक पुराने बंगाली संस्करण में लात का ज़िक्र मिलता है। पर प्रचलित वाल्मीकि रामायण में विभीषण अपनी मर्ज़ी से ही चले जाते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

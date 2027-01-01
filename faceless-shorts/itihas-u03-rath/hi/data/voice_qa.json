@@ -1,0 +1,158 @@
+{
+ "lines": [
+  {
+   "line": 0,
+   "readback": 0.012,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.0,
+   "longest_pause": 0.24,
+   "identical_pauses": 2,
+   "melody_st": 16.2,
+   "jumps": 0.018,
+   "sec": 7.11,
+   "take": "",
+   "tail": 0.01,
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 1,
+   "readback": 0.049,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.16,
+   "longest_pause": 0.24,
+   "identical_pauses": 3,
+   "melody_st": 15.2,
+   "jumps": 0.023,
+   "sec": 6.84,
+   "take": "",
+   "tail": 0.01,
+   "verdict": "WARN",
+   "issues": [
+    "pitch jumps"
+   ]
+  },
+  {
+   "line": 2,
+   "readback": 0.068,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.24,
+   "longest_pause": 0.16,
+   "identical_pauses": 1,
+   "melody_st": 14.1,
+   "jumps": 0.013,
+   "sec": 5.16,
+   "take": "",
+   "tail": 0.02,
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 3,
+   "readback": 0.057,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.39,
+   "longest_pause": 0.36,
+   "identical_pauses": 1,
+   "melody_st": 9.5,
+   "jumps": 0.024,
+   "sec": 3.59,
+   "take": "",
+   "tail": 0.01,
+   "verdict": "WARN",
+   "issues": [
+    "pitch jumps"
+   ]
+  },
+  {
+   "line": 4,
+   "readback": 0.081,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.04,
+   "longest_pause": 0.24,
+   "identical_pauses": 2,
+   "melody_st": 10.7,
+   "jumps": 0.019,
+   "sec": 8.01,
+   "take": "",
+   "tail": 0.03,
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 5,
+   "readback": 0.033,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.0,
+   "longest_pause": 0.24,
+   "identical_pauses": 2,
+   "melody_st": 9.8,
+   "jumps": 0.026,
+   "sec": 5.27,
+   "take": "",
+   "tail": 0.01,
+   "verdict": "WARN",
+   "issues": [
+    "pitch jumps"
+   ]
+  },
+  {
+   "line": 6,
+   "readback": 0.0,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.16,
+   "longest_pause": 0.12,
+   "identical_pauses": 1,
+   "melody_st": 15.3,
+   "jumps": 0.009,
+   "sec": 4.65,
+   "take": "",
+   "tail": 0.02,
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 7,
+   "readback": 0.039,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.41,
+   "longest_pause": 0.23,
+   "identical_pauses": 2,
+   "melody_st": 12.6,
+   "jumps": 0.015,
+   "sec": 6.75,
+   "take": "",
+   "tail": 0.01,
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 8,
+   "readback": 0.0,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.58,
+   "longest_pause": 0.24,
+   "identical_pauses": 5,
+   "melody_st": 13.8,
+   "jumps": 0.036,
+   "sec": 7.26,
+   "take": "",
+   "tail": 0.01,
+   "verdict": "WARN",
+   "issues": [
+    "uneven pace",
+    "pauses",
+    "pitch jumps"
+   ]
+  }
+ ]
+}

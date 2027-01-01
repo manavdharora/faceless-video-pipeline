@@ -1,0 +1,130 @@
+{
+ "lines": [
+  {
+   "line": 0,
+   "readback": 0.008,
+   "edits": 1,
+   "pitchfix": 0.0,
+   "pace_spread": 1.02,
+   "longest_pause": 0.27,
+   "identical_pauses": 1,
+   "melody_st": 9.5,
+   "jumps": 0.019,
+   "sec": 8.66,
+   "take": "en_L0_t0.wav",
+   "tail": 0.18,
+   "verdict": "WARN",
+   "issues": [
+    "uniform tempo"
+   ]
+  },
+  {
+   "line": 1,
+   "readback": 0.0,
+   "edits": 1,
+   "pitchfix": 0.0,
+   "pace_spread": 1.04,
+   "longest_pause": 0.43,
+   "identical_pauses": 1,
+   "melody_st": 5.0,
+   "jumps": 0.017,
+   "sec": 8.21,
+   "take": "en_L1_t0.wav",
+   "tail": 0.05,
+   "verdict": "WARN",
+   "issues": [
+    "uniform tempo"
+   ]
+  },
+  {
+   "line": 2,
+   "readback": 0.0,
+   "edits": 1,
+   "pitchfix": 0.0,
+   "pace_spread": 1.4,
+   "longest_pause": 0.16,
+   "identical_pauses": 1,
+   "melody_st": 7.4,
+   "jumps": 0.019,
+   "sec": 5.39,
+   "take": "en_L2_t3.wav",
+   "tail": 0.04,
+   "verdict": "WARN",
+   "issues": [
+    "uniform tempo"
+   ]
+  },
+  {
+   "line": 3,
+   "readback": 0.0,
+   "edits": 1,
+   "pitchfix": 0.0,
+   "pace_spread": 1.53,
+   "longest_pause": 0.44,
+   "identical_pauses": 1,
+   "melody_st": 10.4,
+   "jumps": 0.014,
+   "sec": 7.28,
+   "take": "en_L3_t0.wav",
+   "tail": 0.12,
+   "verdict": "WARN",
+   "issues": [
+    "uniform tempo",
+    "uneven pace"
+   ]
+  },
+  {
+   "line": 4,
+   "readback": 0.0,
+   "edits": 1,
+   "pitchfix": 0.0,
+   "pace_spread": 1.23,
+   "longest_pause": 0.37,
+   "identical_pauses": 2,
+   "melody_st": 10.1,
+   "jumps": 0.02,
+   "sec": 9.05,
+   "take": "en_L4_t0.wav",
+   "tail": 0.19,
+   "verdict": "WARN",
+   "issues": [
+    "uniform tempo",
+    "pitch jumps"
+   ]
+  },
+  {
+   "line": 5,
+   "readback": 0.012,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.04,
+   "longest_pause": 0.39,
+   "identical_pauses": 1,
+   "melody_st": 8.4,
+   "jumps": 0.018,
+   "sec": 6.02,
+   "take": "en_L5_t1.wav",
+   "tail": 0.08,
+   "verdict": "PASS",
+   "issues": []
+  },
+  {
+   "line": 6,
+   "readback": 0.014,
+   "edits": 0,
+   "pitchfix": 0.0,
+   "pace_spread": 1.1,
+   "longest_pause": 0.31,
+   "identical_pauses": 1,
+   "melody_st": 11.9,
+   "jumps": 0.021,
+   "sec": 4.87,
+   "take": "en_L6_t5.wav",
+   "tail": 0.03,
+   "verdict": "WARN",
+   "issues": [
+    "pitch jumps"
+   ]
+  }
+ ]
+}

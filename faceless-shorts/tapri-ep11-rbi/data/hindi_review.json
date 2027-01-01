@@ -1,0 +1,56 @@
+{
+ "model": "gemini-4-hydrogen-high",
+ "mean": 4.75,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 4,
+   "problem": "Awkward English-style stacked clauses ('गलती तुम्हारी अपनी हो, तब भी, अगर') and literal 'your own' phrasing.",
+   "rewrite": "गलती चाहे तुम्हारी ही हो, अगर नुकसान पचास-हज़ार तक का है, तो पचासी-परसेंट पैसा वापस मिलेगा, पर ज़्यादा से ज़्यादा पच्चीस-हज़ार ही।"
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 4,
+   "problem": "Awkward repetition of 'तो' in the final clause ('बच गए, तो थैंक गॉड तो बनता है').",
+   "rewrite": "और आज का कोडिंग साउंडट्रैक है, उमैर की बीट पर अलीम-आर-के का थैंक-गॉड। फ्रॉड से बच गए, फिर तो थैंक गॉड बनता है!"
+  }
+ ]
+}

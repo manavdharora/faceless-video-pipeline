@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.14,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Awkward mix of indirect conjunction 'कि' with direct honorific request 'दीजिए'.",
+   "rewrite": "विभीषण ने रावण से कहा, 'सीता जी को लौटा दीजिए।' इस पर रावण बोला, 'धिक्कार है तुझ पर, तू कुल का कलंक है!'"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Calqued phrasing ('कठोर वचनों की बात करते हैं') and unnatural mechanical expression for mythological flight.",
+   "rewrite": "वाल्मीकि यहाँ सिर्फ़ कठोर वचनों का ज़िक्र करते हैं, लात का नहीं। फिर विभीषण हाथ में गदा लिए अपने चार साथियों के साथ आकाश में उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "Telegraphic sentence fragment copied from English and register clash in 'उसके चरण'.",
+   "rewrite": "तो फिर ये लात वाली बात आई कहाँ से? ये आती है सोलहवीं सदी के रामचरितमानस से। वहाँ रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उसके पैर पकड़ते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "Bookish academic word 'पाठ' used for text/version, and unnatural opening with 'हाँ'.",
+   "rewrite": "वैसे, अनुवादक ग्रिफ़िथ बताते हैं कि एक पुरानी बंगाली रामायण में लात का ज़िक्र मिलता है। पर प्रचलित वाल्मीकि रामायण में विभीषण अपनी मर्ज़ी से जाते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Unnatural 'क्या' in an alternative question, mimicking English inverted question structure.",
+   "rewrite": "तुम्हें क्या लगता है, विभीषण ग़द्दार थे या धर्मात्मा? कमेंट में ज़रूर बताओ।"
+  }
+ ]
+}

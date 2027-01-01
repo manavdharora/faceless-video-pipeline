@@ -1,0 +1,50 @@
+{
+ "_about": "Phrases that read as English translated into Hindi. Grow this list whenever the user (or the reviewer) flags a line. pattern = regex on the Devanagari text.",
+ "calques": [
+  {
+   "pattern": "सबसे पुराना बीज",
+   "suggest": "पहला इशारा / सबसे पहले ... में मिलता है",
+   "why": "translated metaphor ('the oldest seed')"
+  },
+  {
+   "pattern": "ये लाइन",
+   "suggest": "ये बात",
+   "why": "'this line' is English framing; Hindi says ये बात"
+  },
+  {
+   "pattern": "लाइन ढूँढ",
+   "suggest": "ये बात ढूँढोगे तो मिलेगी ही नहीं",
+   "why": "English imperative structure"
+  },
+  {
+   "pattern": "^ना \\S+, ना \\S+",
+   "suggest": "न X का ज़िक्र, न Y का",
+   "why": "telegraphic fragment copied from an English beat ('No X. No Y.')"
+  },
+  {
+   "pattern": "(?<![ऀ-ॿ])(ट्विस्ट|फैक्ट|वर्ज़न|सीन|प्लॉट)(?![ऀ-ॿ])",
+   "suggest": "मोड़ / बात / रूप / दृश्य / कहानी",
+   "why": "English word in Devanagari where plain Hindi exists"
+  },
+  {
+   "pattern": "देखकर हमारे पास आना",
+   "suggest": "दर्शन करके हमारे पास आ जाना",
+   "why": "devotional context wants दर्शन"
+  },
+  {
+   "pattern": "अग्नि में उतर",
+   "suggest": "अग्नि में प्रवेश",
+   "why": "unidiomatic verb for entering fire"
+  },
+  {
+   "pattern": "इतना कहती है,",
+   "suggest": "बस इतना कहती है कि",
+   "why": "reported speech needs कि"
+  },
+  {
+   "pattern": "सबको याद है।? पर",
+   "suggest": "ये तो सबको पता है। पर",
+   "why": "stiff; spoken Hindi uses पता"
+  }
+ ]
+}

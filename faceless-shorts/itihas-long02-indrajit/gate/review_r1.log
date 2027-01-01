@@ -1,0 +1,6 @@
+reviewer returned no JSON:
+  ~\antigravity env\tools\gemini.ps1 : Gemini returned no answer (status=ERROR; denied=)
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,gemini.ps1
+ 
+

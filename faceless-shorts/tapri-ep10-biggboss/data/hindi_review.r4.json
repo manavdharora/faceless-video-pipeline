@@ -1,0 +1,74 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.27,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Telegraphic metric copied from English; 'सौ करोड़ घंटे' lacks context like 'का वॉच-टाइम' to sound natural.",
+   "rewrite": "साठ दिनों में सौ करोड़ घंटे का वॉच-टाइम और साढ़े तीन अरब वोट! आख़िर बिग बॉस ये सब करता कैसे है?"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Stiff translation of format origin and rigid English SVO word order in 'सलमान इससे जुड़े'.",
+   "rewrite": "ये शो नीदरलैंड्स के शो बिग ब्रदर का फ़ॉर्मैट है, जो दो-हज़ार-छह में भारत आया और दो-हज़ार-दस में इससे सलमान जुड़े।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'रिसर्च कहती है' is a literal translation of 'research says', and 'मैं' awkwardly refers to the narrator instead of the viewer.",
+   "rewrite": "पहला राज़ सुनो: रिसर्च बताती है कि रियलिटी टीवी का असली मज़ा इस अहसास में है कि हम इनसे बेहतर हैं।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "Telegraphic opener 'दूसरा सुनो' and missing verb 'करता है' at the end leaves the comparative clause incomplete.",
+   "rewrite": "दूसरा राज़ सुनो: किसी की बेइज़्ज़ती देखकर हमारा दिमाग़ ठीक वैसे ही रिएक्ट करता है, जैसे किसी को चोट लगने पर करता है!"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Telegraphic opener 'तीसरा सुनो' and redundant 'दोगुनी ज़्यादा' translated from 'twice more'.",
+   "rewrite": "तीसरा राज़ सुनो: हमारी टीम वर्सेस उनकी टीम वाली पोस्ट्स लगभग दोगुनी शेयर होती हैं।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Unnatural predicate 'डिफ़र्ड है' translated literally from English, sounding stiff when spoken.",
+   "rewrite": "अब ज़रा टेक समझो: चौबीस घंटे वाला चैनल असल में डिफ़र्ड होता है, यानी थोड़े डिले से चलता है, ताकि कट लगाए जा सकें।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Flat, mechanical passive clauses translated from English, lacking natural narrative flow and connectives.",
+   "rewrite": "ये अरबों टैप्स ऐसे गिने जाते हैं: पहले बैच बनता है, फिर क्यू लगती है और तब जाकर काउंटिंग होती है; हॉटस्टार ने ऐसे ही पाँच अरब इमोजी गिने थे।"
+  },
+  {
+   "i": 7,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "'भीड़ जुटाती है' is an unnatural literal translation of 'gathers the crowd'; 'भीड़ खींचती है' is idiomatic.",
+   "rewrite": "साइकोलॉजी भीड़ खींचती है और टेक उसे संभालता है।"
+  },
+  {
+   "i": 9,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 10,
+   "score": 2,
+   "problem": "The artist name 'Calm' is mistranslated as 'काम' (work), and the rap references lack conversational flow.",
+   "rewrite": "हरिकेन की बीट, एनकोर और काल्म का फ़्लो, सीधे मौत का ट्रैक बस झूठ—ये है आज का कोडिंग साउंडट्रैक! क्योंकि चौबीस घंटे की फ़ुटेज से बनता है एक घंटे का एपिसोड, और रियलिटी वही है जो एडिट के बाद बची, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "brand": "Itihas Untold",
+ "tagline": "The Ramayana as Valmiki wrote it: untold characters, real sources.",
+ "channels": [
+  {
+   "id": "yt-hi",
+   "platform": "youtube",
+   "lang": "hi",
+   "name": "Itihas Untold",
+   "handle": "@ItihaasUntoldHindi",
+   "url": "https://www.youtube.com/@ItihaasUntoldHindi",
+   "status": "live",
+   "upload": "https://studio.youtube.com",
+   "checklist": [
+    "Phone verified",
+    "2-step verification on",
+    "Upload defaults: Education, Hindi, not made for kids",
+    "Comment filter on (hold inappropriate)",
+    "Profile picture, banner, watermark"
+   ]
+  },
+  {
+   "id": "yt-en",
+   "platform": "youtube",
+   "lang": "en",
+   "name": "Itihas Untold English",
+   "handle": "@ItihasUntoldEnglish",
+   "url": "https://www.youtube.com/@ItihasUntoldEnglish",
+   "status": "live",
+   "upload": "https://studio.youtube.com",
+   "checklist": [
+    "Phone verified",
+    "2-step verification on",
+    "Upload defaults: Education, English, not made for kids",
+    "Automatic dubbing ON",
+    "Comment filter on (hold inappropriate)",
+    "Profile picture, banner, watermark"
+   ]
+  },
+  {
+   "id": "ig-hi",
+   "platform": "instagram",
+   "lang": "hi",
+   "name": "Itihas Untold (Hindi + English for now)",
+   "handle": "itihasuntold",
+   "url": "https://www.instagram.com/itihasuntold/",
+   "status": "live",
+   "upload": "https://business.facebook.com/latest/content_calendar",
+   "checklist": [
+    "Creator account (Education)",
+    "2-factor on",
+    "Linked in Accounts Center",
+    "Connected to Meta Business Suite",
+    "Bio + YouTube link"
+   ]
+  },
+  {
+   "id": "ig-en",
+   "platform": "instagram",
+   "lang": "en",
+   "name": "Itihas Untold English (Instagram, later)",
+   "handle": "itihasuntold.english",
+   "url": "",
+   "status": "month 3",
+   "upload": "https://business.facebook.com/latest/content_calendar",
+   "checklist": [
+    "Creator account (Education)",
+    "2-factor on",
+    "Linked in Accounts Center",
+    "Connected to Meta Business Suite",
+    "Bio + YouTube link"
+   ]
+  },
+  {
+   "id": "yt-got",
+   "platform": "youtube",
+   "lang": "en",
+   "name": "GoT / HotD what-if long-form (name TBD)",
+   "handle": "",
+   "url": "",
+   "status": "month 3",
+   "upload": "https://studio.youtube.com",
+   "checklist": [
+    "Needs a second phone number",
+    "Separate brand from the mythology channels"
+   ]
+  },
+  {
+   "id": "tapri-yt",
+   "platform": "youtube",
+   "lang": "hinglish",
+   "name": "Tech ki Tapri",
+   "handle": "@techkitapri.exe",
+   "url": "https://www.youtube.com/channel/CHANNEL_ID",
+   "status": "live",
+   "upload": "https://studio.youtube.com",
+   "checklist": [
+    "Handle @techkitapri.exe claimed",
+    "Profile picture, banner, watermark (tapri-brand/kit)",
+    "Description + keywords (kit/profile-text.md)",
+    "Upload defaults: Education, Hindi, not made for kids",
+    "Comment filter on"
+   ]
+  },
+  {
+   "id": "tapri-ig",
+   "platform": "instagram",
+   "lang": "hinglish",
+   "name": "Tech ki Tapri | Chai pe Tech",
+   "handle": "@techkitapri.exe",
+   "url": "https://www.instagram.com/techkitapri.exe/",
+   "status": "live",
+   "upload": "https://www.instagram.com/",
+   "checklist": [
+    "Creator account (Education)",
+    "Profile picture + bio (kit/profile-text.md)",
+    "Link: YouTube channel",
+    "AI info label on every Reel"
+   ]
+  }
+ ],
+ "utilities": [
+  {
+   "name": "Kaggle (VoxCPM2 renders)",
+   "url": "https://www.kaggle.com/code/YOUR_KAGGLE_USERNAME/voxcpm-render"
+  },
+  {
+   "name": "Kaggle GPU quota",
+   "url": "https://www.kaggle.com/settings"
+  },
+  {
+   "name": "AdSense",
+   "url": "https://adsense.google.com"
+  },
+  {
+   "name": "YouTube Audio Library",
+   "url": "https://studio.youtube.com"
+  }
+ ],
+ "audioRoots": [
+  {
+   "label": "Long-form voice tests",
+   "path": "~/ai/bench/longform/listen",
+   "depth": 0
+  },
+  {
+   "label": "Kumbhakarna (Kaggle VoxCPM2)",
+   "path": "~/ai/bench/kumbhakarna",
+   "depth": 1
+  }
+ ],
+ "publish": {
+  "aiLine": {
+   "en": "Narrated with an AI voice. Original animation.",
+   "hi": "AI आवाज़ में वर्णन। मौलिक एनिमेशन।"
+  },
+  "filmLine": {
+   "en": "Fan-made; not affiliated with any film.",
+   "hi": "प्रशंसकों द्वारा निर्मित; किसी फ़िल्म से संबद्ध नहीं।"
+  },
+  "hashtags": {
+   "en": [
+    "#ramayana",
+    "#valmikiramayana",
+    "#indianmythology",
+    "#mythology",
+    "#shorts"
+   ],
+   "hi": [
+    "#रामायण",
+    "#ramayana",
+    "#valmikiramayana",
+    "#पौराणिककथा",
+    "#shorts"
+   ]
+  },
+  "checklist": {
+   "youtube": [
+    "Audience: Not made for kids",
+    "Altered or synthetic content: No (stylized animation, non-cloned narrator)",
+    "Category: Education; language set correctly",
+    "Add to the pillar playlist",
+    "Link related long-form video (once it exists)"
+   ],
+   "instagram": [
+    "Upload the same MP4 (no watermark)",
+    "Pick a cover frame",
+    "Rename 'Original audio' to the brand name",
+    "Advanced settings: turn ON the AI info label",
+    "Consider Trial Reel for hook tests"
+   ]
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "brand": "Itihas Untold",
+ "series": "Upanishad 1",
+ "sources": [
+  "Mundaka Upanishad 3.1.6 (wisdomlib doc145127): satyameva jayate nanritam.",
+  "Chandogya Upanishad 4.4 (wisdomlib doc1145267): Satyakama asks his mother his family; she does not know; he tells the teacher exactly that; teacher: fetch the fuel, I shall initiate thee, thou hast not flinched from the truth.",
+  "RBI, new series of coins 2011 (Id=1124): Lion Capitol with the legend inscribed below.",
+  "State Emblem adopted 26 January 1950: india.gov.in state-emblem page; MEA India at 75 document also names the Mundaka Upanishad (both seen through search, not opened).",
+  "UPSC Prelims 2014: motto taken from Katha / Chandogya / Aitareya / Mundaka (answer Mundaka): Vajiram, GKToday, PMF IAS, Dalvoy, via search.",
+  "Original calligraphed Constitution, List of Illustrations no. 2, page 3: 'Scene from Vedic Asram (Gurukul)' (en.wikisource.org, opened); Part II Citizenship opens with it (Bar and Bench, via search). It is not a picture of Satyakama: never say so."
+ ],
+ "lang": "en",
+ "title": "There's an exam question in your pocket! Where Satyameva Jayate comes from | Upanishads #1 #shorts",
+ "header": "AN EXAM QUESTION IN YOUR POCKET",
+ "hook": "An exam question<br><b>in your pocket!</b>",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "name": "Viraj - Rich, Confident and Expressive",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "pace": "brisk",
+   "text": "There's an exam question sitting in your pocket! Take out an Indian coin, and look under the lions: Satyameva Jayate."
+  },
+  {
+   "key": "coin",
+   "pace": "normal",
+   "text": "UPSC, India's civil services exam, once asked which Upanishad these words come from. The answer is the Mundaka. But the coin only has half the line."
+  },
+  {
+   "key": "half",
+   "pace": "normal",
+   "text": "The next word is Nanritam. Together: truth alone wins, not the lie."
+  },
+  {
+   "key": "boy",
+   "pace": "brisk",
+   "text": "But telling the truth is hard, and another Upanishad shows how hard. A boy named Satyakama wanted to study with a teacher."
+  },
+  {
+   "key": "mother",
+   "pace": "slow",
+   "text": "He asked his mother, «What family are we from?» She said, «I don't know, my child. My name is Jabala. Call yourself Satyakama Jabala.»"
+  },
+  {
+   "key": "test",
+   "pace": "brisk",
+   "text": "And that was the very first thing the teacher asked: «What family are you from?» He could have made up any great name."
+  },
+  {
+   "key": "truth",
+   "pace": "slow",
+   "text": "Instead he said: «I don't know. My mother doesn't know either.»"
+  },
+  {
+   "key": "accept",
+   "pace": "normal",
+   "text": "The teacher said: «Go, bring firewood. I will teach you, because you were not afraid of the truth.»"
+  },
+  {
+   "key": "nation",
+   "pace": "brisk",
+   "text": "And in the original handwritten Constitution of India, the part on citizenship opens with a painting of a gurukul. That's a forest school, just like the one Satyakama walked into."
+  },
+  {
+   "key": "cta",
+   "pace": "normal",
+   "text": "When did you last tell a truth that cost you something?"
+  }
+ ]
+}

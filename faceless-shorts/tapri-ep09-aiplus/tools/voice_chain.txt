@@ -1,0 +1,1 @@
+highpass=f=85,bass=g=1.5:f=120,equalizer=f=260:t=q:w=1.0:g=-3,equalizer=f=3500:t=q:w=1.2:g=3,treble=g=2:f=9000,deesser=i=0.35,acompressor=threshold=-20dB:ratio=3:attack=4:release=60:makeup=3,alimiter=limit=0.9

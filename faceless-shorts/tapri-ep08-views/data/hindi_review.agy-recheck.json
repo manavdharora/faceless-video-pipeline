@@ -1,0 +1,62 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 2.89,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Missing emphatic particle 'ही' and stiff phrasing ('बदल चुका है' instead of 'बदल गया है').",
+   "rewrite": "फ़िले मिन्यॉन ने लगभग एक दिन में साढ़े चार लाख व्यूज़ पार कर लिए, लेकिन यूट्यूब पर व्यू का मतलब ही बदल गया है।"
+  },
+  {
+   "i": 1,
+   "score": 4,
+   "problem": "Unnatural placement of emphatic particle ('पहले फ़्रेम से ही' instead of 'पहले ही फ़्रेम से') and slightly stiff tense.",
+   "rewrite": "चौबीस अगस्त से व्यू पहले ही फ़्रेम से गिना जाने लगा है, जबकि स्पॉटिफ़ाई पर तीस सेकंड तक सुनना पड़ता है।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Unnatural phrasing ('शॉर्ट' instead of 'शॉर्ट्स', 'होवर पर') and awkward clause ending ('बस इम्प्रेशन होगा').",
+   "rewrite": "शॉर्ट्स फ़ीड या होवर पर वीडियो चला तो व्यू मिलेगा, और सिर्फ़ थंबनेल दिखा तो वो बस इम्प्रेशन होगा।"
+  },
+  {
+   "i": 3,
+   "score": 2,
+   "problem": "Telegraphic fragment ending in an unnatural dangling infinitive ('देखना') copied literally from English.",
+   "rewrite": "पुराना व्यू अब एंगेज्ड व्यू है, यानी जब तुम टैप करो या कुछ सेकंड से ज़्यादा देर देखो।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "English internet slang tacked on abruptly without natural spoken conversational flow.",
+   "rewrite": "कमाई और रिटेंशन का असली हिसाब अब भी इसी से होता है, सीधे प्लस हज़ार ऑरा!"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Bookish and unnatural phrasing ('गिनती अंदाज़े से की जाती है') translated word for word from English.",
+   "rewrite": "नवंबर से टीवी पर साथ बैठे लोगों की गिनती भी अब अंदाज़े से होने लगी है।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Literal translation of English slang ('सीधा एल') and stiff phrasing ('वो प्ले कट सकते हैं').",
+   "rewrite": "अगर तुमने एक ही वीडियो कई टैब या डिवाइस पर चलाया, तो वो प्ले कट सकते हैं—मतलब सीधा एल!"
+  },
+  {
+   "i": 7,
+   "score": 2,
+   "problem": "Unnatural telegraphic fragment ('या एंगेज्ड पर?') omitting the noun 'व्यू'.",
+   "rewrite": "कमेंट करके बताओ, तुम्हें व्यू पर भरोसा है या एंगेज्ड व्यू पर?"
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "English word order in the predicate and missing conjunction 'और' in the artist list.",
+   "rewrite": "जीटीए सिक्स पहले आया, रफ़्तार का नया गाना बाद में! कोडिंग का साउंडट्रैक तो फ़िले मिन्यॉन, कृष्णा, सीधे मौत और रफ़्तार हैं!"
+  }
+ ]
+}

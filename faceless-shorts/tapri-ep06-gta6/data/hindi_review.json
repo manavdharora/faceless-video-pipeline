@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 4.38,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Literal translation of 'police will remember' and incorrect grammatical agreement.",
+   "rewrite": "दो: वांटेड लेवल छह स्टार तक पहुँचाओ। पुलिस तुम्हारी गाड़ी और मास्क पहचान लेगी, तो छुपकर दोनों बदल लो।"
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 2,
+   "problem": "Telegraphic sentence fragment copied from English lacking a main verb, and missing case marker 'को'.",
+   "rewrite": "और आज का कोडिंग साउंडट्रैक है मेरे फ़ेवरेट विचार का नॉर्थसाइड, साथ में हैं आईपैच और अभिन पंडिता। विचार की कलम और आईपैच की जैज़ वाली बीट को लूप पे लगाओ, और गेम डाउनलोड होने तक कोड करो।"
+  },
+  {
+   "i": 7,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

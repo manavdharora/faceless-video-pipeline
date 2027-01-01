@@ -1,0 +1,120 @@
+{
+ "design": {
+  "ravan": {
+   "description": "A middle-aged king with a very deep, low bass-baritone voice, grave, measured and authoritative, natural and realistic, not theatrical",
+   "text": "I have ruled this city for a long time. I know what must be done, and I will not be questioned about it again.",
+   "target_f0": 108,
+   "max_f0": 125,
+   "tries": 6
+  }
+ },
+ "render_only": [
+  "ravan"
+ ],
+ "scenes": {
+  "en": {
+   "title": "Waking Kumbhakarna (EN test, dramatized retelling of Valmiki Ramayana, Yuddha Kanda 60-63)",
+   "lang": "en",
+   "space": "hall",
+   "speakers": {
+    "narrator": "narrator_en",
+    "ravan": "ravan",
+    "kumbhakarna": "kumbhakarna"
+   },
+   "segments": [
+    {
+     "spk": "narrator",
+     "text": "For months at a time, Kumbhakarna slept. And now, with an army at the gates of Lanka, his brother needed him awake."
+    },
+    {
+     "spk": "narrator",
+     "text": "They beat drums beside his ears. They blew conches. They drove elephants across his chest. At last, the giant opened his eyes, and he was hungry."
+    },
+    {
+     "spk": "narrator",
+     "text": "He ate heaps of food and drank whole jars of wine before he would even listen."
+    },
+    {
+     "spk": "ravan",
+     "text": "Kumbhakarna, a man named Rama has crossed the sea. His army surrounds our city. You must fight for me.",
+     "style": "grave, urgent, commanding, low voice"
+    },
+    {
+     "spk": "narrator",
+     "text": "The giant was silent for a long time."
+    },
+    {
+     "spk": "kumbhakarna",
+     "text": "You took another man's wife, and you never asked your counsel first. Vibhishana warned you. You would not listen.",
+     "style": "slow, deep, heavy with disappointment"
+    },
+    {
+     "spk": "ravan",
+     "text": "I did not wake you for a lecture!",
+     "style": "stern, raised voice, cold anger"
+    },
+    {
+     "spk": "kumbhakarna",
+     "text": "No. You woke me to fight your war. Very well. Whatever you have done, you are still my brother.",
+     "style": "calm, low, resolved"
+    },
+    {
+     "spk": "narrator",
+     "text": "And so the giant rose, and walked out alone to face Rama's army. So it is told in Valmiki's Ramayana, in the Yuddha Kanda."
+    }
+   ]
+  },
+  "hi": {
+   "title": "कुंभकर्ण का जागना (HI test, वाल्मीकि रामायण, युद्ध कांड 60-63 पर आधारित नाट्य रूपांतर)",
+   "lang": "hi",
+   "space": "hall",
+   "speakers": {
+    "narrator": "narrator_hi",
+    "ravan": "ravan",
+    "kumbhakarna": "kumbhakarna"
+   },
+   "segments": [
+    {
+     "spk": "narrator",
+     "text": "कुंभकर्ण महीनों तक सोता रहता था। और अब, जब लंका के द्वार पर शत्रु की सेना खड़ी थी, उसके भाई को उसकी ज़रूरत थी।"
+    },
+    {
+     "spk": "narrator",
+     "text": "उसके कानों के पास ढोल बजाए गए, शंख फूँके गए, उसकी छाती पर हाथी दौड़ाए गए। आख़िरकार उस विशालकाय ने आँखें खोलीं, और उसे ज़ोरों की भूख लगी थी।"
+    },
+    {
+     "spk": "narrator",
+     "text": "कुछ भी सुनने से पहले, उसने ढेरों भोजन खाया, और घड़े भर-भर कर मदिरा पी।"
+    },
+    {
+     "spk": "ravan",
+     "text": "कुंभकर्ण, राम नाम का एक मनुष्य समुद्र पार कर आया है। उसकी सेना ने हमारी नगरी घेर ली है। तुम्हें मेरे लिए लड़ना होगा।",
+     "style": "grave, urgent, commanding, low voice"
+    },
+    {
+     "spk": "narrator",
+     "text": "कुंभकर्ण बहुत देर तक चुप रहा।"
+    },
+    {
+     "spk": "kumbhakarna",
+     "text": "तुमने पराई स्त्री का हरण किया, और अपने मंत्रियों से एक बार भी सलाह नहीं ली। विभीषण ने तुम्हें चेताया था। तुमने उसकी एक न सुनी।",
+     "style": "slow, deep, heavy with disappointment"
+    },
+    {
+     "spk": "ravan",
+     "text": "मैंने तुम्हें उपदेश सुनने के लिए नहीं जगाया है!",
+     "style": "stern, raised voice, cold anger"
+    },
+    {
+     "spk": "kumbhakarna",
+     "text": "नहीं। तुमने मुझे अपना युद्ध लड़ने के लिए जगाया है। ठीक है। तुमने जो भी किया हो, तुम आज भी मेरे भाई हो।",
+     "style": "calm, low, resolved"
+    },
+    {
+     "spk": "narrator",
+     "text": "और वो विशालकाय उठा, और अकेला ही राम की सेना का सामना करने निकल पड़ा। ऐसा वर्णन मिलता है, वाल्मीकि रामायण के युद्ध कांड में।"
+    }
+   ]
+  }
+ }
+}

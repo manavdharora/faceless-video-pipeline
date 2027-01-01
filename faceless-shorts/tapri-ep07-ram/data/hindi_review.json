@@ -1,0 +1,56 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.25,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Price change sounds more natural with 'हो गया' rather than 'का है'",
+   "rewrite": "रेडमी का ये फ़ोन पंद्रह-हज़ार-नौ-सौ-निन्यानवे का था, अब अठारह-हज़ार-नौ-सौ-निन्यानवे का हो गया।"
+  },
+  {
+   "i": 1,
+   "score": 2,
+   "problem": "Telegraphic fragment copied from English lacking a predicate verb at the end",
+   "rewrite": "पंद्रह-सोलह नवंबर से सैमसंग और शाओमी ने चालीस से ज़्यादा वेरिएंट महंगे कर दिए, कुछ तो अठारह परसेंट से ज़्यादा बढ़ गए।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Unnatural word order in question and translated metaphor from English",
+   "rewrite": "पर आख़िर दाम बढ़े क्यों? क्योंकि एआई तुम्हारी सारी रैम खा गया।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Telegraphic fragment lacking a participle ('एक के ऊपर एक मेमोरी की परतें') and awkward comparative phrasing",
+   "rewrite": "एआई चिप्स को चाहिए एचबीएम, यानी एक के ऊपर एक लगी मेमोरी की परतें, और इसमें आम रैम से लगभग तीन गुना ज़्यादा मुनाफ़ा है।"
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "Literal translation of English 'lines' without 'प्रोडक्शन'",
+   "rewrite": "फ़ैक्ट्रियाँ तो वही हैं, इसलिए सैमसंग, एसके हाइनिक्स और माइक्रॉन ने फ़ोन वाली रैम की प्रोडक्शन लाइनें एआई पर शिफ़्ट कर दीं।"
+  },
+  {
+   "i": 5,
+   "score": 2,
+   "problem": "Telegraphic fragment lacking a verb ('और वो महंगी भी') and stiff translation of 'analysts say'",
+   "rewrite": "इसलिए फ़ोन वाली मेमोरी की कमी है और वो महंगी भी है। एनालिस्ट्स का कहना है कि ये दिक़्क़त कम से कम दो-हज़ार-सत्ताईस तक रहेगी।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 3,
+   "problem": "'गाना पूछता है' is an English calque and 'लूप पे चलाओ' is a literal translation of 'play on loop'",
+   "rewrite": "और जाते-जाते, आज का कोडिंग साउंडट्रैक है किड-जे-वेस्ट का महसूस, जिसकी बीट स्टोइक और पायलट-किड ने बनाई है। गाने में वो पूछते हैं, «की महसूस हुंदा»? तो रात के दो बजे कोड करते हुए तुम्हें कैसा लगता है? इसे लूप पर सुनो।"
+  }
+ ]
+}

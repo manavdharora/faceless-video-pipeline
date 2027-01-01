@@ -1,0 +1,177 @@
+{
+ "duration": 62.267,
+ "cues": [
+  {
+   "t": 0.62,
+   "type": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 2.06,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 2.75,
+   "type": "tap",
+   "gain": 0.4
+  },
+  {
+   "t": 4.02,
+   "type": "tock",
+   "gain": 0.35
+  },
+  {
+   "t": 5.34,
+   "type": "thud",
+   "gain": 0.45
+  },
+  {
+   "t": 5.363,
+   "type": "whoosh",
+   "gain": 0.45,
+   "ev": "cut"
+  },
+  {
+   "t": 6.083,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 9.863,
+   "type": "ding",
+   "gain": 0.35
+  },
+  {
+   "t": 10.453,
+   "type": "pop",
+   "gain": 0.45
+  },
+  {
+   "t": 11.883,
+   "type": "plop",
+   "gain": 0.3
+  },
+  {
+   "t": 12.61,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut"
+  },
+  {
+   "t": 13.98,
+   "type": "tap",
+   "gain": 0.4
+  },
+  {
+   "t": 15.05,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 15.94,
+   "type": "tock",
+   "gain": 0.35
+  },
+  {
+   "t": 18.334,
+   "type": "whoosh",
+   "gain": 0.45,
+   "ev": "cut"
+  },
+  {
+   "t": 19.814,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 20.994,
+   "type": "plop",
+   "gain": 0.4
+  },
+  {
+   "t": 22.774,
+   "type": "coin",
+   "gain": 0.45
+  },
+  {
+   "t": 23.155,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut"
+  },
+  {
+   "t": 23.274,
+   "type": "ding",
+   "gain": 0.4
+  },
+  {
+   "t": 26.195,
+   "type": "slam",
+   "gain": 0.45
+  },
+  {
+   "t": 29.255,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 30.545,
+   "type": "whoosh",
+   "gain": 0.45,
+   "ev": "cut"
+  },
+  {
+   "t": 31.095,
+   "type": "tap",
+   "gain": 0.4
+  },
+  {
+   "t": 32.045,
+   "type": "buzz",
+   "gain": 0.25
+  },
+  {
+   "t": 33.385,
+   "type": "buzz",
+   "gain": 0.25
+  },
+  {
+   "t": 35.765,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut"
+  },
+  {
+   "t": 38.665,
+   "type": "pop",
+   "gain": 0.4
+  },
+  {
+   "t": 39.165,
+   "type": "tap",
+   "gain": 0.35
+  },
+  {
+   "t": 40.705,
+   "type": "tock",
+   "gain": 0.3,
+   "ev": "cut"
+  },
+  {
+   "t": 43.125,
+   "type": "swipe",
+   "gain": 0.35
+  },
+  {
+   "t": 45.525,
+   "type": "pop",
+   "gain": 0.35
+  },
+  {
+   "t": 46.409,
+   "type": "tock",
+   "gain": 0.3
+  }
+ ]
+}

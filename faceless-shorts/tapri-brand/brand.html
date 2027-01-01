@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Tech ki Tapri brand</title>
+<style>
+@font-face { font-family: Baloo; src: url(fonts/Baloo2.ttf); font-weight: 400 800; }
+@font-face { font-family: JBM; src: url(fonts/JetBrainsMono.ttf); font-weight: 100 800; }
+html, body { margin: 0; background: #000; } canvas { display: block; }
+</style></head>
+<body><canvas id="c"></canvas>
+<script>
+// Tech ki Tapri: brand kit drawn in code. ?a=sheet | logo | frame | avatar   (&pose=, &mouth=)
+const P = {
+  roast: '#17110D', roast2: '#241A14', wood: '#5A3A26', wood2: '#3E2819',
+  kulhad: '#C8673A', kulhadD: '#9C4A26', chai: '#E8B07A', cream: '#F6E7CF',
+  green: '#8DBF6A', blue: '#5FA8D3', chilli: '#E2533B',
+  skin: '#B97A52', skinD: '#965E3C', skinL: '#D29468', hair: '#21160F',
+  hood: '#2F5D62', hoodD: '#234749', hoodL: '#3B7177',               // teal hoodie (not the reference's blue tee)
+};
+const TAU = Math.PI * 2, mix = (a, b, k) => { const A = a.match(/\w\w/g).map(h => parseInt(h, 16)), B = b.match(/\w\w/g).map(h => parseInt(h, 16)); return `rgb(${A.map((v, i) => Math.round(v + (B[i] - v) * k))})`; };
+function sm(g, pts) { const n = pts.length, mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; const m0 = mid(pts[n - 1], pts[0]); g.beginPath(); g.moveTo(...m0);
+  for (let i = 0; i < n; i++) { const p = pts[i], q = mid(p, pts[(i + 1) % n]); g.quadraticCurveTo(p[0], p[1], q[0], q[1]); } g.closePath(); }
+const fs = (g, pts, c) => { sm(g, pts); g.fillStyle = c; g.fill(); };
+function limb(g, ax, ay, bx, by, w1, w2, c) { const dx = bx - ax, dy = by - ay, l = Math.hypot(dx, dy) || 1, nx = -dy / l, ny = dx / l, ux = dx / l, uy = dy / l;
+  fs(g, [[ax - ux * w1 * .4, ay - uy * w1 * .4], [ax + nx * w1 * .6, ay + ny * w1 * .6], [bx + nx * w2 * .6, by + ny * w2 * .6], [bx + ux * w2 * .5, by + uy * w2 * .5], [bx - nx * w2 * .6, by - ny * w2 * .6], [ax - nx * w1 * .6, ay - ny * w1 * .6]], c); }
+const line = (g, pts, c, w) => { g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(...pts[0]); for (let i = 1; i < pts.length - 1; i++) { const q = [(pts[i][0] + pts[i + 1][0]) / 2, (pts[i][1] + pts[i + 1][1]) / 2]; g.quadraticCurveTo(pts[i][0], pts[i][1], ...q); } g.lineTo(...pts[pts.length - 1]); g.stroke(); };
+
+// ── props ──
+function chaiGlass(g, x, y, s, t = 0, steam = true) {          // cutting-chai glass, ribbed, half full
+  g.save(); g.translate(x, y); g.scale(s, s);
+  fs(g, [[-30, -70], [30, -70], [24, 0], [-24, 0]], 'rgba(246,231,207,0.35)');
+  fs(g, [[-27, -44], [27, -44], [23, -2], [-23, -2]], P.chai); fs(g, [[-27, -44], [27, -44], [26, -36], [-26, -36]], mix(P.chai, '#FFFFFF', .35));
+  g.strokeStyle = 'rgba(255,255,255,0.35)'; g.lineWidth = 2.5; for (let k = -2; k <= 2; k++) { g.beginPath(); g.moveTo(k * 10, -66); g.lineTo(k * 8.5, -4); g.stroke(); }
+  if (steam) for (let k = 0; k < 3; k++) { const ph = t * 1.4 + k * 2.1; line(g, [[-12 + k * 12, -78], [-20 + k * 12 + Math.sin(ph) * 6, -100], [-8 + k * 12 + Math.sin(ph + 1) * 6, -124], [-14 + k * 12, -146]], `rgba(246,231,207,${0.35 - k * 0.06})`, 4); }
+  g.restore();
+}
+function kulhad(g, x, y, s) {                                     // clay cup
+  g.save(); g.translate(x, y); g.scale(s, s);
+  fs(g, [[-62, -96], [62, -96], [48, -6], [30, 4], [-30, 4], [-48, -6]], P.kulhad);
+  fs(g, [[18, -96], [62, -96], [48, -6], [30, 4], [14, 2]], P.kulhadD);
+  g.fillStyle = mix(P.kulhad, '#000000', .35); g.beginPath(); g.ellipse(0, -96, 62, 14, 0, 0, TAU); g.fill();
+  g.fillStyle = P.chai; g.beginPath(); g.ellipse(0, -94, 54, 10, 0, 0, TAU); g.fill();
+  g.strokeStyle = mix(P.kulhad, '#FFFFFF', .25); g.lineWidth = 4; g.beginPath(); g.ellipse(0, -96, 62, 14, 0, Math.PI * 1.05, Math.PI * 1.95); g.stroke();
+  g.restore();
+}
+
+// ── the avatar: "Tapri bhaiya", waist-up presenter ──
+// pose: wave | point | chai | thumbs | shrug | explain ; mouth: 0 closed smile, 1 open, 2 'o', 3 grin ; eyes: open | happy | wide ; t = time
+function avatar(g, x, y, s, { pose = 'explain', mouth = 0, eyes = 'open', t = 0, look = 0 } = {}) {
+  g.save(); g.translate(x, y); g.scale(s, s);
+  const bob = Math.sin(t * 2) * 3; g.translate(0, bob);
+  // body: hoodie
+  const shY = -330;
+  fs(g, [[-230, 40], [-222, shY + 70], [-170, shY + 6], [-70, shY - 14], [70, shY - 14], [170, shY + 6], [222, shY + 70], [230, 40]], P.hood);
+  fs(g, [[40, shY - 10], [170, shY + 6], [222, shY + 70], [230, 40], [60, 40]], P.hoodD);
+  fs(g, [[-100, -70], [100, -70], [120, 40], [-120, 40]], P.hoodD);                           // pouch pocket
+  line(g, [[-100, -70], [100, -70]], P.hoodL, 5);
+  // hood folded behind the neck
+  fs(g, [[-120, shY - 4], [-80, shY - 50], [80, shY - 50], [120, shY - 4], [60, shY + 20], [-60, shY + 20]], P.hoodL);
+  // gamchha (red-white check towel) over the left shoulder: the chaiwala touch
+  g.save(); sm(g, [[-200, shY + 30], [-150, shY - 6], [-96, shY + 10], [-110, shY + 140], [-150, shY + 260], [-196, shY + 250]]); g.clip();
+  g.fillStyle = '#F2E9DA'; g.fillRect(-260, shY - 40, 200, 340); g.fillStyle = 'rgba(214,64,52,0.85)';
+  for (let k = 0; k < 12; k++) { g.fillRect(-260 + k * 22, shY - 40, 9, 340); g.fillRect(-260, shY - 40 + k * 26, 200, 9); }
+  g.restore();
+  // neck + headphones around it
+  limb(g, 0, shY - 70, 0, shY + 6, 70, 80, P.skinD);
+  g.strokeStyle = '#1B1B1E'; g.lineWidth = 14; g.beginPath(); g.ellipse(0, shY - 6, 92, 34, 0, 0.05 * Math.PI, 0.95 * Math.PI); g.stroke();
+  for (const sd of [-1, 1]) { fs(g, [[sd * 76, shY - 40], [sd * 112, shY - 32], [sd * 116, shY + 18], [sd * 80, shY + 22], [sd * 70, shY - 8]], '#26262B'); fs(g, [[sd * 84, shY - 26], [sd * 104, shY - 22], [sd * 106, shY + 8], [sd * 86, shY + 10]], P.kulhad); }
+  // tiny kulhad logo on the hoodie
+  kulhad(g, 120, shY + 150, 0.36);
+
+  // arms (sleeves + hands) per pose; returns where a held prop goes
+  const arm = (sd, a1, a2, hand) => {
+    const sx = sd * 178, sy = shY + 50, ex = sx + Math.sin(a1) * sd * 150, ey = sy + Math.cos(a1) * 150, hx = ex + Math.sin(a1 + a2) * sd * 135, hy = ey + Math.cos(a1 + a2) * 135;
+    limb(g, sx, sy, ex, ey, 86, 70, sd < 0 ? P.hood : P.hoodD); limb(g, ex, ey, hx, hy, 70, 60, sd < 0 ? P.hood : P.hoodD);
+    const cx = hx + Math.sin(a1 + a2) * sd * 10, cy = hy + Math.cos(a1 + a2) * 10;
+    g.fillStyle = P.hoodL; g.beginPath(); g.ellipse(cx, cy, 34, 30, 0, 0, TAU); g.fill();                      // cuff
+    const ang = Math.atan2(cy - ey, cx - ex); g.save(); g.translate(cx, cy); g.rotate(ang - Math.PI / 2); if (sd < 0) g.scale(-1, 1);
+    if (hand === 'point') { fs(g, [[-26, 6], [24, 6], [26, 46], [-24, 46]], P.skin); limb(g, 8, 10, 10, -48, 18, 16, P.skin); limb(g, -22, 18, -34, 0, 15, 13, P.skinD); }  // index finger up
+    else if (hand === 'thumb') { fs(g, [[-26, 6], [24, 6], [26, 50], [-24, 50]], P.skin); limb(g, 18, 22, 22, -30, 20, 17, P.skin); line(g, [[-20, 20], [12, 20]], P.skinD, 3); line(g, [[-20, 34], [12, 34]], P.skinD, 3); }
+    else if (hand === 'open') { fs(g, [[-28, 4], [28, 4], [32, 44], [-30, 44]], P.skin); [-21, -7, 7, 21].forEach((fx, i) => limb(g, fx, 36, fx * 1.15, 70 - Math.abs(i - 1.5) * 5, 14, 12, P.skin)); limb(g, 24, 16, 48, -2, 16, 13, P.skin); }
+    else fs(g, [[-28, 6], [28, 6], [30, 50], [-28, 50]], P.skin);                                                // fist / holding
+    g.restore();
+    return [cx + Math.sin(a1 + a2) * sd * 38, cy + Math.cos(a1 + a2) * 38];
+  };
+  const w = Math.sin(t * 9) * 0.25, g2 = Math.sin(t * 3) * 0.12;
+  if (pose === 'wave')    { arm(-1, 0.25, 0.2, 'fist'); arm(1, 2.3 + w, 0.55, 'open'); }
+  if (pose === 'point')   { arm(-1, 0.6, 1.5, 'fist'); arm(1, 2.6, 0.25, 'point'); }
+  if (pose === 'thumbs')  { arm(-1, 0.25, 0.2, 'fist'); arm(1, 0.9, 1.9, 'thumb'); }
+  if (pose === 'shrug')   { arm(-1, 1.2, 1.2, 'open'); arm(1, 1.2, 1.2, 'open'); }
+  if (pose === 'explain') { arm(-1, 0.75 + g2, 1.3, 'open'); arm(1, 0.85 - g2, 1.5, 'open'); }
+  if (pose === 'chai')    { arm(-1, 0.25, 0.2, 'fist'); const h = arm(1, 0.7, 2.0, 'fist'); chaiGlass(g, h[0] - 4, h[1] + 34, 1.15, t); }
+
+  // head
+  const hy = shY - 150;
+  g.save(); g.translate(0, hy); g.rotate(Math.sin(t * 1.3) * 0.03);
+  for (const sd of [-1, 1]) { fs(g, [[sd * 92, -20], [sd * 124, -24], [sd * 128, 22], [sd * 98, 34]], P.skinD); }                  // ears
+  fs(g, [[-104, -40], [-96, -110], [0, -142], [96, -110], [104, -40], [96, 40], [60, 100], [0, 118], [-60, 100], [-96, 40]], P.skin);   // face
+  g.save(); sm(g, [[-104, -40], [-96, -110], [0, -142], [96, -110], [104, -40], [96, 40], [60, 100], [0, 118], [-60, 100], [-96, 40]]); g.clip();
+  g.fillStyle = 'rgba(120,70,40,0.22)'; g.beginPath(); g.ellipse(120, 20, 70, 140, 0, 0, TAU); g.fill(); g.restore();
+  // hair: big wavy quiff, short sides
+  fs(g, [[-110, -26], [-118, -96], [-90, -146], [-40, -170], [30, -176], [92, -160], [124, -110], [114, -30], [104, -78], [80, -116], [30, -126], [-10, -112], [-50, -120], [-90, -92]], P.hair);
+  fs(g, [[-70, -140], [-40, -184], [10, -206], [70, -204], [118, -178], [132, -140], [96, -142], [50, -150], [0, -146], [-36, -128]], P.hair);   // quiff swept up and right
+  line(g, [[-20, -170], [30, -188], [86, -178]], '#3A281C', 6); line(g, [[-40, -150], [10, -164], [60, -160]], '#3A281C', 5);                 // strands
+  // eyebrows
+  const br = eyes === 'wide' ? -10 : 0;
+  for (const sd of [-1, 1]) fs(g, [[sd * 22, -56 + br], [sd * 50, -70 + br], [sd * 82, -62 + br], [sd * 80, -52 + br], [sd * 50, -58 + br], [sd * 24, -46 + br]], P.hair);
+  // eyes
+  for (const sd of [-1, 1]) {
+    const ex = sd * 48, ey = -20;
+    if (eyes === 'happy') { line(g, [[ex - 20, ey + 4], [ex, ey - 12], [ex + 20, ey + 4]], '#1A100B', 7); continue; }
+    const ry = eyes === 'wide' ? 24 : 20;
+    g.fillStyle = '#FFFDF7'; g.beginPath(); g.ellipse(ex, ey, 22, ry, 0, 0, TAU); g.fill();
+    g.fillStyle = '#4A2A16'; g.beginPath(); g.arc(ex + 4 + look * 6, ey + 2, 13, 0, TAU); g.fill();
+    g.fillStyle = '#120A06'; g.beginPath(); g.arc(ex + 4 + look * 6, ey + 2, 7, 0, TAU); g.fill();
+    g.fillStyle = '#FFFFFF'; g.beginPath(); g.arc(ex + 9 + look * 6, ey - 4, 4.5, 0, TAU); g.fill();
+    line(g, [[ex - 24, ey - 6], [ex, ey - ry - 2], [ex + 24, ey - 8]], '#1A100B', 5);
+  }
+  // nose
+  line(g, [[6, -4], [14, 30], [0, 36]], P.skinD, 6);
+  // mouth shapes (for talking)
+  const my = 66;
+  if (mouth === 0) line(g, [[-30, my - 4], [0, my + 10], [30, my - 4]], '#5A2015', 7);
+  else if (mouth === 1) { fs(g, [[-32, my - 8], [32, my - 8], [24, my + 22], [0, my + 30], [-24, my + 22]], '#5A1A14'); fs(g, [[-14, my + 16], [14, my + 16], [10, my + 26], [-10, my + 26]], '#D8605A'); fs(g, [[-28, my - 8], [28, my - 8], [26, my - 1], [-26, my - 1]], '#FFFDF7'); }
+  else if (mouth === 2) { g.fillStyle = '#5A1A14'; g.beginPath(); g.ellipse(0, my + 6, 15, 20, 0, 0, TAU); g.fill(); }
+  else { fs(g, [[-42, my - 10], [42, my - 10], [30, my + 22], [0, my + 30], [-30, my + 22]], '#5A1A14'); fs(g, [[-38, my - 10], [38, my - 10], [34, my + 2], [-34, my + 2]], '#FFFDF7'); }
+  g.restore();
+  g.restore();
+}
+
+// ── logo mark: kulhad with steam that turns into </> ──
+function logo(g, cx, cy, r, { bg = true } = {}) {
+  g.save(); g.translate(cx, cy);
+  if (bg) { const rg = g.createRadialGradient(0, -r * .2, r * .1, 0, 0, r); rg.addColorStop(0, '#2C2018'); rg.addColorStop(1, P.roast); g.fillStyle = rg; g.beginPath(); g.arc(0, 0, r, 0, TAU); g.fill();
+    g.strokeStyle = P.chai; g.lineWidth = r * 0.035; g.beginPath(); g.arc(0, 0, r * 0.93, 0, TAU); g.stroke(); }
+  kulhad(g, 0, r * 0.52, r / 200);
+  g.font = `700 ${r * 0.5}px JBM`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = P.cream;
+  g.fillText('</>', 0, -r * 0.34);
+  for (let k = -1; k <= 1; k++) line(g, [[k * r * .16, r * .02], [k * r * .16 - r * .05, -r * .06], [k * r * .16 + r * .03, -r * .12]], 'rgba(246,231,207,0.55)', r * .03);
+  g.restore();
+}
+function wordmark(g, x, y, size, align = 'left') {
+  g.save(); g.textAlign = 'left'; g.textBaseline = 'alphabetic'; g.font = `800 ${size}px Baloo`;
+  const parts = [['Tech ', P.cream], ['ki ', P.chai], ['Tapri', P.kulhad]];
+  const total = parts.reduce((n, [s]) => n + g.measureText(s).width, 0); let cx = align === 'center' ? x - total / 2 : x;
+  for (const [s, c] of parts) { g.fillStyle = c; g.fillText(s, cx, y); cx += g.measureText(s).width; }
+  g.font = `600 ${size * 0.42}px Baloo`; g.fillStyle = 'rgba(246,231,207,0.7)'; g.textAlign = align === 'center' ? 'center' : 'left';
+  g.fillText('टेक की टपरी · chai pe tech ki baat', align === 'center' ? x : x + 4, y + size * 0.62);
+  g.restore();
+}
+
+// ── the tapri set: night, string lights, counter with kettle ──
+function tapriSet(g, W, H, t = 0) {
+  const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#120D0A'); bg.addColorStop(0.6, P.roast); bg.addColorStop(1, '#0E0A08'); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+  // string lights across the top
+  g.strokeStyle = 'rgba(0,0,0,0.6)'; g.lineWidth = 3; g.beginPath(); for (let x = -20; x <= W + 20; x += 20) { const yy = 150 + 40 * Math.sin((x / W) * Math.PI); x === -20 ? g.moveTo(x, yy) : g.lineTo(x, yy); } g.stroke();
+  for (let k = 0; k < 11; k++) { const x = 40 + k * (W - 80) / 10, yy = 150 + 40 * Math.sin((x / W) * Math.PI) + 14, fl = 0.75 + 0.25 * Math.sin(t * 3 + k * 1.7), col = [P.chai, P.kulhad, P.green, P.blue][k % 4];
+    const rg = g.createRadialGradient(x, yy, 0, x, yy, 60); rg.addColorStop(0, col.replace(')', '').length ? hexA(col, 0.45 * fl) : col); rg.addColorStop(1, hexA(col, 0)); g.fillStyle = rg; g.fillRect(x - 60, yy - 60, 120, 120);
+    g.fillStyle = hexA(col, 0.95); g.beginPath(); g.ellipse(x, yy, 9, 13, 0, 0, TAU); g.fill(); }
+}
+function counter(g, W, H, t = 0) {
+  const top = H - 330;
+  g.fillStyle = P.wood; g.fillRect(0, top, W, 26); g.fillStyle = P.wood2; g.fillRect(0, top + 26, W, H - top);
+  g.strokeStyle = 'rgba(0,0,0,0.25)'; g.lineWidth = 3; for (let k = 1; k < 6; k++) { g.beginPath(); g.moveTo(0, top + 26 + k * 50); g.lineTo(W, top + 26 + k * 50); g.stroke(); }
+  // kettle on the counter, glasses lined up
+  g.save(); g.translate(W - 120, top); g.scale(0.72, 0.72); fs(g, [[-70, 0], [-60, -110], [60, -110], [70, 0]], '#A7A9AC'); fs(g, [[20, 0], [30, -110], [60, -110], [70, 0]], '#86888C');
+  g.strokeStyle = '#86888C'; g.lineWidth = 12; g.beginPath(); g.arc(0, -120, 40, Math.PI, 0); g.stroke(); fs(g, [[-62, -70], [-110, -110], [-118, -100], [-70, -50]], '#A7A9AC');
+  for (let k = 0; k < 3; k++) { const ph = t * 1.2 + k * 2; line(g, [[-112 + k * 6, -118], [-120 + Math.sin(ph) * 8, -150], [-108 + Math.sin(ph + 1) * 8, -182], [-116, -214]], `rgba(246,231,207,${0.3 - k * 0.07})`, 5); }
+  g.restore();
+  for (let k = 0; k < 4; k++) chaiGlass(g, 90 + k * 64, top, 0.9, t + k, false);
+}
+function hexA(h, a) { const A = h.match(/\w\w/g).map(x => parseInt(x, 16)); return `rgba(${A},${a})`; }
+
+// ── a UI card in brand style (chalkboard-meets-terminal) ──
+function card(g, x, y, w, h, title, lines, accent = P.chai) {
+  g.save(); g.fillStyle = 'rgba(28,36,30,0.96)'; g.beginPath(); g.roundRect(x, y, w, h, 26); g.fill();
+  g.strokeStyle = P.wood; g.lineWidth = 12; g.stroke();                                                       // wooden frame like a tapri menu board
+  g.fillStyle = accent; g.beginPath(); g.roundRect(x + 30, y + 26, 220, 46, 23); g.fill();
+  g.fillStyle = P.roast; g.font = '800 26px Baloo'; g.textBaseline = 'middle'; g.fillText(title, x + 52, y + 51);
+  g.font = '500 34px JBM'; g.textBaseline = 'alphabetic';
+  lines.forEach(([txt, col], i) => { g.fillStyle = col || P.cream; g.fillText(txt, x + 40, y + 132 + i * 54); });
+  g.restore();
+}
+
+// ── pages ──
+const q = new URLSearchParams(location.search), A = q.get('a') || 'sheet';
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+function size(w, h) { cv.width = w; cv.height = h; cv.style.width = w + 'px'; cv.style.height = h + 'px'; }
+(async () => {
+  await document.fonts.load('800 40px Baloo'); await document.fonts.load('600 40px Baloo', 'टेक'); await document.fonts.load('500 40px JBM');
+  if (A === 'logo') { size(1080, 1080); g.fillStyle = P.roast; g.fillRect(0, 0, 1080, 1080); logo(g, 540, 540, 520); }
+  if (A === 'avatar') { size(900, 1100); tapriSet(g, 900, 1100, 1); avatar(g, 450, 1100, 1.15, { pose: q.get('pose') || 'wave', mouth: +(q.get('mouth') || 3), eyes: q.get('eyes') || 'open', t: 0.4 }); }
+  if (A === 'sheet') {
+    size(2400, 1500); g.fillStyle = P.roast; g.fillRect(0, 0, 2400, 1500);
+    logo(g, 190, 180, 130); wordmark(g, 360, 200, 110);
+    const sw = [['roast', P.roast], ['kulhad', P.kulhad], ['chai', P.chai], ['cream', P.cream], ['cardamom', P.green], ['steel', P.blue], ['chilli', P.chilli], ['hoodie', P.hood]];
+    sw.forEach(([n, c], i) => { g.fillStyle = c; g.beginPath(); g.roundRect(1300 + i * 130, 110, 110, 110, 18); g.fill(); g.strokeStyle = 'rgba(246,231,207,.25)'; g.lineWidth = 2; g.stroke(); g.fillStyle = 'rgba(246,231,207,.8)'; g.font = '600 24px Baloo'; g.textAlign = 'center'; g.fillText(n, 1355 + i * 130, 255); g.textAlign = 'left'; });
+    const poses = [['wave', 3, 'happy'], ['explain', 1, 'open'], ['point', 1, 'wide'], ['chai', 0, 'open'], ['thumbs', 3, 'happy'], ['shrug', 2, 'wide']];
+    poses.forEach(([p, m, e], i) => { const x = 210 + i * 400; g.save(); g.beginPath(); g.roundRect(x - 190, 330, 380, 1080, 30); g.clip(); tapriSet(g, 2400, 1500, i); avatar(g, x - 20, 1330, 0.46, { pose: p, mouth: m, eyes: e, t: i * 0.7 }); g.restore();
+      g.fillStyle = P.cream; g.font = '700 34px Baloo'; g.textAlign = 'center'; g.fillText(p, x, 1460); g.textAlign = 'left'; });
+  }
+  if (A === 'frame') {
+    const W = 1080, H = 1920; size(W, H); const t = 1.2;
+    tapriSet(g, W, H, t);
+    g.fillStyle = 'rgba(246,231,207,.85)'; g.font = '600 30px JBM'; g.fillText('@techkitapri.exe', 48, 74);
+    for (let k = 0; k < 5; k++) { g.fillStyle = k < 2 ? P.chai : 'rgba(246,231,207,.2)'; g.beginPath(); g.roundRect(48 + k * 200, 96, 186, 8, 4); g.fill(); }
+    g.font = '800 28px Baloo'; const pw = g.measureText('● HOW IT WORKS').width + 40; g.fillStyle = P.kulhad; g.beginPath(); g.roundRect(48, 240, pw, 50, 25); g.fill(); g.fillStyle = P.cream; g.fillText('● HOW IT WORKS', 68, 274);
+    card(g, 70, 330, 940, 520, 'UPI FLOW', [['you → Pay', P.cream], ['  → your bank', P.cream], ['  → NPCI switch', P.chai], ['  → their bank', P.cream], ['  ← ✓ confirmed', P.green], ['time: ~2 sec', P.blue]]);
+    // karaoke caption
+    g.textAlign = 'center'; g.font = '800 64px Baloo'; const words = [['request', P.cream], ['जाती', P.cream], ['है', P.cream], ['NPCI', P.chai], ['पर', 'rgba(246,231,207,.45)']];
+    const total = words.reduce((n, [w2]) => n + g.measureText(w2 + ' ').width, 0); let cx = W / 2 - total / 2; g.textAlign = 'left';
+    g.shadowColor = 'rgba(0,0,0,.7)'; g.shadowBlur = 12; for (const [w2, c] of words) { g.fillStyle = c; g.fillText(w2, cx, 1000); cx += g.measureText(w2 + ' ').width; } g.shadowBlur = 0;
+    avatar(g, W / 2 - 30, H - 250, 0.86, { pose: 'explain', mouth: 1, eyes: 'open', t });
+    counter(g, W, H, t);
+    logo(g, W - 110, H - 110, 70);
+  }
+  if (A === 'pfp') {                                   // profile picture: logo fills the circle crop
+    const S = +(q.get('s') || 1080); size(S, S); g.fillStyle = P.roast; g.fillRect(0, 0, S, S); logo(g, S / 2, S / 2, S * 0.5);
+  }
+  if (A === 'wm') {                                    // YouTube watermark: transparent, logo only
+    size(600, 600); g.clearRect(0, 0, 600, 600); logo(g, 300, 300, 290);
+  }
+  if (A === 'banner') {                                // YouTube banner 2560x1440; everything important inside the 1546x423 safe area
+    const W = 2560, H = 1440; size(W, H); tapriSet(g, W, H, 0.7);
+    const sx = (W - 1546) / 2, sy = (H - 423) / 2;
+    g.save(); g.translate(0, 330); counter(g, W, H - 330, 0.7); g.restore();               // counter strip low in the frame (TV/desktop only)
+    avatar(g, 250, H - 20, 0.9, { pose: 'chai', mouth: 0, eyes: 'open', t: 0.4 });         // presenter outside the safe area (desktop/TV)
+    chaiGlass(g, W - 330, H - 300, 2.2, 0.8);
+    logo(g, sx + 200, H / 2, 185);
+    wordmark(g, sx + 430, H / 2 + 10, 150);
+    g.font = '700 46px Baloo'; g.fillStyle = P.chai; g.textAlign = 'left';
+    g.fillText('DSA · AI tools · how tech works · roz ek chai', sx + 438, H / 2 + 185);
+    if (q.get('guides')) { g.strokeStyle = '#0f0'; g.lineWidth = 4; g.strokeRect(sx, sy, 1546, 423); }
+  }
+  if (A === 'banner_ai') {                             // AI-illustrated background + logo image + code wordmark (crisp text)
+    const W = 2560, H = 1440; size(W, H);
+    const load = (src) => new Promise((ok, no) => { const im = new Image(); im.onload = () => ok(im); im.onerror = no; im.src = src; });
+    const bg = await load(q.get('bg') || 'ai-art/banner_b.jpg'), lg = await load(q.get('logo') || 'ai-art/logo_b.jpg');
+    g.drawImage(bg, 0, 0, W, H);
+    const sx = (W - 1546) / 2, sy = (H - 423) / 2, R = 190, lx = sx + 205, ly = H / 2;
+    const glow = g.createRadialGradient(W / 2, H / 2, 100, W / 2, H / 2, 900); glow.addColorStop(0, 'rgba(23,17,13,0.55)'); glow.addColorStop(1, 'rgba(23,17,13,0)'); g.fillStyle = glow; g.fillRect(0, 0, W, H);
+    g.save(); g.beginPath(); g.arc(lx, ly, R, 0, TAU); g.clip(); g.drawImage(lg, lx - R * 1.06, ly - R * 1.06, R * 2.12, R * 2.12); g.restore();
+    wordmark(g, sx + 430, H / 2 + 10, 150);
+    g.font = '700 46px Baloo'; g.fillStyle = P.chai; g.textAlign = 'left'; g.fillText('DSA · AI tools · how tech works · roz ek chai', sx + 438, H / 2 + 185);
+    if (q.get('guides')) { g.strokeStyle = '#0f0'; g.lineWidth = 4; g.strokeRect(sx, sy, 1546, 423); }
+  }
+  document.title = 'ready';
+})().catch((e) => { size(1400, 400); g.fillStyle = '#300'; g.fillRect(0, 0, 1400, 400); g.fillStyle = '#fff'; g.font = '22px monospace'; String(e.stack || e).split(String.fromCharCode(10)).slice(0, 8).forEach((l, k) => g.fillText(l, 20, 40 + k * 30)); });
+</script></body></html>

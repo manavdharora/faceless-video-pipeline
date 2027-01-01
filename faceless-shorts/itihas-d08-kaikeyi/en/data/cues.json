@@ -1,0 +1,183 @@
+{
+ "duration": 48.512,
+ "cues": [
+  {
+   "t": 0.05,
+   "type": "whoosh",
+   "prio": 1
+  },
+  {
+   "t": 2.6,
+   "type": "tock",
+   "prio": 1
+  },
+  {
+   "t": 3.36,
+   "type": "slam",
+   "prio": 2
+  },
+  {
+   "t": 5.14,
+   "type": "slam",
+   "prio": 2
+  },
+  {
+   "t": 6.82,
+   "type": "thud",
+   "prio": 1
+  },
+  {
+   "t": 8.06,
+   "type": "slam",
+   "prio": 1
+  },
+  {
+   "t": 10.749,
+   "type": "swell",
+   "prio": 1
+  },
+  {
+   "t": 11.379,
+   "type": "tock"
+  },
+  {
+   "t": 14.789,
+   "type": "thud",
+   "prio": 2
+  },
+  {
+   "t": 16.529,
+   "type": "riser",
+   "dur": 0.7
+  },
+  {
+   "t": 17.029,
+   "type": "pop"
+  },
+  {
+   "t": 19.22,
+   "type": "tock"
+  },
+  {
+   "t": 19.57,
+   "type": "thud",
+   "prio": 1
+  },
+  {
+   "t": 21.46,
+   "type": "slam",
+   "prio": 1
+  },
+  {
+   "t": 21.97,
+   "type": "whoosh",
+   "prio": 1
+  },
+  {
+   "t": 22.77,
+   "type": "tock"
+  },
+  {
+   "t": 24.56,
+   "type": "sparkle",
+   "prio": 1
+  },
+  {
+   "t": 26.886,
+   "type": "sparkle",
+   "prio": 1
+  },
+  {
+   "t": 27.686,
+   "type": "pop"
+  },
+  {
+   "t": 30.074,
+   "type": "thud",
+   "prio": 1
+  },
+  {
+   "t": 32.354,
+   "type": "swell",
+   "prio": 1
+  },
+  {
+   "t": 33.714,
+   "type": "tock"
+  },
+  {
+   "t": 34.064,
+   "type": "pop"
+  },
+  {
+   "t": 36.484,
+   "type": "slam",
+   "prio": 1
+  },
+  {
+   "t": 37.742,
+   "type": "whoosh",
+   "prio": 1
+  },
+  {
+   "t": 40.222,
+   "type": "pop"
+  },
+  {
+   "t": 44.986,
+   "type": "pop"
+  },
+  {
+   "t": 47.066,
+   "type": "tock"
+  }
+ ],
+ "budget_dropped": [
+  {
+   "t": 4.69,
+   "type": "whoosh",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 5.97,
+   "type": "slide",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 8.919,
+   "type": "whoosh",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 13.469,
+   "type": "whoosh",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 30.274,
+   "type": "whoosh",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 41.542,
+   "type": "riser",
+   "dur": 0.8,
+   "why": "over 1 riser per 30 s"
+  },
+  {
+   "t": 43.266,
+   "type": "slide",
+   "why": "over 2 whoosh-like per 30 s"
+  },
+  {
+   "t": 45.686,
+   "type": "pop",
+   "why": "same sound within 1.5 s of 44.99"
+  },
+  {
+   "t": 47.812,
+   "type": "slide",
+   "why": "over 2 whoosh-like per 30 s"
+  }
+ ]
+}

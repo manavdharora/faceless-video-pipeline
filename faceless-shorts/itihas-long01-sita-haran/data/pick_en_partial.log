@@ -1,0 +1,83 @@
+median pitch {'narrator': 97, 'ravan': 100}
+0 seg_00_t0.wav cer 0.0 pitch 0.929 3.84 s 
+1 seg_01_t1.wav cer 0.0 pitch 1.254 3.04 s 
+2 seg_02_t0.wav cer 0.0 pitch 0.44 3.68 s 
+3 seg_03_t1.wav cer 0.0 pitch 0.247 4.48 s 
+4 seg_04_t0.wav cer 0.0 pitch 0.674 8.64 s 
+5 seg_05_t0.wav cer 0.0 pitch 0.122 7.2 s 
+6 seg_06_t1.wav cer 0.04 pitch 0.219 14.08 s 
+7 seg_07_t0.wav cer 0.0 pitch 0.656 5.76 s 
+8 seg_08_t1.wav cer 0.0 pitch 0.741 4.32 s 
+9 seg_09_t0.wav cer 0.011 pitch 0.661 8.8 s 
+10 seg_10_t0.wav cer 0.017 pitch 1.019 6.88 s 
+11 seg_11_t0.wav cer 0.0 pitch 0.197 5.44 s 
+12 seg_12_t1.wav cer 0.0 pitch 0.097 8.96 s 
+13 seg_13_t0.wav cer 0.026 pitch 1.102 7.36 s 
+14 seg_14_t0.wav cer 0.013 pitch 0.267 6.88 s 
+15 seg_15_t1.wav cer 0.0 pitch 0.161 8.16 s 
+16 seg_16_t1.wav cer 0.029 pitch 0.277 6.4 s 
+17 seg_17_t0.wav cer 0.0 pitch 0.72 7.36 s 
+18 seg_18_t1.wav cer 0.0 pitch 0.258 8.64 s 
+19 seg_19_t0.wav cer 0.0 pitch 0.628 6.56 s 
+20 seg_20_t1.wav cer 0.0 pitch 0.164 3.2 s 
+21 seg_21_t0.wav cer 0.0 pitch 0.33 10.24 s 
+22 seg_22_t1.wav cer 0.0 pitch 0.56 5.12 s 
+23 seg_23_t1.wav cer 0.0 pitch 0.307 6.08 s 
+24 seg_24_t1.wav cer 0.0 pitch 0.131 5.44 s 
+25 seg_25_t0.wav cer 0.0 pitch 0.084 3.04 s 
+26 seg_26_t1.wav cer 0.045 pitch 0.478 9.12 s 
+27 seg_27_t1.wav cer 0.0 pitch 0.492 6.72 s 
+28 seg_28_t1.wav cer 0.0 pitch 0.081 4.16 s 
+29 seg_29_t0.wav cer 0.132 pitch 0.313 10.4 s 
+30 seg_30_t0.wav cer 0.0 pitch 0.496 6.24 s 
+31 seg_31_t0.wav cer 0.0 pitch 0.436 10.4 s 
+32 seg_32_t1.wav cer 0.012 pitch 0.216 14.88 s 
+33 seg_33_t1.wav cer 0.0 pitch 0.332 8.32 s 
+34 seg_34_t0.wav cer 0.0 pitch 0.528 4.48 s 
+35 seg_35_t1.wav cer 0.0 pitch 0.725 4.64 s 
+36 seg_36_t0.wav cer 0.0 pitch 0.768 7.04 s 
+37 seg_37_t1.wav cer 0.0 pitch 0.729 5.28 s 
+38 seg_38_t0.wav cer 0.0 pitch 0.949 4.16 s 
+39 seg_39_t1.wav cer 0.0 pitch 1.077 6.72 s 
+40 seg_40_t1.wav cer 0.0 pitch 0.349 9.92 s 
+41 seg_41_t0.wav cer 0.0 pitch 0.262 11.84 s 
+42 seg_42_t0.wav cer 0.02 pitch 0.223 4.64 s 
+43 seg_43_t0.wav cer 0.0 pitch 0.233 9.28 s 
+44 seg_44_t1.wav cer 0.0 pitch 0.127 5.76 s 
+45 seg_45_t0.wav cer 0.0 pitch 0.371 6.24 s 
+46 seg_46_t1.wav cer 0.0 pitch 0.257 4.48 s 
+47 seg_47_t1.wav cer 0.0 pitch 0.153 11.04 s 
+48 seg_48_t0.wav cer 0.0 pitch 0.384 7.2 s 
+49 seg_49_t1.wav cer 0.016 pitch 0.296 5.44 s 
+50 seg_50_t0.wav cer 0.008 pitch 0.295 10.08 s 
+51 seg_51_t0.wav cer 0.025 pitch 0.521 7.52 s 
+52 seg_52_t1.wav cer 0.0 pitch 0.272 8.64 s 
+53 seg_53_t0.wav cer 0.017 pitch 0.638 6.24 s 
+54 seg_54_t1.wav cer 0.0 pitch 0.543 3.2 s 
+55 seg_55_t1.wav cer 0.009 pitch 0.492 9.92 s 
+56 seg_56_t1.wav cer 0.0 pitch 0.647 8.64 s 
+57 seg_57_t1.wav cer 0.0 pitch 0.058 4.96 s 
+58 seg_58_t0.wav cer 0.009 pitch 0.312 10.4 s 
+59 seg_59_t0.wav cer 0.0 pitch 0.767 8.0 s 
+60 seg_60_t0.wav cer 0.0 pitch 0.591 5.28 s 
+61 seg_61_t0.wav cer 0.0 pitch 0.215 5.28 s 
+62 seg_62_t0.wav cer 0.0 pitch 0.349 4.96 s 
+63 seg_63_t0.wav cer 0.0 pitch 0.484 2.88 s 
+64 seg_64_t1.wav cer 0.03 pitch 0.919 6.08 s 
+65 seg_65_t0.wav cer 0.015 pitch 0.147 12.8 s 
+66 seg_66_t1.wav cer 0.0 pitch 0.474 8.8 s 
+67 seg_67_t1.wav cer 0.0 pitch 0.943 12.32 s 
+68 seg_68_t1.wav cer 0.0 pitch 0.502 4.8 s 
+69 seg_69_t0.wav cer 0.0 pitch 0.278 9.92 s 
+70 seg_70_t0.wav cer 0.0 pitch 0.974 7.36 s 
+71 seg_71_t0.wav cer 0.0 pitch 0.925 6.4 s 
+72 seg_72_t1.wav cer 0.0 pitch 0.296 4.16 s 
+73 seg_73_t1.wav cer 0.015 pitch 0.123 10.24 s 
+74 seg_74_t0.wav cer 0.0 pitch 0.244 4.32 s 
+75 no takes yet
+76 no takes yet
+77 no takes yet
+78 no takes yet
+79 no takes yet
+80 no takes yet
+en: mean CER 0.007, redo []

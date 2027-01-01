@@ -1,0 +1,50 @@
+{
+ "model": "gemini-4-hydrogen-high",
+ "mean": 4.71,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "Missing 'जब' before the 'तो' clause and missing 'उन्हें' make the transition sound slightly abrupt.",
+   "rewrite": "फिर जब श्रीराम आश्रम पहुँचते हैं, तो उन्हें अहिल्या धुएँ से घिरी आग की लौ जैसी दिखती हैं।"
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 4,
+   "problem": "English-like word order makes 'क़रीब पंद्रह सौ साल पहले' awkwardly modify the present-tense verb 'मिलता है'.",
+   "rewrite": "तो पत्थर आया कहाँ से? इसका सबसे पुराना ज़िक्र हमें कालिदास के रघुवंश में मिलता है, जो क़रीब पंद्रह सौ साल पुराना है।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

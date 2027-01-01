@@ -1,0 +1,77 @@
+{
+ "brand": "Itihas Untold",
+ "series": "Upanishad 1",
+ "lang": "hi",
+ "title": "UPSC का ये सवाल तुम्हारी जेब में है! सत्यमेव जयते कहाँ से आया? | उपनिषद #1 #shorts",
+ "header": "जेब में UPSC का सवाल",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "name": "Viraj - Rich, Confident and Expressive",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75
+ },
+ "sources": [
+  "Mundaka Upanishad 3.1.6 (wisdomlib doc145127): satyameva jayate nanritam.",
+  "Chandogya Upanishad 4.4 (wisdomlib doc1145267): Satyakama asks his mother his family; she does not know; he tells the teacher exactly that; teacher: fetch the fuel, I shall initiate thee, thou hast not flinched from the truth.",
+  "RBI, new series of coins 2011 (Id=1124): Lion Capitol with the legend inscribed below.",
+  "State Emblem adopted 26 January 1950: india.gov.in state-emblem page; MEA India at 75 document also names the Mundaka Upanishad (both seen through search, not opened).",
+  "UPSC Prelims 2014: motto taken from Katha / Chandogya / Aitareya / Mundaka (answer Mundaka): Vajiram, GKToday, PMF IAS, Dalvoy, via search.",
+  "Original calligraphed Constitution, List of Illustrations no. 2, page 3: 'Scene from Vedic Asram (Gurukul)' (en.wikisource.org, opened); Part II Citizenship opens with it (Bar and Bench, via search). It is not a picture of Satyakama: never say so."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "pace": "brisk",
+   "text": "UPSC का एक सवाल तुम्हारी जेब में पड़ा है! सिक्का निकालो, और शेरों के नीचे पढ़ो: सत्यमेव जयते।",
+   "say": "यूपीएससी का एक सवाल तुम्हारी जेब में पड़ा है! सिक्का निकालो, और शेरों के नीचे पढ़ो: सत्यमेव जयते।"
+  },
+  {
+   "key": "coin",
+   "pace": "normal",
+   "text": "सवाल ये था कि ये शब्द किस उपनिषद से आए हैं। जवाब है मुंडक उपनिषद। पर सिक्के पर ये मंत्र अधूरा है।"
+  },
+  {
+   "key": "half",
+   "pace": "normal",
+   "text": "आगे का शब्द है: नानृतम्। यानी जीत सच की ही होती है, झूठ की नहीं।"
+  },
+  {
+   "key": "boy",
+   "pace": "brisk",
+   "text": "पर सच बोलना कितना मुश्किल होता है, ये एक दूसरे उपनिषद की कहानी में दिखता है। सत्यकाम नाम का एक लड़का गुरु के पास पढ़ना चाहता था।"
+  },
+  {
+   "key": "mother",
+   "pace": "slow",
+   "text": "उसने माँ से पूछा कि हम किस कुल के हैं। माँ बोली: «मुझे नहीं पता, बेटा। मेरा नाम जबाला है। तुम ख़ुद को सत्यकाम जाबाल कहना।»"
+  },
+  {
+   "key": "test",
+   "pace": "brisk",
+   "text": "और गुरु ने पहला सवाल यही पूछा: «तुम किस कुल के हो?» वो चाहता, तो कोई भी बड़ा नाम बता देता।"
+  },
+  {
+   "key": "truth",
+   "pace": "slow",
+   "text": "पर उसने साफ़ कह दिया: «मुझे नहीं पता। मेरी माँ को भी नहीं पता।»"
+  },
+  {
+   "key": "accept",
+   "pace": "normal",
+   "text": "गुरु बोले: «जाओ, लकड़ी ले आओ। मैं तुम्हें पढ़ाऊँगा, क्योंकि तुम सच बोलने से डरे नहीं।»"
+  },
+  {
+   "key": "nation",
+   "pace": "brisk",
+   "text": "और हमारे संविधान की हाथ से लिखी असली कॉपी में, नागरिकता वाला हिस्सा एक गुरुकुल की तस्वीर से शुरू होता है। बिल्कुल वैसी ही जगह, जहाँ सत्यकाम पढ़ने गया था।"
+  },
+  {
+   "key": "cta",
+   "pace": "normal",
+   "text": "तुमने आख़िरी बार ऐसा सच कब बोला था, जिसमें नुकसान तुम्हारा ही था?"
+  }
+ ],
+ "hook": "UPSC का सवाल<br><b>तुम्हारी जेब में!</b>"
+}

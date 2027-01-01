@@ -1,0 +1,118 @@
+{
+ "title": "Bigg Boss ka dimaag + tech: 100 crore ghante kaise?",
+ "brand": "Tech ki Tapri",
+ "lang": "hi",
+ "pillar": "how tech works",
+ "captions_script": "latin-hinglish",
+ "voice": "VoxCPM2 voice D (design_3) + post chain",
+ "music": "audio/hype_mumbai.mp3",
+ "jingle": "",
+ "jingle_start": 5.4,
+ "music_start": 0.0,
+ "music_level": -13,
+ "tempo": 1.07,
+ "sources": [
+  "Bigg Boss S20: 1 billion hours of watch-time on JioHotstar in under 60 days; 3.5 billion votes (+71% vs S19), voters +48% (JioStar figures, Deadline exclusive 6 Nov 2026: https://deadline.com/2026/11/jiohotstar-big-boss-season-20-1-billion-hours-watch-time-1237215358/).",
+  "Format: Big Brother (Netherlands, John de Mol, 1999), owned by Banijay; India S1 on Sony TV 3 Nov 2006, COLORS from S2 (2008), Salman Khan host from S4 (2010) (Wikipedia; JioStar release: Salman has hosted 16 seasons).",
+  "Reiss & Wiltz 2004, Why People Watch Reality TV, Media Psychology 6(4): status (feeling more important than the people shown) was the main motive of reality-TV fans.",
+  "Krach et al. 2011 PLoS ONE (Your flaws are my pain) + Melchers et al. 2015 NeuroImage: vicarious embarrassment activates anterior cingulate and anterior insula, regions involved in feeling others' pain.",
+  "Rathje, Van Bavel & van der Linden 2021 PNAS: posts about the out-group were shared about twice as often (political posts; applied to fandoms as an analogy).",
+  "JioHotstar's own app: 'BBS20: 24 HRS Channel [Deferred] LIVE: This is a deferred stream' (hotstar.com 24-hrs-channel page).",
+  "India Today 2013 (BB7 behind the scenes): 80 cameras, 58 boundary + 12 boom mics, ~500 crew (on-screen card only, labelled 2013).",
+  "JioHotstar engineering blog: 5 billion emojis from 55.83M users in the 2019 World Cup via HTTP -> Go batching -> Kafka (500 ms flush) -> Spark 2 s aggregates -> PubSub. Used as an analogy for counting billions of taps; Bigg Boss vote internals are not public.",
+  "JioHotstar engineering blog (Oct 2024): scaled to 59 million concurrent streams; principle 'The video must play!'.",
+  "Song (outro): Bas Jhut – Seedhe Maut (Encore ABJ = Abhijay Negi, Calm = Siddhant Sharma), prod. Hurricane, from DL91 FM (Seedhe Maut, Hurricane & DL91 ERA), released 15 May 2025, ℗ 2025 DL91 ERA (official Topic upload rtMR_JEKGhw)."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "tag": "100 CRORE GHANTE",
+   "pose": "point",
+   "text": "साठ दिनों में सौ करोड़ घंटे और साढ़े तीन अरब वोट! आख़िर बिग बॉस ये सब करता कैसे है?",
+   "caps": "*60 dinon mein | *100 crore ghante | aur *saade teen arab vote! | Aakhir Bigg Boss | ye sab *karta kaise hai?"
+  },
+  {
+   "key": "history",
+   "tag": "1999 → 2006 → 2010",
+   "pose": "explain",
+   "text": "ये फ़ॉर्मैट नीदरलैंड्स के शो बिग ब्रदर का है, जो दो-हज़ार-छह में भारत आया और दो-हज़ार-दस में सलमान इससे जुड़े।",
+   "caps": "Ye format *Netherlands ke | show *Big Brother ka hai, | jo *2006 mein Bharat aaya | aur 2010 mein | *Salman isse jude."
+  },
+  {
+   "key": "status",
+   "tag": "RAAZ #1: STATUS",
+   "pose": "point",
+   "text": "पहला राज़ सुनो: रिसर्च बताती है कि रियलिटी टीवी का असली मज़ा इस अहसास में है कि हम इनसे बेहतर हैं।",
+   "caps": "*Pehla raaz suno: | research batati hai ki | reality TV ka asli maza | is ehsaas mein hai ki | *hum inse behtar hain."
+  },
+  {
+   "key": "cringe",
+   "tag": "RAAZ #2: CRINGE",
+   "pose": "shrug",
+   "text": "दूसरा राज़ सुनो: किसी की बेइज़्ज़ती होते देखकर हमारा दिमाग़ ठीक वैसे ही रिएक्ट करता है, जैसे किसी को चोट लगने पर!",
+   "caps": "*Doosra raaz suno: | kisi ki *beizzati hote dekhkar | hamara dimaag theek waise hi | react karta hai, | jaise kisi ko *chot lagne par!"
+  },
+  {
+   "key": "fanwar",
+   "tag": "RAAZ #3: FAN WAR",
+   "pose": "explain",
+   "text": "तीसरा राज़ सुनो: हमारी टीम वर्सेस उनकी टीम वाली पोस्ट्स लगभग दोगुनी ज़्यादा शेयर होती हैं।",
+   "caps": "*Teesra raaz suno: | *hamari team vs unki team | wali posts | lagbhag *double zyada | share hoti hain."
+  },
+  {
+   "key": "feed",
+   "tag": "24 HRS = DEFERRED",
+   "pose": "explain",
+   "text": "अब ज़रा टेक समझो: चौबीस घंटे वाला चैनल असल में डिफ़र्ड होता है, यानी थोड़ी देरी से चलता है, ताकि कट लगाया जा सके।",
+   "caps": "*Ab zara tech samjho: | *24 ghante wala channel | asal mein *deferred hota hai, | yaani thodi deri se chalta hai, | taaki *cut lagaya ja sake."
+  },
+  {
+   "key": "votes",
+   "tag": "BATCH → QUEUE → COUNT",
+   "pose": "point",
+   "text": "ये अरबों टैप्स ऐसे गिने जाते हैं: पहले बैच बनते हैं, फिर क्यू लगती है और तब जाकर काउंटिंग होती है। हॉटस्टार ने भी ऐसे ही पाँच अरब इमोजी गिने थे।",
+   "caps": "Ye *arabon taps | aise gine jaate hain: | pehle *batch bante hain, | phir queue lagti hai | aur tab jaakar counting hoti hai. | Hotstar ne bhi aise hi | *5 arab emoji gine the."
+  },
+  {
+   "key": "scale",
+   "tag": "THE VIDEO MUST PLAY",
+   "pose": "thumbs",
+   "text": "क्रिकेट में इन्होंने पाँच-करोड़-नब्बे-लाख दर्शकों को एक साथ संभाला, और नियम बस एक था: वीडियो चलना चाहिए!",
+   "caps": "Cricket mein inhone | *5.9-crore darshakon ko | ek saath sambhala, | aur niyam bas ek tha: | *video chalna chahiye!"
+  },
+  {
+   "key": "loop",
+   "tag": "THE LOOP",
+   "pose": "chai",
+   "text": "साइकोलॉजी भीड़ खींच लाती है और टेक उसे संभालता है।",
+   "caps": "*Psychology bheed kheench laati hai | aur *tech use sambhalta hai."
+  },
+  {
+   "key": "cta",
+   "tag": "COMMENT \"LOOP\"",
+   "pose": "wave",
+   "text": "क्या पूरा ब्रेकडाउन चाहिए? कमेंट में लूप लिखो, और बताओ, तुम किस टीम में हो?",
+   "caps": "*Kya poora breakdown chahiye? | Comment mein *LOOP likho, | aur batao, | tum *kis team mein ho?"
+  },
+  {
+   "key": "outro",
+   "tag": "CODING SOUNDTRACK",
+   "pose": "chai",
+   "text": "हरिकेन की बीट, एनकोर और काल्म का फ़्लो, सीधे मौत का ट्रैक बस झूठ, ये है आज का कोडिंग साउंडट्रैक! क्योंकि चौबीस घंटे की फ़ुटेज से बनता है एक घंटे का एपिसोड, और रियलिटी वही है जो एडिट के बाद बचती है, बाक़ी सब बस झूठ है!",
+   "caps": "*Hurricane ki beat, | Encore aur Calm ka flow, | *Seedhe Maut ka track Bas Jhut, | ye hai aaj ka *coding soundtrack! | Kyunki 24 ghante ki footage se | banta hai *1 ghante ka episode, | aur reality wahi hai jo *edit ke baad bachti hai, | baaki sab | *bas jhut hai!"
+  }
+ ],
+ "end_card": false,
+ "outro_song": {
+  "file": "audio/bas_jhut_clip.wav",
+  "drop": 19.0,
+  "lead": 0.1,
+  "under_db": -12,
+  "title": "BAS JHUT",
+  "artists": "SEEDHE MAUT · HURRICANE",
+  "cover": "media/bas_jhut_cover.jpg",
+  "credit": "Bas Jhut – Seedhe Maut (prod. Hurricane) · DL91 FM",
+  "source": "song 0-34 s from the official Topic upload rtMR_JEKGhw; beat hits at 19.00 s after a break"
+ },
+ "tail": 9.6
+}

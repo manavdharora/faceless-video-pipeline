@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.57,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Missing connector 'कि' before reported speech, creating unnatural comma pauses typical of translated English text.",
+   "rewrite": "विभीषण ने रावण से कहा कि सीता जी को लौटा दीजिए। इस पर रावण बोला, धिक्कार है तुझ पर, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'आकाश में उड़ जाते हैं' is an awkward literal translation of rising into the sky (better: 'आकाश की ओर उड़ जाते हैं'), and 'कड़वी बातें सुनाता है' is an unnatural colocation (better: 'खरी-खोटी सुनाता है').",
+   "rewrite": "वाल्मीकि रामायण में रावण सिर्फ़ खरी-खोटी सुनाता है, लात मारने का कहीं कोई ज़िक्र नहीं है। फिर विभीषण गदा उठाकर अपने चार साथियों के साथ आकाश की ओर उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Honorific pronoun mismatch ('उनके चरण' used for Ravan despite singular 'मारता है'), and repetitive phrasing ('आई कहाँ से... आई है') translated directly from English.",
+   "rewrite": "तो ये लात वाली बात आई कहाँ से? ये बात आती है सोलहवीं सदी के रामचरितमानस से। उसमें रावण सचमुच लात मारता है, और विभीषण फिर भी बार-बार उसके चरण छूते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Stiff and bookish phrasing ('प्रचलित वाल्मीकि रामायण' and 'अनुवादक ग्रिफ़िथ बताते हैं कि') sounds like written academic prose rather than spoken storytelling.",
+   "rewrite": "वैसे, अनुवादक ग्रिफ़िथ के मुताबिक वाल्मीकि रामायण के एक पुराने बांग्ला संस्करण में लात का ज़िक्र ज़रूर मिलता है। लेकिन मुख्य वाल्मीकि रामायण में विभीषण अपनी मर्ज़ी से लंका छोड़ते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 4,
+   "problem": "Missing the emphatic particle 'तो' ('बात तो ये है'), making the climax delivery sound slightly flat rather than engaging spoken narration.",
+   "rewrite": "और सबसे दिलचस्प बात तो ये है कि श्रीराम ने उन्हें युद्ध से पहले ही लंका का राजा बना दिया था।"
+  },
+  {
+   "i": 6,
+   "score": 4,
+   "problem": "'कमेंट में ज़रूर बताओ' uses an abrupt present imperative translated from English; native YouTube creators naturally use the softer future imperative 'बताना'.",
+   "rewrite": "तो तुम्हारे हिसाब से विभीषण ग़द्दार थे या धर्मात्मा? कमेंट में ज़रूर बताना।"
+  }
+ ]
+}

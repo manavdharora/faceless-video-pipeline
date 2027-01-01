@@ -1,0 +1,68 @@
+{
+ "model": "gemini-4-hydrogen",
+ "mean": 4.7,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "Slightly literal translation ('कीमत दिखती है' sounds like 'price is seen').",
+   "rewrite": "पर सच बोलने की असली क़ीमत एक दूसरे उपनिषद की कहानी में पता चलती है। सत्यकाम नाम का एक लड़का गुरु के पास पढ़ना चाहता था।"
+  },
+  {
+   "i": 4,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 4,
+   "problem": "Slightly translated phrasing ('सच से पीछे नहीं हटे' sounds stiff for a guru speaking).",
+   "rewrite": "गुरु बोले: «जाओ, लकड़ी ले आओ। मैं तुम्हें पढ़ाऊँगा, क्योंकि तुम सच बोलने से डरे नहीं।»"
+  },
+  {
+   "i": 8,
+   "score": 4,
+   "problem": "Bookish word 'प्रति' and slightly stiff 'ठीक वैसी ही जगह' fragment.",
+   "rewrite": "और हमारे संविधान की हाथ से लिखी असली कॉपी में, नागरिकता वाला हिस्सा एक गुरुकुल की तस्वीर से शुरू होता है। बिलकुल वैसी ही जगह, जहाँ सत्यकाम पढ़ने गया था।"
+  },
+  {
+   "i": 9,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

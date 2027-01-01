@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.85,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 4,
+   "problem": "Literal calque of English \"creates moments\" (\"मोमेंट्स बनाता है\") and unnatural preposition.",
+   "rewrite": "तो इसका राज़ है रील्स! ये शो ऐसे मोमेंट्स देता है, जिनकी क्लिप्स सीधे तुम्हारे फ़ोन तक पहुँच जाती हैं।"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Missing \"क्या\" in yes/no question, unnatural word order, and calqued phrasing for viewers.",
+   "rewrite": "क्या तुम्हें याद है, जब सलमान ने ट्रोल्स को जवाब देते हुए अपनी शर्ट उतार दी थी? उस हफ़्ते स्ट्रीमिंग व्यूअर्स एक-करोड़-अड़सठ-लाख से बढ़कर दो-करोड़-दस-लाख पहुँच गए!"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Translated metaphor (\"सबक मिलता है\") and calqued rhetorical question (\"ये चला क्यों\").",
+   "rewrite": "आख़िर ये फ़ॉर्मूला चला क्यों? स्टडीज़ के मुताबिक़ रियलिटी टीवी में लोगों को सबसे ज़्यादा मज़ा तब आता है, जब किसी को सबक सिखाया जाता है।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Unnatural calque (\"हमने गिना, तो\") and loose English clause chaining.",
+   "rewrite": "तो बाक़ी कसर रील्स ने पूरी कर दी! हमने देखा तो सोलह चैनलों पर सिर्फ़ इसी मोमेंट के इक्कीस वीडियो मिले, और उन पर करीब चालीस लाख व्यूज़ आ चुके थे!"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Clunky clause syntax (\"दर्द उठा तो फ़ैन्स डर गए\") inside a relative clause.",
+   "rewrite": "फिर आया वो प्रोमो, जिसमें सलमान के सीने में दर्द उठते ही फ़ैन्स डर गए थे, लेकिन एपिसोड में पता चला कि ये तो क़ाज़ी को सबक सिखाने के लिए एक प्रैंक था।"
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 8,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 9,
+   "score": 3,
+   "problem": "Unnatural word order in negative modal phrase (\"कभी नहीं रुकना चाहिए\").",
+   "rewrite": "और ये सब संभालता है हॉटस्टार का सर्वर, जो क्रिकेट में पाँच-करोड़-नब्बे-लाख स्ट्रीम्स झेल चुका है, और फंडा बस एक है: वीडियो कभी रुकना नहीं चाहिए!"
+  },
+  {
+   "i": 10,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 2,
+   "problem": "Telegraphic fragment copied from English lacking a finite verb in the opening clause.",
+   "rewrite": "हरिकेन की बीट पर एनकोर और काल्म का फ़्लो चल रहा है, यानी आज का कोडिंग साउंडट्रैक है सीधे मौत का बस झूठ! क्योंकि जैसा प्रोमो कटता है, वैसी ही रियलिटी दिखती है, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

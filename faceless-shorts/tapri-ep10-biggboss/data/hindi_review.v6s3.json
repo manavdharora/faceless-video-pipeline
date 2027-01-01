@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.08,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Clunky repetition of connectors (\"के... के\") and missing spoken rhetorical marker (\"आखिर\").",
+   "rewrite": "बिग बॉस बीस के सिर्फ़ बीस सेकंड के टीज़र पर ही करीब साढ़े-छह-करोड़ व्यूज़ आ गए! आखिर ये बीस साल पुराना शो आज भी इतना वायरल कैसे है?"
+  },
+  {
+   "i": 1,
+   "score": 2,
+   "problem": "Literal translation of \"makes moments\" (मोमेंट्स बनाता है) and stiff phrasing.",
+   "rewrite": "और इसका जवाब है रील्स! ये शो ऐसे मोमेंट्स निकालता है, जिनकी क्लिप्स सीधे तुम्हारे फ़ोन की स्क्रीन तक पहुँचती हैं।"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Calqued command (\"वो मोमेंट याद करो\") and awkward literal translation of viewership metrics (\"स्ट्रीमिंग पर देखने वाले... हो गए\").",
+   "rewrite": "याद है वो मोमेंट, जब ट्रोल्स को जवाब देते हुए सलमान ने अपनी शर्ट उतार दी थी? उस हफ़्ते स्ट्रीमिंग व्यूअर्स एक-करोड़-अड़सठ-लाख से सीधे दो-करोड़-दस-लाख पहुँच गए!"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Translated English phrasing (\"रिसर्च बताती है\") and stiff passive voice (\"सबक सिखाया जाता है\").",
+   "rewrite": "आखिर ये इतना चला क्यों? दरअसल रिसर्च कहती है कि रियलिटी टीवी में सबसे ज़्यादा मज़ा तब आता है, जब किसी को कायदे से सबक सिखाया जाए।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "Telegraphic punctuation structure and missing emphatic particle (\"तो\") for natural spoken flow.",
+   "rewrite": "बाक़ी काम तो रील्स ने ही कर दिया! हमने गिना तो सोलह चैनलों पर इस अकेले मोमेंट के इक्कीस वीडियो मिले, जिन पर करीब चालीस लाख व्यूज़ आए!"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Flat narrative pacing and slightly awkward clausal phrasing in the prank reveal.",
+   "rewrite": "फिर आया वो प्रोमो, जिसमें सलमान के सीने में दर्द उठते ही सारे फ़ैन्स घबरा गए, पर एपिसोड में पता चला कि ये तो क़ाज़ी को सबक सिखाने के लिए सिर्फ़ एक प्रैंक था!"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Telegraphic fragment copied from English with an abrupt clause transition.",
+   "rewrite": "इसे कहते हैं क्यूरियोसिटी गैप, जहाँ कोई अधूरी बात तुम्हारे दिमाग़ से निकलती ही नहीं! और ख़ुद सलमान ने भी माना कि प्रोमो ऐसे नहीं कटना चाहिए था।"
+  },
+  {
+   "i": 7,
+   "score": 2,
+   "problem": "Stiff passive voice (\"दिखाया गया\") and bookish explanatory conjunction (\"क्योंकि\") killing dramatic momentum.",
+   "rewrite": "और फिर वीकेंड के वार में सीधा वीडियो प्रूफ़ सामने लाया गया, आख़िर घर में लगे सौ से ज़्यादा कैमरे चौबीसों घंटे सब कुछ रिकॉर्ड जो करते हैं!"
+  },
+  {
+   "i": 8,
+   "score": 3,
+   "problem": "Awkward literal translation of metrics (\"दोगुने शेयर आते हैं\") instead of natural spoken Hindi.",
+   "rewrite": "सबूत आते ही दोनों टीमों के फ़ैन्स में घमासान छिड़ जाता है, ऐसी पोस्ट्स पर शेयर्स करीब दोगुने हो जाते हैं, और ये पूरी लड़ाई साढ़े तीन अरब वोटों पर जाकर थमती है!"
+  },
+  {
+   "i": 9,
+   "score": 4,
+   "problem": "Unnatural word order in negative modal clause (\"कभी नहीं रुकना चाहिए\").",
+   "rewrite": "और ये सब संभालता है हॉटस्टार का सर्वर, जो क्रिकेट में पाँच-करोड़-नब्बे-लाख स्ट्रीम्स झेल चुका है, और फंडा बस एक है: वीडियो कभी रुकना नहीं चाहिए!"
+  },
+  {
+   "i": 10,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 2,
+   "problem": "Calqued English sentence structure with prepositional opening and weak punchline delivery.",
+   "rewrite": "हरिकेन की बीट और एनकोर-काल्म के फ़्लो के साथ, आज का कोडिंग साउंडट्रैक है सीधे मौत का बस झूठ! क्योंकि जैसा प्रोमो कटता है, वैसी ही रियलिटी दिखती है, और बाक़ी सब तो बस झूठ है!"
+  }
+ ]
+}

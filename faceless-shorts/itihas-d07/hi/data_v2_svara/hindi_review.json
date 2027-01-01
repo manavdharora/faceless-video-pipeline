@@ -1,0 +1,50 @@
+{
+ "model": "gemini-4-hydrogen-high",
+ "mean": 4.57,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 4,
+   "problem": "Missing 'ही' after 'पहले से' weakens the emphasis on 'already' in spoken Hindi.",
+   "rewrite": "और लंका के युद्ध में वो पहले से ही श्रीराम की सेना में थे, पश्चिमी द्वार की रखवाली कर रहे थे।"
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "Unnecessary comma after 'लगने से' breaks flow, and bare 'लक्ष्मण गिरे' sounds slightly abrupt compared to 'गिर पड़े'.",
+   "rewrite": "जब रावण की शक्ति लगने से लक्ष्मण गिर पड़े, तो सुषेण ने हनुमान को चार औषधियाँ लाने भेजा। हनुमान उन्हें पहचान नहीं पाए, तो पूरा पर्वत ही उठा लाए।"
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "Comma after 'पीसकर' breaks the spoken cadence, and 'वो' in 'वो उठ खड़े हुए' is slightly ambiguous between Sushen and Lakshman.",
+   "rewrite": "फिर सुषेण ने वो जड़ी-बूटी पीसकर लक्ष्मण को सुंघाई, और लक्ष्मण उठ खड़े हुए।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

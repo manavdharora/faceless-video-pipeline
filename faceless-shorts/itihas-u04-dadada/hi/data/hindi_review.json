@@ -1,0 +1,56 @@
+{
+ "model": "gemini-4-hydrogen",
+ "mean": 4.5,
+ "min": 4,
+ "pass": true,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "Missing 'ये कि' in 'मज़े की बात, तीनों सही थे!' sounds abrupt and translated.",
+   "rewrite": "सिर्फ़ एक अक्षर—द! तीन लोगों ने सुना और तीनों ने अलग-अलग मतलब निकाला। मज़े की बात ये कि तीनों सही थे!"
+  },
+  {
+   "i": 1,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 2,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 3,
+   "score": 4,
+   "problem": "Telegraphic verb omission in 'उनसे भी वही:' sounds translated from English.",
+   "rewrite": "फिर इंसान आए। उनसे भी वही कहा: «द!» इंसान समझे: दान, यानी बाँटना सीखो। क्योंकि हम जोड़ते बहुत हैं, देते कम हैं।"
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "Telegraphic verb omission in 'उनसे भी वही:' sounds translated from English.",
+   "rewrite": "आख़िर में असुर आए। उनसे भी वही कहा: «द!» और असुर समझे: दया करो।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 7,
+   "score": 4,
+   "problem": "Telegraphic fragment 'तो एक सवाल।' sounds copied from English.",
+   "rewrite": "नया साल है, तो एक सवाल है। इस साल तुम्हारा 'द' कौन-सा है: दम, दान, या दया?"
+  }
+ ]
+}

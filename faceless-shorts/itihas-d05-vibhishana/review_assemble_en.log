@@ -1,0 +1,43 @@
+voice median pitch 97 Hz, ceiling +5.0 st = 130 Hz
+UTMOS scores for 28 takes
+median chunk speed 12.54 chars/s (fast > 13.79)
+0 {'take': 'en_L0_t0.wav', 'cer': 0.0, 'pitch': 1.528, 'p95_st': 6.7, 'sec': 6.95, 'fast': 0.0, 'pauses': np.float64(0.13), 'utmos': 4.334, 'score': np.float64(0.945)}
+0 {'take': 'en_L0_t1.wav', 'cer': 0.011, 'pitch': 1.627, 'p95_st': 7.2, 'sec': 7.73, 'fast': 0.0, 'pauses': np.float64(0.0), 'utmos': 4.352, 'score': np.float64(0.873)}
+0 {'take': 'en_L0_t2.wav', 'cer': 0.0, 'pitch': 0.971, 'p95_st': 5.7, 'sec': 7.69, 'fast': 0.0, 'pauses': np.float64(0.14), 'utmos': 4.057, 'score': np.float64(1.642)}
+0 {'take': 'en_L0_t3.wav', 'cer': 0.0, 'pitch': 0.916, 'p95_st': 5.7, 'sec': 8.27, 'fast': 0.0, 'pauses': np.float64(0.09), 'utmos': 3.971, 'score': np.float64(1.861)}
+  line 0: slowed chunks (start s, chars/s, tempo) [('line', np.float64(13.0), 1.05)]
+1 {'take': 'en_L1_t0.wav', 'cer': 0.013, 'pitch': 3.081, 'p95_st': 8.2, 'sec': 7.69, 'fast': 0.0, 'pauses': np.float64(0.04), 'utmos': 4.48, 'score': np.float64(0.876)}
+1 {'take': 'en_L1_t1.wav', 'cer': 0.0, 'pitch': 3.128, 'p95_st': 8.7, 'sec': 7.77, 'fast': 0.0, 'pauses': np.float64(0.18), 'utmos': 4.456, 'score': np.float64(1.004)}
+1 {'take': 'en_L1_t2.wav', 'cer': 0.026, 'pitch': 1.722, 'p95_st': 6.7, 'sec': 7.31, 'fast': 0.0, 'pauses': np.float64(0.23), 'utmos': 4.353, 'score': np.float64(1.039)}
+1 {'take': 'en_L1_t3.wav', 'cer': 0.026, 'pitch': 2.426, 'p95_st': 8.7, 'sec': 6.81, 'fast': 0.0, 'pauses': np.float64(0.09), 'utmos': 4.339, 'score': np.float64(1.186)}
+  line 1: slowed chunks (start s, chars/s, tempo) [('line', np.float64(11.5), 1.05)]
+2 {'take': 'en_L2_t0.wav', 'cer': 0.01, 'pitch': 0.969, 'p95_st': 5.7, 'sec': 8.39, 'fast': 0.0, 'pauses': np.float64(0.23), 'utmos': 4.315, 'score': np.float64(0.932)}
+2 {'take': 'en_L2_t1.wav', 'cer': 0.01, 'pitch': 0.987, 'p95_st': 5.9, 'sec': 9.75, 'fast': 0.0, 'pauses': np.float64(0.65), 'utmos': 4.459, 'score': np.float64(0.715)}
+2 {'take': 'en_L2_t2.wav', 'cer': 0.031, 'pitch': 0.378, 'p95_st': 4.4, 'sec': 8.07, 'fast': 0.0, 'pauses': np.float64(0.04), 'utmos': 4.461, 'score': np.float64(0.293)}
+2 {'take': 'en_L2_t3.wav', 'cer': 0.01, 'pitch': 0.501, 'p95_st': 5.0, 'sec': 11.47, 'fast': 0.0, 'pauses': np.float64(0.73), 'utmos': 4.494, 'score': np.float64(0.528)}
+  line 2: slowed chunks (start s, chars/s, tempo) [('line', np.float64(12.8), 1.05)]
+  line 2: long pauses trimmed by 0.09 s
+3 {'take': 'en_L3_t0.wav', 'cer': 0.067, 'pitch': 0.411, 'p95_st': 4.2, 'sec': 14.05, 'fast': 0.0, 'pauses': np.float64(0.63), 'utmos': 4.283, 'score': np.float64(1.203)}
+3 {'take': 'en_L3_t1.wav', 'cer': 0.052, 'pitch': 1.636, 'p95_st': 6.4, 'sec': 10.91, 'fast': 0.0, 'pauses': np.float64(0.29), 'utmos': 4.256, 'score': np.float64(1.39)}
+3 {'take': 'en_L3_t2.wav', 'cer': 0.052, 'pitch': 1.597, 'p95_st': 6.8, 'sec': 11.03, 'fast': 0.0, 'pauses': np.float64(0.44), 'utmos': 4.212, 'score': np.float64(1.587)}
+3 {'take': 'en_L3_t3.wav', 'cer': 0.052, 'pitch': 1.583, 'p95_st': 6.5, 'sec': 10.77, 'fast': 0.0, 'pauses': np.float64(0.45), 'utmos': 4.376, 'score': np.float64(1.097)}
+  line 3: long pauses trimmed by 0.41 s
+4 {'take': 'en_L4_t0.wav', 'cer': 0.009, 'pitch': 3.322, 'p95_st': 9.6, 'sec': 8.67, 'fast': 0.0, 'pauses': np.float64(0.31), 'utmos': 4.454, 'score': np.float64(1.142)}
+4 {'take': 'en_L4_t1.wav', 'cer': 0.009, 'pitch': 3.668, 'p95_st': 9.6, 'sec': 8.07, 'fast': 0.0, 'pauses': np.float64(0.1), 'utmos': 4.422, 'score': np.float64(1.219)}
+4 {'take': 'en_L4_t2.wav', 'cer': 0.009, 'pitch': 2.055, 'p95_st': 6.7, 'sec': 9.01, 'fast': 0.0, 'pauses': 0.0, 'utmos': 4.416, 'score': 0.784}
+4 {'take': 'en_L4_t3.wav', 'cer': 0.009, 'pitch': 0.821, 'p95_st': 5.4, 'sec': 10.43, 'fast': 0.0, 'pauses': np.float64(0.82), 'utmos': 4.48, 'score': np.float64(0.693)}
+  line 4: slowed chunks (start s, chars/s, tempo) [('line', np.float64(12.4), 1.05)]
+  line 4: long pauses trimmed by 0.68 s
+5 {'take': 'en_L5_t0.wav', 'cer': 0.0, 'pitch': 0.739, 'p95_st': 5.3, 'sec': 8.27, 'fast': 0.0, 'pauses': np.float64(0.23), 'utmos': 4.365, 'score': np.float64(0.705)}
+5 {'take': 'en_L5_t1.wav', 'cer': 0.0, 'pitch': 1.142, 'p95_st': 5.9, 'sec': 8.87, 'fast': 0.0, 'pauses': np.float64(0.27), 'utmos': 4.438, 'score': np.float64(0.607)}
+5 {'take': 'en_L5_t2.wav', 'cer': 0.0, 'pitch': 2.467, 'p95_st': 8.5, 'sec': 8.09, 'fast': 0.0, 'pauses': 0.0, 'utmos': 4.513, 'score': 0.617}
+5 {'take': 'en_L5_t3.wav', 'cer': 0.0, 'pitch': 1.553, 'p95_st': 6.4, 'sec': 8.11, 'fast': 0.0, 'pauses': np.float64(0.22), 'utmos': 4.441, 'score': np.float64(0.675)}
+  line 5: slowed chunks (start s, chars/s, tempo) [('line', np.float64(11.7), 1.05)]
+  line 5: long pauses trimmed by 0.21 s
+6 {'take': 'en_L6_t0.wav', 'cer': 0.018, 'pitch': 0.387, 'p95_st': 4.2, 'sec': 5.15, 'fast': 0.0, 'pauses': 0.0, 'utmos': 4.308, 'score': 0.709}
+6 {'take': 'en_L6_t1.wav', 'cer': 0.018, 'pitch': 1.156, 'p95_st': 6.1, 'sec': 5.21, 'fast': 0.0, 'pauses': np.float64(0.44), 'utmos': 4.304, 'score': np.float64(1.133)}
+6 {'take': 'en_L6_t2.wav', 'cer': 0.0, 'pitch': 0.589, 'p95_st': 3.2, 'sec': 6.49, 'fast': 0.0, 'pauses': np.float64(0.92), 'utmos': 3.991, 'score': np.float64(2.134)}
+6 {'take': 'en_L6_t3.wav', 'cer': 0.018, 'pitch': 6.337, 'p95_st': 15.6, 'sec': 4.61, 'fast': 0.0, 'pauses': np.float64(0.13), 'utmos': 4.172, 'score': np.float64(2.669)}
+  line 6: slowed chunks (start s, chars/s, tempo) [('line', np.float64(12.4), 1.05)]
+  line levels (dB vs median): [np.float64(-1.5), np.float64(0.0), np.float64(-1.1), np.float64(0.0), np.float64(1.6), np.float64(0.3), np.float64(-0.7)]
+narration 54.9 s, mean CER 0.019

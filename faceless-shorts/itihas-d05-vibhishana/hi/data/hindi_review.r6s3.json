@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.86,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 4,
+   "problem": "'ऐसी किसी लात का ज़िक्र' sounds like a literal translation of 'that kick'; spoken Hindi naturally uses 'लात मारने का ज़िक्र' or 'ऐसी किसी घटना का ज़िक्र'.",
+   "rewrite": "क्या रावण ने सच में भरी सभा में विभीषण को लात मारी थी? वाल्मीकि रामायण में तो लात मारने का ज़िक्र तक नहीं मिलता।"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Missing 'कि' after 'कहा' and stiff, English-style dialogue punctuation that disrupts the oral storytelling flow.",
+   "rewrite": "विभीषण ने रावण से कहा कि सीता जी को लौटा दीजिए। इस पर रावण बोला—धिक्कार है तुझ पर, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'आकाश में उड़ जाते हैं' is a literal translation of 'flies into the sky' (unnatural for divine warriors where 'आकाश मार्ग से निकल जाते हैं' is idiomatic), and 'फिर' is too abrupt.",
+   "rewrite": "वाल्मीकि रामायण में रावण सिर्फ़ कड़वी बातें सुनाता है, लात मारने का कहीं कोई ज़िक्र नहीं है। इसके बाद विभीषण गदा उठाकर अपने चार साथियों के साथ आकाश मार्ग से निकल जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Repetitive phrasing ('आई कहाँ से... आई है') and an ambiguous honorific mismatch ('उनके चरण' for Ravan right after the singular verb 'मारता है').",
+   "rewrite": "तो फिर ये लात वाली बात आई कहाँ से? ये प्रसंग आया सोलहवीं सदी के रामचरितमानस से। उसमें रावण सचमुच लात मारता है, फिर भी विभीषण बार-बार रावण के ही चरण छूते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "'लात का ज़िक्र' sounds translated; spoken Hindi naturally phrases the action as 'लात मारने का ज़िक्र'.",
+   "rewrite": "वैसे अनुवादक ग्रिफ़िथ बताते हैं कि वाल्मीकि रामायण के एक पुराने बांग्ला संस्करण में लात मारने का ज़िक्र मिलता है। लेकिन प्रचलित वाल्मीकि रामायण में विभीषण अपनी मर्ज़ी से लंका छोड़ते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

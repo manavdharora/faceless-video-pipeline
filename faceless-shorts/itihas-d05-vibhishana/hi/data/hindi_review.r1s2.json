@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.0,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 3,
+   "problem": "Unnatural literal translation of 'that kick is nowhere to be found' ('वो लात कहीं नहीं मिलती'); spoken Hindi refers to the event having no mention ('ज़िक्र').",
+   "rewrite": "क्या रावण ने सचमुच भरी सभा में विभीषण को लात मारी थी? वाल्मीकि रामायण में तो इस लात का कोई ज़िक्र ही नहीं मिलता।"
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Awkward translation of the English infinitive 'tells the court to return Sita'; 'सभा में कहा कि सीता को लौटा दो' clashes in address and needs 'लौटा दिया जाए'.",
+   "rewrite": "विभीषण ने सभा में कहा कि सीता को लौटा दिया जाए। तब रावण बोला, धिक्कार है तुझ पर, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 2,
+   "problem": "Telegraphic English calque ('सिर्फ़ कठोर शब्द लिखते हैं, कोई लात नहीं'); spoken storytelling requires a natural construction like 'कठोर वचनों का ज़िक्र करते हैं, किसी लात का नहीं'.",
+   "rewrite": "बस इतना ही। वाल्मीकि यहाँ सिर्फ़ कठोर वचनों का ज़िक्र करते हैं, किसी लात का नहीं। और विभीषण हाथ में गदा लिए, चार साथियों के साथ आसमान में उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 4,
+   "score": 2,
+   "problem": "Literal word-by-word calques from English: 'एक सच्ची बात और' for honest footnote, and 'बंगाल पाठ में भी लात है' for has the kick too.",
+   "rewrite": "एक बात और सुनो। अनुवादक ग्रिफ़िथ लिखते हैं कि वाल्मीकि के एक पुराने बंगाल संस्करण में भी लात का ज़िक्र है। पर जो पाठ ज़्यादातर लोग पढ़ते हैं, उसमें विभीषण निकाले नहीं गए, वो ख़ुद गए थे।"
+  },
+  {
+   "i": 5,
+   "score": 3,
+   "problem": "Missing spoken connector ('ये है कि') due to English colon syntax, and stiff reference to Ram without devotional honorific ('श्रीराम').",
+   "rewrite": "और सबसे चौंकाने वाली बात ये है कि श्रीराम ने उन्हें युद्ध से पहले ही लंका का राजा बना दिया था। ये पूरी कहानी हमारे नए वीडियो में है।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Misplaced emphatic particle ('कहानी ही' sounds like only a story instead of 'यही कहानी'), and awkward English word order in 'हाँ या ना, कमेंट में बताओ'.",
+   "rewrite": "क्या तुमने भी यही लात वाली कहानी सुनी थी? कमेंट में हाँ या ना लिखकर बताओ।"
+  }
+ ]
+}

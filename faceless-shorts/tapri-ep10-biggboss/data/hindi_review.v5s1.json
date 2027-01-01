@@ -1,0 +1,86 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.69,
+ "min": 2,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Literal calque 'राज़ है रील्स' from English and awkward preposition in 'फ़ोन पर पहुँच जाती हैं'.",
+   "rewrite": "तो इसका असली राज़ रील्स हैं! ये शो ऐसे मोमेंट्स बनाता है, जिनकी क्लिप्स सीधे तुम्हारे फ़ोन तक पहुँच जाती हैं।"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "Unnatural word order in question clause and awkward phrasing for viewer count.",
+   "rewrite": "याद है जब ट्रोल्स को जवाब देते हुए सलमान ने अपनी शर्ट उतारी थी? उस हफ़्ते स्ट्रीमिंग पर देखने वाले एक-करोड़-अड़सठ-लाख से बढ़कर सीधे दो-करोड़-दस-लाख पहुँच गए!"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Bookish translation of 'according to studies' and unnatural phrasing 'सबक मिलता है'.",
+   "rewrite": "आख़िर ये चला क्यों? रिसर्च बताती है कि रियलिटी टीवी में लोगों को सबसे ज़्यादा मज़ा तब आता है, जब किसी को सबक सिखाया जाता है।"
+  },
+  {
+   "i": 4,
+   "score": 4,
+   "problem": "Repetitive use of 'तो' and clumsy coordination copied from written English.",
+   "rewrite": "बाक़ी कसर रील्स ने पूरी कर दी! हमने जब गिना, तो सोलह चैनलों पर सिर्फ़ इसी मोमेंट के इक्कीस वीडियो मिले, जिन पर करीब चालीस लाख व्यूज़ आए!"
+  },
+  {
+   "i": 5,
+   "score": 4,
+   "problem": "Slightly clumsy structure in 'सबक सिखाने के लिए एक प्रैंक था'.",
+   "rewrite": "फिर आया वो प्रोमो, जिसमें सलमान के सीने में दर्द उठा तो फ़ैन्स डर गए, पर एपिसोड में पता चला कि ये तो क़ाज़ी को सबक सिखाने के लिए रचा गया एक प्रैंक था।"
+  },
+  {
+   "i": 6,
+   "score": 3,
+   "problem": "Unnatural calque 'प्रोमो ऐसे नहीं कटना चाहिए था' translated from English passive.",
+   "rewrite": "इसे कहते हैं क्यूरियोसिटी गैप: अधूरी बात तुम्हारे दिमाग़ से निकलती ही नहीं, और ख़ुद सलमान ने भी माना कि प्रोमो इस तरह नहीं काटा जाना चाहिए था।"
+  },
+  {
+   "i": 7,
+   "score": 2,
+   "problem": "Inanimate entity 'शो ने' used with agentive 'ने' (English calque), and distorted segment name.",
+   "rewrite": "और फिर वीकेंड का वार में शो वालों ने वीडियो प्रूफ़ ही चला दिया, आख़िर घर में सौ से ज़्यादा कैमरे चौबीसों घंटे सब कुछ रिकॉर्ड करते रहते हैं!"
+  },
+  {
+   "i": 8,
+   "score": 4,
+   "problem": "Slightly awkward phrasing in 'दोगुने शेयर आते हैं' instead of 'दोगुने शेयर्स मिलते हैं'.",
+   "rewrite": "सबूत आते ही दोनों टीमों के फ़ैन्स में घमासान छिड़ जाता है, ऐसी पोस्ट्स को करीब दोगुने शेयर्स मिलते हैं, और ये पूरी लड़ाई साढ़े तीन अरब वोटों पर जाकर ख़त्म होती है!"
+  },
+  {
+   "i": 9,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 10,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 11,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 12,
+   "score": 2,
+   "problem": "Telegraphic sentence fragment lacking a verb, and awkward calque 'प्रोमो कटता है'.",
+   "rewrite": "हरिकेन की बीट पर चल रहा है एनकोर और काल्म का फ़्लो, यानी आज का कोडिंग साउंडट्रैक है सीधे मौत का बस झूठ! क्योंकि जैसा प्रोमो काटा जाता है, वैसी ही रियलिटी दिखती है, बाक़ी सब बस झूठ है!"
+  }
+ ]
+}

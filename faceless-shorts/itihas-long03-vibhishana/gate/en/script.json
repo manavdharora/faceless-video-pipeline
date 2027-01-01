@@ -1,0 +1,380 @@
+{
+ "lang": "en",
+ "lines": [
+  {
+   "key": "hook_0",
+   "text": "In front of the whole court, Ravan kicked his own brother. Vibhishan fell, got up, and walked over to the enemy.",
+   "caps": "In front of the whole court, Ravan kicked his own brother. Vibhishan fell, got up, and walked over to the enemy."
+  },
+  {
+   "key": "hook_1",
+   "text": "That's the story most of us grew up with. And it's why you'll rarely meet a boy named Vibhishan.",
+   "caps": "That's the story most of us grew up with. And it's why you'll rarely meet a boy named Vibhishan."
+  },
+  {
+   "key": "hook_2",
+   "text": "But open Valmiki's Ramayana, and the kick isn't where you expect it.",
+   "caps": "But open Valmiki's Ramayana, and the kick isn't where you expect it."
+  },
+  {
+   "key": "hook_3",
+   "text": "Instead you'll find a king crowned before the war had even begun, a spear meant for Vibhishan that struck someone else, and a funeral he refused to perform.",
+   "caps": "Instead you'll find a king crowned before the war had even begun, a spear meant for Vibhishan that struck someone else, and a funeral he refused to perform."
+  },
+  {
+   "key": "hook_4",
+   "text": "Today we check five things everyone believes about Vibhishan, one verse at a time.",
+   "caps": "Today we check five things everyone believes about Vibhishan, one verse at a time."
+  },
+  {
+   "key": "hook_5",
+   "text": "And at the end, the one charge that still sticks.",
+   "caps": "And at the end, the one charge that still sticks."
+  },
+  {
+   "key": "check_one_the_kick_6",
+   "text": "Lanka's war council. Hanuman has burned the city, and Ram's army is gathering across the sea.",
+   "caps": "Lanka's war council. Hanuman has burned the city, and Ram's army is gathering across the sea."
+  },
+  {
+   "key": "check_one_the_kick_7",
+   "text": "One voice in the hall keeps saying the same thing. Give Sita back.",
+   "caps": "One voice in the hall keeps saying the same thing. Give Sita back."
+  },
+  {
+   "key": "check_one_the_kick_8",
+   "text": "He even paints the picture for them. Before those monkeys, big as mountain peaks, with teeth and claws for weapons, come rushing at Lanka, give Mythili back to Ram.",
+   "caps": "He even paints the picture for them. Before those monkeys, big as mountain peaks, with teeth and claws for weapons, come rushing at Lanka, give Mythili back to Ram."
+  },
+  {
+   "key": "check_one_the_kick_9",
+   "text": "That voice is Vibhishan, Ravan's youngest brother.",
+   "caps": "That voice is Vibhishan, Ravan's youngest brother."
+  },
+  {
+   "key": "check_one_the_kick_10",
+   "text": "Ravan's answer, in Valmiki, is words. Harsh ones.",
+   "caps": "Ravan's answer, in Valmiki, is words. Harsh ones."
+  },
+  {
+   "key": "check_one_the_kick_11",
+   "text": "A curse upon you. You disgrace our family.",
+   "caps": "A curse upon you. You disgrace our family."
+  },
+  {
+   "key": "check_one_the_kick_12",
+   "text": "And then Vibhishan rises into the sky, mace in hand, with four companions, and leaves.",
+   "caps": "And then Vibhishan rises into the sky, mace in hand, with four companions, and leaves."
+  },
+  {
+   "key": "check_one_the_kick_13",
+   "text": "So where does the kick come from? Mainly from Tulsidas. In the Ramcharitmanas, Ravan does kick him, and Vibhishan clasps his brother's feet again and again before he goes.",
+   "caps": "So where does the kick come from? Mainly from Tulsidas. In the Ramcharitmanas, Ravan does kick him, and Vibhishan clasps his brother's feet again and again before he goes."
+  },
+  {
+   "key": "check_one_the_kick_14",
+   "text": "One honest footnote: Ralph Griffith, who translated Valmiki in the eighteen-seventies, notes that one old regional version of the text, the Bengal recension, also has the kick.",
+   "caps": "One honest footnote: Ralph Griffith, who translated Valmiki in the eighteen-seventies, notes that one old regional version of the text, the Bengal recension, also has the kick."
+  },
+  {
+   "key": "check_one_the_kick_15",
+   "text": "So in the standard text most of India reads, the brother isn't kicked out. He chooses to leave.",
+   "caps": "So in the standard text most of India reads, the brother isn't kicked out. He chooses to leave."
+  },
+  {
+   "key": "check_one_the_kick_16",
+   "text": "Scorecard, check one: the kick. Not in the standard Valmiki. Tulsidas, yes.",
+   "caps": "Scorecard, check one: the kick. Not in the standard Valmiki. Tulsidas, yes."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_17",
+   "text": "Vibhishan stops in the sky above Ram's camp and calls down. I am Ravan's younger brother.",
+   "caps": "Vibhishan stops in the sky above Ram's camp and calls down. I am Ravan's younger brother."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_18",
+   "text": "I have come for refuge.",
+   "caps": "I have come for refuge."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_19",
+   "text": "The first to answer is Sugriv, king of the monkeys. This is Ravan's spy, he says.",
+   "caps": "The first to answer is Sugriv, king of the monkeys. This is Ravan's spy, he says."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_20",
+   "text": "Kill him, along with his ministers.",
+   "caps": "Kill him, along with his ministers."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_21",
+   "text": "Others in the council urge caution. Only Hanuman speaks for him. He has seen the wickedness in Ravan, Hanuman says, and the valour in you.",
+   "caps": "Others in the council urge caution. Only Hanuman speaks for him. He has seen the wickedness in Ravan, Hanuman says, and the valour in you."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_22",
+   "text": "His coming here makes sense.",
+   "caps": "His coming here makes sense."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_23",
+   "text": "Sugriv tries one more argument. If he can leave his own brother, whom won't he leave?",
+   "caps": "Sugriv tries one more argument. If he can leave his own brother, whom won't he leave?"
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_24",
+   "text": "Ram's reply is gentle, and a little pointed. Not all brothers are like Bharat.",
+   "caps": "Ram's reply is gentle, and a little pointed. Not all brothers are like Bharat."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_25",
+   "text": "And then the vow.",
+   "caps": "And then the vow."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_26",
+   "text": "Whoever comes to me even once, saying I am yours, I protect from every being.",
+   "caps": "Whoever comes to me even once, saying I am yours, I protect from every being."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_27",
+   "text": "Bring him here, Sugriv. Even if it were Ravan himself.",
+   "caps": "Bring him here, Sugriv. Even if it were Ravan himself."
+  },
+  {
+   "key": "check_two_a_spy,_kill_him_28",
+   "text": "Check two: the spy. Sugriv really did call him one. And Ram took him in anyway, with his eyes open.",
+   "caps": "Check two: the spy. Sugriv really did call him one. And Ram took him in anyway, with his eyes open."
+  },
+  {
+   "key": "check_three_king_before_the_war_29",
+   "text": "Here is the part the famous TV scene doesn't make you notice. When it happens.",
+   "caps": "Here is the part the famous TV scene doesn't make you notice. When it happens."
+  },
+  {
+   "key": "check_three_king_before_the_war_30",
+   "text": "Vibhishan comes down and falls at Ram's feet. He says he has given up Lanka, his friends, his wealth.",
+   "caps": "Vibhishan comes down and falls at Ram's feet. He says he has given up Lanka, his friends, his wealth."
+  },
+  {
+   "key": "check_three_king_before_the_war_31",
+   "text": "Ram promises to kill Ravan and make Vibhishan king. Then he asks Lakshman to bring water from the sea.",
+   "caps": "Ram promises to kill Ravan and make Vibhishan king. Then he asks Lakshman to bring water from the sea."
+  },
+  {
+   "key": "check_three_king_before_the_war_32",
+   "text": "And there, on the shore, among the monkey chiefs, Ram consecrates Vibhishan king of Lanka.",
+   "caps": "And there, on the shore, among the monkey chiefs, Ram consecrates Vibhishan king of Lanka."
+  },
+  {
+   "key": "check_three_king_before_the_war_33",
+   "text": "Not one arrow has been fired. The bridge hasn't even been built.",
+   "caps": "Not one arrow has been fired. The bridge hasn't even been built."
+  },
+  {
+   "key": "check_three_king_before_the_war_34",
+   "text": "Lanka still stands across the water, ruled by Ravan.",
+   "caps": "Lanka still stands across the water, ruled by Ravan."
+  },
+  {
+   "key": "check_three_king_before_the_war_35",
+   "text": "So the next time someone says Vibhishan switched sides for the throne, remember who made the first move.",
+   "caps": "So the next time someone says Vibhishan switched sides for the throne, remember who made the first move."
+  },
+  {
+   "key": "check_three_king_before_the_war_36",
+   "text": "The crown was offered before the war, by Ram.",
+   "caps": "The crown was offered before the war, by Ram."
+  },
+  {
+   "key": "check_three_king_before_the_war_37",
+   "text": "Check three: the crown came first, and it came from Ram.",
+   "caps": "Check three: the crown came first, and it came from Ram."
+  },
+  {
+   "key": "check_four_the_spear_38",
+   "text": "Now jump to the last days of the war.",
+   "caps": "Now jump to the last days of the war."
+  },
+  {
+   "key": "check_four_the_spear_39",
+   "text": "Vibhishan is fighting beside Ram's army, and with his mace he kills Ravan's horses.",
+   "caps": "Vibhishan is fighting beside Ram's army, and with his mace he kills Ravan's horses."
+  },
+  {
+   "key": "check_four_the_spear_40",
+   "text": "Ravan hurls a spear straight at him.",
+   "caps": "Ravan hurls a spear straight at him."
+  },
+  {
+   "key": "check_four_the_spear_41",
+   "text": "Lakshman's arrows save him.",
+   "caps": "Lakshman's arrows save him."
+  },
+  {
+   "key": "check_four_the_spear_42",
+   "text": "Ravan turns to Lakshman. Because you saved Vibhishan, he says, take this instead.",
+   "caps": "Ravan turns to Lakshman. Because you saved Vibhishan, he says, take this instead."
+  },
+  {
+   "key": "check_four_the_spear_43",
+   "text": "And he throws a second spear.",
+   "caps": "And he throws a second spear."
+  },
+  {
+   "key": "check_four_the_spear_44",
+   "text": "It strikes Lakshman, and he falls.",
+   "caps": "It strikes Lakshman, and he falls."
+  },
+  {
+   "key": "check_four_the_spear_45",
+   "text": "If you watched our Indrajit video, you know what comes next. This is the spear that sends Hanuman for his second mountain.",
+   "caps": "If you watched our Indrajit video, you know what comes next. This is the spear that sends Hanuman for his second mountain."
+  },
+  {
+   "key": "check_four_the_spear_46",
+   "text": "So the man everyone calls a traitor is the man Lakshman took a spear for.",
+   "caps": "So the man everyone calls a traitor is the man Lakshman took a spear for."
+  },
+  {
+   "key": "check_four_the_spear_47",
+   "text": "Check four: Ram's own brother bled for Ravan's brother.",
+   "caps": "Check four: Ram's own brother bled for Ravan's brother."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_48",
+   "text": "And then there's the line. Ghar ka bhedi, Lanka dhaaye. The insider who brings down Lanka.",
+   "caps": "And then there's the line. Ghar ka bhedi, Lanka dhaaye. The insider who brings down Lanka."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_49",
+   "text": "We couldn't find it in Valmiki. It isn't in Tulsidas either. It's a folk proverb.",
+   "caps": "We couldn't find it in Valmiki. It isn't in Tulsidas either. It's a folk proverb."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_50",
+   "text": "In fact, the two texts most people know by heart praise Vibhishan.",
+   "caps": "In fact, the two texts most people know by heart praise Vibhishan."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_51",
+   "text": "In the Manas, even after the kick, his parting words are a surrender, not a betrayal.",
+   "caps": "In the Manas, even after the kick, his parting words are a surrender, not a betrayal."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_52",
+   "text": "Ram is true to his resolve, he tells Ravan, and your court is in the grip of time.",
+   "caps": "Ram is true to his resolve, he tells Ravan, and your court is in the grip of time."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_53",
+   "text": "I go to Ram for refuge now. Don't blame me.",
+   "caps": "I go to Ram for refuge now. Don't blame me."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_54",
+   "text": "So who painted him as the traitor? One poet, with a date.",
+   "caps": "So who painted him as the traitor? One poet, with a date."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_55",
+   "text": "In 1861, Michael Madhusudan Dutt wrote the Meghnad Badh Kavya in Bengali, told from Lanka's side.",
+   "caps": "In 1861, Michael Madhusudan Dutt wrote the Meghnad Badh Kavya in Bengali, told from Lanka's side."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_56",
+   "text": "There, Vibhishan leads Lakshman into the temple where an unarmed Meghnad is killed, and Meghnad's speech to his uncle is the voice of betrayal.",
+   "caps": "There, Vibhishan leads Lakshman into the temple where an unarmed Meghnad is killed, and Meghnad's speech to his uncle is the voice of betrayal."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_57",
+   "text": "Other tellings soften him even more. In Kamban's Tamil Ramayana, Kumbhakarna, the brother who stays loyal to Ravan, asks Ram to keep Vibhishan safe.",
+   "caps": "Other tellings soften him even more. In Kamban's Tamil Ramayana, Kumbhakarna, the brother who stays loyal to Ravan, asks Ram to keep Vibhishan safe."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_58",
+   "text": "And in Thailand's Ramakien, he's a court astrologer, banished for reading the king's dream truthfully.",
+   "caps": "And in Thailand's Ramakien, he's a court astrologer, banished for reading the king's dream truthfully."
+  },
+  {
+   "key": "check_five_ghar_ka_bhedi_59",
+   "text": "Check five: the proverb is folk, and the picture of him as a traitor comes from a nineteenth-century poem.",
+   "caps": "Check five: the proverb is folk, and the picture of him as a traitor comes from a nineteenth-century poem."
+  },
+  {
+   "key": "the_charge_that_sticks_60",
+   "text": "So is Vibhishan cleared? Not completely. There's one charge left, and it's a fair one.",
+   "caps": "So is Vibhishan cleared? Not completely. There's one charge left, and it's a fair one."
+  },
+  {
+   "key": "the_charge_that_sticks_61",
+   "text": "Leaving is one thing. Leaking is another.",
+   "caps": "Leaving is one thing. Leaking is another."
+  },
+  {
+   "key": "the_charge_that_sticks_62",
+   "text": "His ministers slip into Lanka and come back with its defences.",
+   "caps": "His ministers slip into Lanka and come back with its defences."
+  },
+  {
+   "key": "the_charge_that_sticks_63",
+   "text": "And it's Vibhishan who tells Ram's side about Nikumbhila, the one place where Indrajit can be beaten.",
+   "caps": "And it's Vibhishan who tells Ram's side about Nikumbhila, the one place where Indrajit can be beaten."
+  },
+  {
+   "key": "the_charge_that_sticks_64",
+   "text": "That's not just walking out. That's using what he knew from inside the family.",
+   "caps": "That's not just walking out. That's using what he knew from inside the family."
+  },
+  {
+   "key": "the_charge_that_sticks_65",
+   "text": "Remember Sugriv on the first night? If he can leave his own brother, whom won't he leave?",
+   "caps": "Remember Sugriv on the first night? If he can leave his own brother, whom won't he leave?"
+  },
+  {
+   "key": "the_charge_that_sticks_66",
+   "text": "On this one point, Sugriv wasn't entirely wrong.",
+   "caps": "On this one point, Sugriv wasn't entirely wrong."
+  },
+  {
+   "key": "the_charge_that_sticks_67",
+   "text": "But weigh it against the rest. He warned Ravan in open court before a single soldier died.",
+   "caps": "But weigh it against the rest. He warned Ravan in open court before a single soldier died."
+  },
+  {
+   "key": "the_charge_that_sticks_68",
+   "text": "He was cursed for it, not paid for it. And the crown came to him before the war.",
+   "caps": "He was cursed for it, not paid for it. And the crown came to him before the war."
+  },
+  {
+   "key": "the_charge_that_sticks_69",
+   "text": "And one more scene. When Ravan finally falls, Vibhishan grieves for him.",
+   "caps": "And one more scene. When Ravan finally falls, Vibhishan grieves for him."
+  },
+  {
+   "key": "the_charge_that_sticks_70",
+   "text": "But he won't perform his funeral. He was cruel, Vibhishan says, my enemy in the guise of a brother.",
+   "caps": "But he won't perform his funeral. He was cruel, Vibhishan says, my enemy in the guise of a brother."
+  },
+  {
+   "key": "the_charge_that_sticks_71",
+   "text": "It's Ram who answers. Hostilities end with death. He is your brother. Perform his rites.",
+   "caps": "It's Ram who answers. Hostilities end with death. He is your brother. Perform his rites."
+  },
+  {
+   "key": "the_charge_that_sticks_72",
+   "text": "So the man who walked out on Ravan had to be told by Ravan's enemy to forgive him.",
+   "caps": "So the man who walked out on Ravan had to be told by Ravan's enemy to forgive him."
+  },
+  {
+   "key": "the_charge_that_sticks_73",
+   "text": "Traitor? Or the only one in Lanka who told the truth?",
+   "caps": "Traitor? Or the only one in Lanka who told the truth?"
+  },
+  {
+   "key": "the_charge_that_sticks_74",
+   "text": "Tell us in the comments. And if you think we missed a verse, send it. We'll check it.",
+   "caps": "Tell us in the comments. And if you think we missed a verse, send it. We'll check it."
+  }
+ ]
+}

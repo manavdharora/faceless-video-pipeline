@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.86,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Missing 'कि' after reporting verbs creates stiff English-style quotes; word order in 'धिक्कार है तुझ पर' is awkward.",
+   "rewrite": "विभीषण ने रावण से कहा कि सीता जी को लौटा दीजिए। इस पर रावण बोला, तुझ पर धिक्कार है, तू तो कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'कोई लात नहीं मारता' is an English calque, and 'आकाश मार्ग से निकल पड़ते हैं' is bookish and unnatural for flying away.",
+   "rewrite": "वाल्मीकि रामायण में रावण सिर्फ़ कड़वी बातें कहता है, लात बिल्कुल नहीं मारता। फिर विभीषण गदा उठाते हैं और अपने चार साथियों के साथ आकाश में उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "'ये आई' is an unnatural telegraphic fragment from English, and scriptures like Ramcharitmanas are 'रचे गए' rather than 'लिखे गए'.",
+   "rewrite": "तो फिर ये लात वाली बात आई कहाँ से? ये बात आती है सोलहवीं सदी में रचे गए रामचरितमानस से। उसमें रावण सचमुच लात मारता है और विभीषण तब भी बार-बार उसके चरण पकड़ते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "'बंगाली संस्करण' should be 'बांग्ला संस्करण', and 'आम तौर पर पढ़ी जाने वाली रामायण' is an awkward calque of 'standard Ramayana'.",
+   "rewrite": "वैसे, अनुवादक ग्रिफ़िथ बताते हैं कि वाल्मीकि रामायण के एक पुराने बांग्ला संस्करण में लात मारने का ज़िक्र मिलता है। लेकिन आमतौर पर प्रचलित रामायण में विभीषण अपनी मर्ज़ी से ही जाते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

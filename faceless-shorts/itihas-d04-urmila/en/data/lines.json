@@ -1,0 +1,296 @@
+{
+ "duration": 51.857,
+ "voice": "VoxCPM2 narrator_en (Itihas) + post chain",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Lakshman never slept for fourteen years? In Valmiki, Ram has to wake him up.",
+   "start": 0.1,
+   "end": 4.861
+  },
+  {
+   "i": 1,
+   "text": "Yes, on the first night of exile he stays awake by the Tamasa. And at the Ganga, he refuses to sleep while Ram lies on the ground.",
+   "start": 5.041,
+   "end": 13.311
+  },
+  {
+   "i": 2,
+   "text": "But five chapters later, Valmiki writes: Ram gently woke Lakshman, who was asleep.",
+   "start": 13.491,
+   "end": 19.623
+  },
+  {
+   "i": 3,
+   "text": "An eighteenth-century commentary stops at this exact verse. The belief that Lakshman never slept, it says, is laid to rest right here.",
+   "start": 19.803,
+   "end": 27.826
+  },
+  {
+   "i": 4,
+   "text": "So where does Urmila's fourteen-year sleep come from? Telugu women's songs, about Nidra Devi, the goddess of sleep.",
+   "start": 28.006,
+   "end": 35.407
+  },
+  {
+   "i": 5,
+   "text": "And the rule that only a sleepless man could kill Indrajit? That's a Purana. Valmiki's condition is simpler: reach him before his fire rite is done. That fight is in our new video.",
+   "start": 35.587,
+   "end": 46.473
+  },
+  {
+   "i": 6,
+   "text": "Did you grow up with the Urmila story? Yes or no?",
+   "start": 46.653,
+   "end": 49.477
+  }
+ ],
+ "picks": [
+  {
+   "take": "en_L0_t0.wav",
+   "cer": 0.133,
+   "pitch": 0.221,
+   "p95_st": 3.7,
+   "sec": 5.44,
+   "fast": 0.035,
+   "pauses": 0.44,
+   "utmos": null,
+   "score": 0.918,
+   "slowed": [
+    [
+     0.02,
+     15.2,
+     0.911
+    ],
+    [
+     1.64,
+     7.5,
+     1.05
+    ],
+    [
+     3.2,
+     11.8,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.35
+  },
+  {
+   "take": "en_L1_t0.wav",
+   "cer": 0.0,
+   "pitch": 0.642,
+   "p95_st": 5.0,
+   "sec": 9.76,
+   "fast": 0.0,
+   "pauses": 0.2,
+   "utmos": null,
+   "score": 0.742,
+   "ceiling_fixed": 0.031,
+   "slowed": [
+    [
+     0.01,
+     4.8,
+     1.05
+    ],
+    [
+     0.9,
+     13.4,
+     1.05
+    ],
+    [
+     3.54,
+     11.3,
+     1.142
+    ],
+    [
+     5.16,
+     13.0,
+     1.05
+    ],
+    [
+     6.18,
+     10.4,
+     1.239
+    ],
+    [
+     7.71,
+     13.3,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.13
+  },
+  {
+   "take": "en_L2_t0.wav",
+   "cer": 0.0,
+   "pitch": 0.325,
+   "p95_st": 4.7,
+   "sec": 7.04,
+   "fast": 0.0,
+   "pauses": 0.04,
+   "utmos": null,
+   "score": 0.345,
+   "ceiling_fixed": 0.022,
+   "slowed": [
+    [
+     0.04,
+     13.7,
+     1.05
+    ],
+    [
+     1.81,
+     11.6,
+     1.115
+    ],
+    [
+     3.42,
+     10.2,
+     1.239
+    ],
+    [
+     5.03,
+     12.1,
+     1.05
+    ],
+    [
+     5.99,
+     13.0,
+     1.05
+    ]
+   ]
+  },
+  {
+   "take": "en_L3_t2.wav",
+   "cer": 0.074,
+   "pitch": 1.27,
+   "p95_st": 6.3,
+   "sec": 9.6,
+   "fast": 0.0,
+   "pauses": 0.28,
+   "utmos": null,
+   "score": 1.558,
+   "ceiling_fixed": 0.058,
+   "slowed": [
+    [
+     0.03,
+     11.2,
+     1.153
+    ],
+    [
+     4.66,
+     13.5,
+     1.05
+    ],
+    [
+     7.64,
+     13.0,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.14
+  },
+  {
+   "take": "en_L4_t0.wav",
+   "cer": 0.088,
+   "pitch": 0.164,
+   "p95_st": 2.4,
+   "sec": 8.96,
+   "fast": 0.018,
+   "pauses": 0.37,
+   "utmos": null,
+   "score": 0.632,
+   "slowed": [
+    [
+     0.04,
+     12.0,
+     1.05
+    ],
+    [
+     1.82,
+     10.7,
+     1.211
+    ],
+    [
+     4.23,
+     11.1,
+     1.165
+    ],
+    [
+     6.14,
+     7.3,
+     1.239
+    ],
+    [
+     7.7,
+     15.5,
+     0.898
+    ]
+   ],
+   "pause_cut_s": 0.18
+  },
+  {
+   "take": "en_L5_t2.wav",
+   "cer": 0.014,
+   "pitch": 1.209,
+   "p95_st": 5.9,
+   "sec": 12.96,
+   "fast": 0.0,
+   "pauses": 0.32,
+   "utmos": null,
+   "score": 1.397,
+   "ceiling_fixed": 0.069,
+   "slowed": [
+    [
+     0.01,
+     13.2,
+     1.05
+    ],
+    [
+     4.29,
+     7.8,
+     1.239
+    ],
+    [
+     5.83,
+     13.8,
+     1.05
+    ],
+    [
+     8.11,
+     11.6,
+     1.113
+    ],
+    [
+     11.31,
+     13.7,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.17
+  },
+  {
+   "take": "en_L6_t2.wav",
+   "cer": 0.0,
+   "pitch": 0.163,
+   "p95_st": 3.7,
+   "sec": 3.04,
+   "fast": 0.162,
+   "pauses": 0.11,
+   "utmos": null,
+   "score": 1.191,
+   "slowed": [
+    [
+     0.03,
+     16.8,
+     0.861
+    ],
+    [
+     2.38,
+     6.5,
+     1.05
+    ]
+   ],
+   "pause_cut_s": 0.1
+  }
+ ]
+}

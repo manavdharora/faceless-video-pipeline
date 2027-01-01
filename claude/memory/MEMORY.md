@@ -1,0 +1,13 @@
+- [Gemini via Antigravity CLI](gemini-via-antigravity-cli.md) — tools/gemini.ps1 calls Gemini 3.8 Flash on the user's AI Pro sign-in; no video; captions route for YouTube
+- [Tech ki Tapri](tech-ki-tapri.md) — second brand (2026-11-12): Hinglish tech Shorts, own avatar, mixed topics; Hinglish voice bake-off on Kaggle
+- [Faceless shorts skill](faceless-shorts-setup.md) — free code-only shorts skill installed in ~/.claude/skills; ffmpeg PATH quirk; user wants natural narration tone
+- [Automation goal](automation-goal.md) — long-term: automate research→generation; QA = automatic gates (voice_qa.py), naturalness model pending approval
+- [Hindi script naturalness](hindi-script-naturalness.md) — write Hindi natively, not translated: क्या questions, no telegraphic fragments or translated metaphors
+- [Research + retention gate](research-gate-competitors.md) — scout competitors before scripting, retention_gate.py before posting; fix the first 3 s (full-bleed motion, hook at 0 s)
+- [Itihas epic 2D kit](itihas-epic-kit.md) — from Day 4 Itihas uses ~/faceless-shorts/_itihas-epic (jointed 2D rig, cast, sets); deities = light form with aura, no drawn face
+- [User is on UK time](user-timezone-uk.md) — PC clock is UK; posting windows are IST; always label times with a zone
+- [Drive handoff](drive-handoff.md) — finished episodes go to Google Drive/Faceless Shorts via tools/to_drive.py; Inbox (from phone) for raw clips
+- [Parallel compute](parallel-compute.md) — split heavy jobs across local GPU (Whisper CUDA, Chrome HIGH_GPU=1), CPU and Kaggle (2 GPU slots); never pile everything on the CPU
+- [Render QA standard](render-qa-standard.md) — QA every scene at ~1 s in both languages before calling a video done; 2 s sheets missed bugs the user caught
+- [Voice + style feedback 27 Nov](voice-and-style-feedback-2026-11-27.md) — use every resource, one voice (speaker gate), no cut-off lines, more shadow-play style
+- [Upload playbook 12 Dec](upload-playbook-2026-12.md) — songs stay; AI disclosure on; sensitive-topic protocol; sends/Trial Reels; length/loop; meta+picture gates; snapshot.mjs at 48 h/7 d/28 d

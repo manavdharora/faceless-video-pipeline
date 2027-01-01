@@ -1,0 +1,63 @@
+{
+ "brand": "Itihas Untold",
+ "lang": "hi",
+ "voice": {
+  "engine": "elevenlabs",
+  "voice_id": "3AMU7jXQuQa3oRvRqUmb",
+  "name": "Viraj - Rich, Confident and Expressive",
+  "model": "eleven_v4",
+  "stability": 0.5,
+  "similarity": 0.75
+ },
+ "series": "Upanishad 4",
+ "title": "एक अक्षर, तीन मतलब! तुम्हारा द कौन सा है? | उपनिषद #4 #shorts",
+ "header": "द द द",
+ "hook": "एक अक्षर: द!<br><b>तीन मतलब कैसे?</b>",
+ "sources": [
+  "Brihadaranyaka Upanishad 5.2.1-5.2.3 (wisdomlib, opened 25 Dec): Prajapati's three classes of sons, gods, men and Asuras; the same syllable Da to each; heard as damyata (control yourselves), datta (give), dayadhvam (be compassionate); 'Yes, you have understood' to each; the thunder repeats da da da.",
+  "The reasons (gods unruly, men avaricious) are from Shankara's commentary on 5.2.1-2; the asuras' cruelty also: say so in the pinned comment.",
+  "Prajapati and the gods: light only."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "pace": "brisk",
+   "text": "सिर्फ़ एक अक्षर: द! तीन लोगों ने सुना, और तीनों ने अलग-अलग मतलब निकाला। मज़े की बात ये कि तीनों सही थे!"
+  },
+  {
+   "key": "set",
+   "pace": "normal",
+   "text": "ये कहानी बृहदारण्यक उपनिषद की है। प्रजापति के पास देवता, इंसान और असुर, तीनों पढ़ते थे। पढ़ाई पूरी हुई, तो बारी-बारी से तीनों ने कहा: «हमें कोई सीख दीजिए।»"
+  },
+  {
+   "key": "gods",
+   "pace": "normal",
+   "text": "देवताओं से प्रजापति ने बस इतना कहा: «द!» देवता समझ गए: दम, यानी ख़ुद पर काबू रखो।"
+  },
+  {
+   "key": "men",
+   "pace": "normal",
+   "text": "फिर इंसान आए। उनसे भी वही कहा: «द!» इंसान समझे: दान, यानी बाँटना सीखो। क्योंकि हम जोड़ते बहुत हैं, देते कम हैं।"
+  },
+  {
+   "key": "asura",
+   "pace": "normal",
+   "text": "आख़िर में असुर आए। उनसे भी वही कहा: «द!» और असुर समझे: दया करो।"
+  },
+  {
+   "key": "yes",
+   "pace": "slow",
+   "text": "प्रजापति ने तीनों से कहा: «हाँ, तुम सही समझे।» अक्षर एक ही था। पर हर किसी ने उसमें वही सुना, जिसकी उसमें कमी थी।"
+  },
+  {
+   "key": "thunder",
+   "pace": "normal",
+   "text": "उपनिषद कहता है, बादल जब गरजते हैं, तो आज भी यही दोहराते हैं: द! द! द!"
+  },
+  {
+   "key": "cta",
+   "pace": "normal",
+   "text": "नया साल है, तो एक सवाल है। इस साल तुम्हारा द कौन सा है: दम, दान, या दया?"
+  }
+ ]
+}

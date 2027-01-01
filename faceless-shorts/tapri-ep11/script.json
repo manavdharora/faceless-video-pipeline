@@ -1,0 +1,100 @@
+{
+ "title": "Spotify Wrapped 2026: 15 November ke baad ka ek bhi gaana nahi gina!",
+ "brand": "Tech ki Tapri",
+ "lang": "hi",
+ "pillar": "event of the day",
+ "captions_script": "latin-hinglish",
+ "voice": "VoxCPM2 voice D (design_3)",
+ "music": "audio/hype_mumbai.mp3",
+ "jingle": "",
+ "jingle_start": 5.4,
+ "music_start": 0.0,
+ "music_level": -13,
+ "tempo": 1.0,
+ "sources": [
+  "Spotify Newsroom, 2 Dec 2026, '2026 Wrapped Explained: How Your Listening Shapes Your Stories' (https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/): listening from January 1 through November 15, 2026; at least 30 unique tracks for more than 30 seconds each (outside private mode) and at least five unique artists; private sessions / 'exclude from Taste Profile' and background sounds like white noise count toward total minutes but not taste-based stories; Listening Power = a score from 1 to 1,000 with percentile or rank among the artist's global listeners based on total minutes; Listening Receipts (first time) = month-by-month breakdown, up to top 20 per category."
+ ],
+ "lines": [
+  {
+   "key": "hook",
+   "tag": "15 NOV CUT-OFF",
+   "pose": "point",
+   "text": "स्पॉटिफ़ाई रैप्ड तो आ गया, पर क्या तुम्हें पता है कि इसमें पंद्रह नवंबर के बाद का एक भी गाना गिना ही नहीं गया?",
+   "caps": "Spotify *Wrapped to aa gaya, | par kya tumhe pata hai ki | ismein *15 November ke baad ka | ek bhi gaana | ^gina hi nahi gaya?"
+  },
+  {
+   "key": "window",
+   "tag": "1 JAN – 15 NOV",
+   "pose": "explain",
+   "text": "रैप्ड में एक जनवरी से पंद्रह नवंबर तक तुमने जो सुना, सिर्फ़ वही गिना जाता है। यानी पिछले सत्रह दिन तो तुम्हारे टॉप गानों में हैं ही नहीं।",
+   "caps": "Wrapped mein | *1 January se 15 November tak | tumne jo suna, | sirf wahi gina jaata hai. | Yaani pichhle *17 din to | tumhare top gaanon mein | ^hain hi nahi."
+  },
+  {
+   "key": "rules",
+   "tag": "30 · 30 · 5",
+   "pose": "explain",
+   "text": "रैप्ड पाने के लिए कम से कम पाँच आर्टिस्ट और तीस अलग गाने, तीस-तीस सेकंड से ज़्यादा सुनने ज़रूरी हैं।",
+   "caps": "Wrapped paane ke liye | kam se kam *5 artist | aur *30 alag gaane, | *30-30 second se zyada | sunne zaroori hain.",
+   "ceiling": false
+  },
+  {
+   "key": "noise",
+   "tag": "WHITE NOISE BHI",
+   "pose": "laugh",
+   "text": "और मज़े की बात सुनो, व्हाइट नॉइज़ और प्राइवेट सेशन भी तुम्हारे कुल मिनटों में जुड़ते हैं!",
+   "caps": "Aur maze ki baat suno, | *white noise aur *private session bhi | tumhare *kul minutes mein judte hain!"
+  },
+  {
+   "key": "power",
+   "tag": "LISTENING POWER",
+   "pose": "point",
+   "text": "इस बार लिसनिंग पावर नया आया है। यह एक से एक हज़ार तक का स्कोर है, जो बताता है कि दुनिया भर में तुम उस आर्टिस्ट के कितने बड़े फ़ैन हो।",
+   "caps": "Is baar *Listening Power naya aaya hai. | Ye *1 se 1 hazaar tak ka score hai, | jo batata hai ki | duniya bhar mein tum | us artist ke | kitne bade *fan ho."
+  },
+  {
+   "key": "receipts",
+   "tag": "LISTENING RECEIPTS",
+   "pose": "thumbs",
+   "text": "और पहली बार लिसनिंग रिसीट्स भी आई हैं, जिनमें हर महीने तुम्हारे टॉप गानों का हिसाब दिखता है।",
+   "caps": "Aur pehli baar | *Listening Receipts bhi aayi hain, | jinmein *har mahine | tumhare top gaanon ka | hisaab dikhta hai.",
+   "take": "t4"
+  },
+  {
+   "key": "cta",
+   "tag": "COMMENT \"WRAPPED\"",
+   "pose": "wave",
+   "text": "तो बताओ, तुम्हारे टॉप आर्टिस्ट का लिसनिंग पावर कितना आया? कमेंट में रैप्ड लिखो और अपना स्कोर बताओ!",
+   "caps": "To batao, | tumhare top artist ka | *Listening Power kitna aaya? | Comment mein *WRAPPED likho | aur apna *score batao!"
+  },
+  {
+   "key": "mytop",
+   "tag": "MERA #1",
+   "pose": "chai",
+   "text": "और मेरी बात करूँ, तो इस साल मेरे रैप्ड का नंबर वन गाना रहा, रागा और बेला का पार्ट ऑफ़ द प्लान!",
+   "caps": "Aur meri baat karun, | to is saal mere *Wrapped ka | *number one gaana raha, | *Raga aur Bella ka | ^Part ^Of ^The ^Plan!"
+  },
+  {
+   "key": "outro",
+   "tag": "CODING SOUNDTRACK",
+   "pose": "chai",
+   "text": "वैम्प की बीट पर रागा और बेला का फ़्लो, तो आज का कोडिंग साउंडट्रैक भी यही है। अगला रैप्ड भी, पार्ट ऑफ़ द प्लान!",
+   "caps": "*Wamp ki beat par | Raga aur Bella ka *flow, | to aaj ka *coding soundtrack | bhi yahi hai. | Agla Wrapped bhi, | ^Part ^Of ^The ^Plan!"
+  }
+ ],
+ "end_card": false,
+ "outro_song": {
+  "file": "audio/part_of_the_plan.wav",
+  "drop": 13.545,
+  "lead": 0.1,
+  "under_db": -12,
+  "title": "PART OF THE PLAN",
+  "artists": "RAGA x BELLA",
+  "cover": "media/part_of_the_plan_thumb.jpg",
+  "credit": "Part Of The Plan – Raga x Bella (prod. Wamp) · official RAGA upload cD4leMJ9yQY",
+  "source": "30 s official preview of Raga's own SoundCloud upload (soundcloud.com/raga28435/part-of-the-plan), fetched on Kaggle; JioSaavn lists it as NO FORMULA · Raga, Bella, Wamp. Beat drop at 13.545 s after a quiet intro."
+ },
+ "tail": 9.6,
+ "gap": 0.16,
+ "stretch": false,
+ "speaker_ref": false
+}

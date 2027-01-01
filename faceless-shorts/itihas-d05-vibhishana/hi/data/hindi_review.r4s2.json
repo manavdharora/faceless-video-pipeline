@@ -1,0 +1,50 @@
+{
+ "model": "gemini-3.8-flash-high",
+ "mean": 3.86,
+ "min": 3,
+ "pass": false,
+ "lines": [
+  {
+   "i": 0,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 1,
+   "score": 3,
+   "problem": "Missing conjunction 'कि' before reported speech; copies English comma-delimited direct quotation style rather than natural Hindi spoken narrative flow.",
+   "rewrite": "विभीषण ने रावण से कहा कि सीता जी को लौटा दीजिए। इस पर रावण बोला, धिक्कार है तुझ पर, तू कुल का कलंक है!"
+  },
+  {
+   "i": 2,
+   "score": 3,
+   "problem": "'आकाश मार्ग से निकल पड़ते हैं' is bureaucratic and unnatural for mythological flight, and the comma before 'और' copies English punctuation.",
+   "rewrite": "वाल्मीकि रामायण में रावण सिर्फ़ कड़वी बातें कहता है, कोई लात नहीं मारता। फिर विभीषण गदा उठाते हैं और अपने चार साथियों के साथ आकाश में उड़ जाते हैं।"
+  },
+  {
+   "i": 3,
+   "score": 3,
+   "problem": "Telegraphic fragment ('ये आई...') copied from English, stiff passive phrasing ('लिखे गए रामचरितमानस'), and an unnecessary comma before 'और'.",
+   "rewrite": "तो फिर ये लात वाली बात आई कहाँ से? ये बात आई सोलहवीं सदी के रामचरितमानस से। उसमें रावण सचमुच लात मारता है और विभीषण फिर भी बार-बार उसके चरण पकड़ते हैं।"
+  },
+  {
+   "i": 4,
+   "score": 3,
+   "problem": "'आम तौर पर पढ़ी जाने वाली रामायण' is an awkward, wordy calque of 'standard Valmiki', and 'अपनी मर्ज़ी से ही जाते हैं' is a stiff translation of 'leaves by choice'.",
+   "rewrite": "वैसे, अनुवादक ग्रिफ़िथ बताते हैं कि वाल्मीकि रामायण के एक पुराने बंगाली संस्करण में लात का ज़िक्र मिलता है। लेकिन प्रचलित वाल्मीकि रामायण में विभीषण अपनी मर्ज़ी से ही जाते हैं।"
+  },
+  {
+   "i": 5,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  },
+  {
+   "i": 6,
+   "score": 5,
+   "problem": "",
+   "rewrite": ""
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "sr": 48000,
+ "descriptions": {
+  "d1": "A middle-aged Indian man with a deep, slightly husky, warm voice, a calm yet epic storyteller narrating the Ramayana with reverence, expressive rises and falls, flowing natural pace, close studio microphone",
+  "d2": "Deep resonant baritone of a forty-five year old Hindi narrator for a mythology documentary, gentle gravitas, intimate and a little breathy, steady flowing delivery, not slow",
+  "d3": "Husky, intimate male voice in his late thirties telling a mystery from ancient India, curious and serious, strong emphasis on key words, conversational flow",
+  "d4": "Mature Indian male kathavachak voice, rich and deep, devotional warmth, dramatic but controlled, crisp Hindi diction, medium-fast pace",
+  "d5": "Calm, confident male documentary narrator, low pitch, smooth and slightly raspy texture, cinematic and engaging, brisk pace",
+  "d6": "Deep warm male voice, epic and powerful yet soft-spoken, like a temple storyteller at night, close microphone, wide expressive pitch range"
+ },
+ "times": {
+  "d1_s1": 63,
+  "d1_s2": 109,
+  "d2_s1": 158,
+  "d2_s2": 196,
+  "d3_s1": 266,
+  "d3_s2": 308,
+  "d4_s1": 348,
+  "d4_s2": 395,
+  "d5_s1": 435,
+  "d5_s2": 476,
+  "d6_s1": 516,
+  "d6_s2": 557
+ }
+}

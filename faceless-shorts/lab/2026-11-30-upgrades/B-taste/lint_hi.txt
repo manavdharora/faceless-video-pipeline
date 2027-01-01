@@ -1,0 +1,11 @@
+frames/hi: 53 s
+  violet   median 0.000 max 0.000  FLAG   0/53 at -
+  halo     median 0.007 max 0.036  FLAG   9/53 at 7-8s, 11-12s, 28s, 34s, 36s, 40s, 52s
+  neon     median 0.000 max 0.008  FLAG   0/53 at -
+  cream    median 0.466 max 0.664  FLAG  36/53 at 7-29s, 33-39s, 47-52s
+  band     median 0.136 max 0.405  FLAG   5/53 at 24-25s, 42-44s
+  centred   39/53 frames have their visual weight within 4% of the centre line at 0-12s, 16-17s, 20s, 24-26s, 32-38s, 40-52s; weight x spread (std) 0.046 (low = every shot composed the same way)
+  palette  median 216 colours (5-bit) for 90% of pixels; min 65 max 414
+  chrome   1.2% of the frame never changes and carries edges (rows 35-59 of 480)
+  holds    0 runs of >= 3 near-still seconds starting at -
+  repeats  0 near-duplicate pairs (non-adjacent): []

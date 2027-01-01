@@ -1,0 +1,22 @@
+[{"stream_name":"stdout","time":13.054815106,"data":"tilak_ahalya_katha rc 1 [youtube] Extracting URL: https://www.youtube.com/watch?v=wuFMKEO_pPg\n"}
+,{"stream_name":"stdout","time":13.054878635,"data":"[youtube] wuFMKEO_pPg: Downloading webpage\n"}
+,{"stream_name":"stdout","time":13.054885397,"data":"[youtube] wuFMKEO_pPg: Downloading visionos player API JSON\n"}
+,{"stream_name":"stdout","time":13.054890661,"data":" to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one\n"}
+,{"stream_name":"stdout","time":13.054896765,"data":"WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\n"}
+,{"stream_name":"stdout","time":13.054901148,"data":"ERROR: [youtube] wuFMKEO_pPg: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"}
+,{"stream_name":"stdout","time":13.054907989,"data":"\n"}
+,{"stream_name":"stdout","time":14.587739684,"data":"tilak_ep05_p3 rc 1 [youtube] Extracting URL: https://www.youtube.com/watch?v=ZB_CRPrAYcU\n"}
+,{"stream_name":"stdout","time":14.587771104,"data":"[youtube] ZB_CRPrAYcU: Downloading webpage\n"}
+,{"stream_name":"stdout","time":14.587775327,"data":"[youtube] ZB_CRPrAYcU: Downloading visionos player API JSON\n"}
+,{"stream_name":"stdout","time":14.587779176,"data":" to use another runtime add  --js-runtimes RUNTIME[:PATH]  to your command/config. YouTube extraction without a JS runtime has been deprecated, and some formats may be missing. See  https://github.com/yt-dlp/yt-dlp/wiki/EJS  for details on installing one\n"}
+,{"stream_name":"stdout","time":14.587784259,"data":"WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\n"}
+,{"stream_name":"stdout","time":14.587787954,"data":"ERROR: [youtube] ZB_CRPrAYcU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"}
+,{"stream_name":"stdout","time":14.587793692,"data":"\n"}
+,{"stream_name":"stdout","time":14.587798007,"data":"[]\n"}
+,{"stream_name":"stderr","time":17.55581316,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":17.555851478,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":17.955200488,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":17.95522716,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19.126594776,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":20.498015263,"data":"[NbConvertApp] Writing 278229 bytes to __results__.html\n"}
+]
