@@ -40,7 +40,7 @@ The original 13-page handbook is `docs/How-we-make-videos-handbook.pdf`.
 
 | Folder | What it is |
 |---|---|
-| `claude/skills` | The `bang-motion` skill in full; Claude Code and Codex both find it on their own. Our second skill, `faceless-shorts`, is a free download from [nafay3d.com](https://nafay3d.com): put its folder here |
+| `claude/skills` | The full skills we use: `bang-motion` and `faceless-shorts`. Claude Code and Codex both find them on their own |
 | `AGENTS.md` | The instructions both assistants follow. Edit this one; `CLAUDE.md` just points to it |
 | `claude/memory` | The assistant's own notes: decisions, feedback, lessons |
 | `faceless-shorts/itihas-u01` to `u05` | **Newest engine: 3D cartoon Shorts.** 1 to 3 are finished, 4 and 5 are scripts |
@@ -73,10 +73,6 @@ Only the voice needs one. Put keys in a file called `.env` (copy `.env.example`)
 - **Finished videos.** Render them from the code.
 - **Some clips.** Footage that was never saved with the code is a plain grey placeholder. Narration is included for `itihas-u01` to `u03`, `itihas-d08`, `tapri-ep12` and `itihas-long04`; record the rest again.
 
-## Using this
+## Please keep this private
 
-The animation code, guides and research are here to learn from and build on. Some parts come with their own terms: see [Third-party parts](docs/THIRD-PARTY.md).
-
-- **Please don't reuse** the two channels' names, logos, mascot or narration on your own channel. The music was made with Suno and Gemini for these channels; your own will stand out more.
-- Songs, album covers, TV clips and other channels' pictures are not included. Old episodes that used them show a plain grey picture or play silence there.
-- No passwords or keys are included. Put your own in `.env`, which git ignores.
+Some episodes contain song clips, album covers and TV footage that belong to other people. Don't make this repo public or reuse them. Use your own name, logo, voice and music, and don't re-upload these channels' episodes.

@@ -7,8 +7,8 @@
 | three.quarks | `tapri-ep11*`, `tapri-ep12*` `/vendor/quarks` | see the LICENSE beside it |
 | huashu art-motion | `itihas-d07`, `d08`, `sp01` `/vendor` | see the LICENSE beside it |
 | bang-motion skill | `claude/skills/bang-motion` | MIT, © Bang Tutorial |
-| faceless-shorts skill | not included | free from [nafay3d.com](https://nafay3d.com); it does not say it may be passed on |
-| Song clips, album covers, TV footage, screenshots of other channels | not included | they belong to their owners; blanks stand in for them |
+| faceless-shorts skill | `claude/skills/faceless-shorts` | from nafay3d.com; its README says the code is free to use in your videos. It does not say it may be passed on |
+| Song clips, album covers, TV footage, screenshots of other channels | `tapri-*/media`, `tapri-ep12-sim/audio`, `itihas-d07/media`, `faceless-shorts/research/scout` | **belong to their owners**; kept here only as the working record |
 | Fonts: Mukta, Baloo 2, Cinzel, Caladea, Tiro Devanagari Hindi, Rozha One, Bungee, Kalam, Inter, JetBrains Mono | `*/fonts` | open fonts (SIL OFL or Apache); check each before redistributing |
 
 Installed by `setup/setup.sh`, not stored here: ffmpeg, Node, Chrome, faster-whisper, pyworld, librosa, SpeechMOS, IndicMOS, motionmaxxing.

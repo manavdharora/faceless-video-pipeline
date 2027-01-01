@@ -17,7 +17,7 @@ The people using this copy make videos on their own topics. `claude/memory/`, `d
 - Old notes and scripts may name Claude-only tools. Use your own equivalent.
 
 ## Which engine
-- The full table by topic is in `docs/WORKFLOWS.md`. The `faceless-shorts` skill is not included (free from nafay3d.com; its folder goes in `claude/skills/`). It covers science, mystery, survival, maps and funny stories.
+- The full table by topic is in `docs/WORKFLOWS.md`. The `faceless-shorts` skill (`claude/skills/faceless-shorts/SKILL.md`) covers science, mystery, survival, maps and funny stories.
 - Story or mythology Short: copy the 3D cartoon engine with `bash faceless-shorts/tools/new_short.sh <slug>` (from `itihas-u03-rath`).
 - 2D painted look: `_itihas-epic` (read its README), latest full example `itihas-d08-kaikeyi`.
 - Hinglish tech reel: `tapri-v2-test`, latest example `tapri-ep12-sim`.
@@ -28,7 +28,7 @@ The people using this copy make videos on their own topics. `claude/memory/`, `d
 - The `itihas-u0*` mixers load sound functions from `itihas-d08-kaikeyi/tools/mix.py`. Do not delete or rename that folder.
 - A full Short is about 1,700 frames and takes 10 minutes or more on 4 CPU cores. Check stills first (`tools/stills.sh`), and never run two renders at once.
 - When re-rendering only part of a film, join with ffmpeg concat and compare the frame count with the original. A seek that lands on the wrong keyframe puts picture and voice out of step.
-- Plain grey clips under `media/` are placeholders. They stand where old episodes used other people's songs, covers or footage.
+- Plain grey clips under `media/` are placeholders. Album covers, song clips and TV footage in old episodes belong to other people: do not reuse them in new videos.
 - `voices/` holds computer-designed narrators. `setup.sh` copies them to `~/ai/voicerefs`, where the tools look.
 - Kaggle files say `YOUR_KAGGLE_USERNAME`, and read voices from datasets called `voice-refs` and `tapri-refs`. Upload the files in `voices/` as the user's own datasets first.
 - `itihas-long04` narration is stored as `.flac`; convert it to `.wav` beside it before mixing.

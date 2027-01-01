@@ -1,6 +1,6 @@
 # Every skill and repo we studied, with links
 
-`bang-motion` is included in full in `claude/skills/`. `faceless-shorts` is a free download from [nafay3d.com](https://nafay3d.com). For the rest, open the link, or download any of them with `bash setup/get-repos.sh owner/name`.
+`bang-motion` and `faceless-shorts` are included in full in `claude/skills/`. For the rest, open the link, or download any of them with `bash setup/get-repos.sh owner/name`.
 
 To use one, tell Claude or Codex: *"Download xikhar/papercraft with setup/get-repos.sh, read its skill, and make my opening in that style."* To install a skill for every session, copy the folder holding its `SKILL.md` into `~/.claude/skills/` (Claude Code) or `~/.agents/skills/` (Codex). Read what a repo does before you run its installer.
 

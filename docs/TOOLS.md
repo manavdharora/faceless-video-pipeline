@@ -6,7 +6,7 @@ The short list. Every repo we studied, with links: [SKILLS-AND-REPOS.md](SKILLS-
 |---|---|---|
 | **Claude Code** (we used this; Codex can follow the same files) | Writes the code, runs the steps, checks the frames | The centre of everything |
 | **bang-motion** (github.com/bangtutorial/bang-motion) | Skill: camera and motion rules | Used in every engine. Full copy in `claude/skills` |
-| **faceless-shorts** (nafay3d.com) | Skill: six ready styles, free English voice | Our starting point. Get it from [nafay3d.com](https://nafay3d.com) |
+| **faceless-shorts** (nafay3d.com) | Skill: six ready styles, free English voice | Our starting point. Full copy in `claude/skills` |
 | **three.js, GSAP** | 3D and animation timing | Used, copies included |
 | **motionmaxxing** (github.com/Tejashmakwana/motionmaxxing) | `look.py` inspects the finished film | Used in the final checks |
 | **hyperframes** (heygen-com), **hyper-videocraft** | Scene changes, shot recipes | We took six transitions and some ideas |
